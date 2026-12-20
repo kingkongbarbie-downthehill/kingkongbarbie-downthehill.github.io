@@ -117,13 +117,28 @@
 
   .map img { width:100%; max-width:640px; margin-top:12px; }
   footer { margin-top:56px; border-top:1px solid var(--ink); padding:26px 22px 40px; text-align:center; font-size:14px; color:var(--soft); line-height:1.9; }
+  .lightbox { position:fixed; inset:0; background:rgba(20,18,15,0.92); display:none; align-items:center; justify-content:center; z-index:50; padding:56px 16px 16px; }
+  .lightbox.open { display:flex; }
+  .lightbox img { max-width:100%; max-height:100%; object-fit:contain; }
+  .lightbox .close { position:fixed; top:12px; right:12px; width:48px; height:48px; border-radius:50%; border:none; background:#FAF8F3; color:#1E1E1C; font-size:28px; line-height:48px; cursor:pointer; }
+  .reviews { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:16px; margin:16px 0; }
+  @media (max-width:760px) { .reviews { grid-template-columns:1fr; } }
+  .review { margin:0; padding:14px 0 6px; border-top:1px solid var(--ink); }
+  .review .stars { color:var(--accent); letter-spacing:2px; margin:0 0 6px; font-size:15px; }
+  .review footer { margin:0; padding:0; border:none; text-align:left; font-size:15px; color:var(--muted); }
+  .stories { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:18px; margin:6px 0 14px; }
+  @media (max-width:760px) { .stories { grid-template-columns:1fr; } }
+  .story { text-decoration:none; color:var(--ink); }
+  .story img { width:100%; aspect-ratio:4 / 3; object-fit:cover; }
+  .story .when { display:block; color:var(--muted); font-size:14px; padding-top:8px; }
+  .story .t { display:block; font-family:"Chiron GoRound TC",sans-serif; font-weight:600; font-size:18px; line-height:1.5; }
 </style>
 </head>
 <body>
 
 <div class="topbar">
   <span class="brand">KING KONG BARBIE</span>
-  <nav aria-label="頁面導覽"><a href="#rooms">房型</a><a href="#meals">餐食</a><a href="#rules">住宿規定</a><a href="#access">交通</a></nav>
+  <nav aria-label="頁面導覽"><a href="#rooms">房型</a><a href="#reviews">旅人評價</a><a href="#meals">餐食</a><a href="#stories">民宿日常</a><a href="#rules">住宿規定</a><a href="#access">交通</a></nav>
 </div>
 
 <header class="wrap intro">
@@ -178,11 +193,11 @@
 
   <div class="rooms">
     <article class="room">
-      <img class="main" src="guide/img/daoxiangju-1.jpg" alt="稻香居：雙人床與皮革沙發" loading="lazy" width="1400" height="1050">
+      <a class="zoom" href="guide/img/daoxiangju-1.jpg"><img class="main" src="guide/img/daoxiangju-1.jpg" alt="稻香居：雙人床與皮革沙發" loading="lazy" width="1400" height="1050"></a>
       <div class="thumbs">
-        <a href="guide/img/daoxiangju-2.jpg"><img src="guide/img/daoxiangju-2.jpg" alt="稻香居落地窗外的草地" loading="lazy"></a>
-        <a href="guide/img/daoxiangju-3.jpg"><img src="guide/img/daoxiangju-3.jpg" alt="稻香居的電視與冷氣" loading="lazy"></a>
-        <a href="guide/img/daoxiangju-4.jpg"><img src="guide/img/daoxiangju-4.jpg" alt="稻香居的衛浴" loading="lazy"></a>
+        <a class="zoom" href="guide/img/daoxiangju-2.jpg"><img src="guide/img/daoxiangju-2.jpg" alt="稻香居落地窗外的草地" loading="lazy"></a>
+        <a class="zoom" href="guide/img/daoxiangju-3.jpg"><img src="guide/img/daoxiangju-3.jpg" alt="稻香居的電視與冷氣" loading="lazy"></a>
+        <a class="zoom" href="guide/img/daoxiangju-4.jpg"><img src="guide/img/daoxiangju-4.jpg" alt="稻香居的衛浴" loading="lazy"></a>
       </div>
       <div class="room-body">
         <h3>稻香居</h3>
@@ -193,11 +208,11 @@
     </article>
 
     <article class="room">
-      <img class="main" src="guide/img/haishe-1.jpg" alt="海舍：雙人床、木格柵與落地窗" loading="lazy" width="1400" height="1050">
+      <a class="zoom" href="guide/img/haishe-1.jpg"><img class="main" src="guide/img/haishe-1.jpg" alt="海舍：雙人床、木格柵與落地窗" loading="lazy" width="1400" height="1050"></a>
       <div class="thumbs">
-        <a href="guide/img/haishe-2.jpg"><img src="guide/img/haishe-2.jpg" alt="從海舍看出去的私人露台與太平洋" loading="lazy"></a>
-        <a href="guide/img/haishe-3.jpg"><img src="guide/img/haishe-3.jpg" alt="海舍的沙發區" loading="lazy"></a>
-        <a href="guide/img/haishe-4.jpg"><img src="guide/img/haishe-4.jpg" alt="海舍的衛浴" loading="lazy"></a>
+        <a class="zoom" href="guide/img/haishe-2.jpg"><img src="guide/img/haishe-2.jpg" alt="從海舍看出去的私人露台與太平洋" loading="lazy"></a>
+        <a class="zoom" href="guide/img/haishe-3.jpg"><img src="guide/img/haishe-3.jpg" alt="海舍的沙發區" loading="lazy"></a>
+        <a class="zoom" href="guide/img/haishe-4.jpg"><img src="guide/img/haishe-4.jpg" alt="海舍的衛浴" loading="lazy"></a>
       </div>
       <div class="room-body">
         <h3>海舍</h3>
@@ -207,11 +222,11 @@
     </article>
 
     <article class="room">
-      <img class="main" src="guide/img/guanxingge-1.jpg" alt="觀星閣：兩張床與沙發區" loading="lazy" width="1400" height="1050">
+      <a class="zoom" href="guide/img/guanxingge-1.jpg"><img class="main" src="guide/img/guanxingge-1.jpg" alt="觀星閣：兩張床與沙發區" loading="lazy" width="1400" height="1050"></a>
       <div class="thumbs">
-        <a href="guide/img/guanxingge-2.jpg"><img src="guide/img/guanxingge-2.jpg" alt="觀星閣陽台望向稻田與海" loading="lazy"></a>
-        <a href="guide/img/guanxingge-3.jpg"><img src="guide/img/guanxingge-3.jpg" alt="觀星閣的穀倉門與穿衣鏡" loading="lazy"></a>
-        <a href="guide/img/guanxingge-4.jpg"><img src="guide/img/guanxingge-4.jpg" alt="觀星閣的衛浴" loading="lazy"></a>
+        <a class="zoom" href="guide/img/guanxingge-2.jpg"><img src="guide/img/guanxingge-2.jpg" alt="觀星閣陽台望向稻田與海" loading="lazy"></a>
+        <a class="zoom" href="guide/img/guanxingge-3.jpg"><img src="guide/img/guanxingge-3.jpg" alt="觀星閣的穀倉門與穿衣鏡" loading="lazy"></a>
+        <a class="zoom" href="guide/img/guanxingge-4.jpg"><img src="guide/img/guanxingge-4.jpg" alt="觀星閣的衛浴" loading="lazy"></a>
       </div>
       <div class="room-body">
         <h3>觀星閣</h3>
@@ -223,8 +238,21 @@
 </section>
 <!-- ★★★ 房價資料區結束 ★★★ -->
 
+<section id="reviews">
+  <div class="sec-head"><span class="num">04</span><h2>旅人怎麼說</h2></div>
+  <p class="note">Google 評論 4.9 星（2026 年 12 月）。以下為 Google 地圖上旅人評論的原文節錄。</p>
+  <div class="reviews">
+    <blockquote class="review"><p class="stars" aria-label="5 顆星">★★★★★</p><p>與世隔絕的民宿，安靜、悠閒，環境十分優秀……建議加購晚餐，可以吃到很特別且好吃的無菜單料理！早餐也十分豐富與美味！</p><footer>HiHi・2026 年</footer></blockquote>
+    <blockquote class="review"><p class="stars" aria-label="5 顆星">★★★★★</p><p>如果您找一個獨旅 Long stay 的地點，這裡是我十分推薦的民宿之一……每餐都可以驚艷於廚師料理的廚藝，建議住宿前能預訂餐點，想必不會失望。</p><footer>dororo kuo・2026 年</footer></blockquote>
+    <blockquote class="review"><p class="stars" aria-label="5 顆星">★★★★★</p><p>位在山腳下的一間清幽民宿，環境很舒服，讓人一入住就放鬆下來～……很喜歡這裡溫暖又放鬆的氛圍，多了一份家的感覺</p><footer>Lynn・2026 年</footer></blockquote>
+    <blockquote class="review"><p class="stars" aria-label="5 顆星">★★★★★</p><p>房間很大，也很乾淨，可以感受到民宿主人的用心……晚上沒有光害有滿天的星星可以看，白天也能看到海，非常適合渡假放鬆</p><footer>Ashley Hsieh・2026 年</footer></blockquote>
+    <blockquote class="review"><p class="stars" aria-label="5 顆星">★★★★★</p><p>實際住起來真的是性價比很高<br>可以看山又有海的民宿真的很少見<br>而且照片跟實體是一樣<br>很舒服也很貼近自然……<br>重點是早餐好吃到不行<br>完全是外面高單價健康早午餐水準</p><footer>cute Little・2026 年</footer></blockquote>
+  </div>
+  <p><a class="btn" style="display:inline-block; flex:none; padding:12px 22px" href="https://maps.app.goo.gl/8LCdqeJVUNoTLkWL8">完整評論見 Google 地圖</a></p>
+</section>
+
 <section id="meals">
-  <div class="sec-head"><span class="num">04</span><h2>早餐與餐食</h2></div>
+  <div class="sec-head"><span class="num">05</span><h2>早餐與餐食</h2></div>
   <div class="meals">
     <img src="guide/img/dinner-feta-toast.jpg" alt="烤番茄橄欖起司麵包" loading="lazy" width="1200" height="900">
     <img src="guide/img/lunch-panini.jpg" alt="手作帕尼尼三明治" loading="lazy" width="1200" height="1200">
@@ -237,7 +265,7 @@
 </section>
 
 <section id="lounge">
-  <div class="sec-head"><span class="num">05</span><h2>公共空間</h2></div>
+  <div class="sec-head"><span class="num">06</span><h2>公共空間</h2></div>
   <div class="cards">
     <div class="card">
       <h3>憩茶室</h3>
@@ -255,8 +283,18 @@
   </div>
 </section>
 
+<section id="stories">
+  <div class="sec-head"><span class="num">07</span><h2>民宿日常</h2></div>
+  <div class="stories">
+    <a class="story" href="stories.html#moon"><img src="guide/img/story-moon.jpg" alt="長濱海面上的中秋月光" loading="lazy" width="1200" height="1200"><span class="when">2026.9.25</span><span class="t">長濱的月光，連國二生都會停下來</span></a>
+    <a class="story" href="stories.html#pizza"><img src="guide/img/story-pizza-poster.jpg" alt="姊姊攤開波蘭種披薩麵團" style="object-position:50% 15%" loading="lazy" width="720" height="1280"><span class="when">2026.7.30・影片</span><span class="t">只有姊姊在，才吃得到的披薩早餐</span></a>
+    <a class="story" href="stories.html#clean"><img src="guide/img/story-toilet-poster.jpg" alt="民宿主人趴在地上擦洗手台下方" style="object-position:50% 55%" loading="lazy" width="720" height="1280"><span class="when">2026.6.13・影片</span><span class="t">民宿主人最在意的地方：廁所</span></a>
+  </div>
+  <p class="note"><a href="stories.html">看全部民宿日常</a></p>
+</section>
+
 <section id="rules">
-  <div class="sec-head"><span class="num">06</span><h2>住宿規定</h2></div>
+  <div class="sec-head"><span class="num">08</span><h2>住宿規定</h2></div>
   <ul>
     <li>只接待 13 歲以上旅客。</li>
     <li>不可攜帶寵物。主人家有養狗。</li>
@@ -269,7 +307,7 @@
 </section>
 
 <section id="access">
-  <div class="sec-head"><span class="num">07</span><h2>交通與位置</h2></div>
+  <div class="sec-head"><span class="num">09</span><h2>交通與位置</h2></div>
   <p>台東縣長濱鄉忠勇村黎頭針1-3號，金剛山腳下、金剛大道附近。</p>
   <ul>
     <li>自駕：從台 11 線轉往民宿，建議走「忠孝路」，比較好開。Google 地圖自己選的路線可能會走到難開的小路。<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%B1%E8%85%B3%E4%B8%8B%E7%9A%84%E9%87%91%E5%89%9B%E8%8A%AD%E6%AF%94%E6%B0%91%E5%AE%BF&amp;waypoints=23.333130%2C121.455849%7C23.333564%2C121.448499&amp;travelmode=driving">照建議路線導航到民宿</a></li>
@@ -283,7 +321,7 @@
 </section>
 
 <section id="contact">
-  <div class="sec-head"><span class="num">08</span><h2>聯絡與訂房</h2></div>
+  <div class="sec-head"><span class="num">10</span><h2>聯絡與訂房</h2></div>
   <ul>
     <li>官方 LINE：<a href="https://line.me/R/ti/p/@935wchxa">@935wchxa</a>（詢問、訂房都可以）</li>
     <li>查詢空房與線上訂房：<a href="https://vacancy.sidney-chen.workers.dev/">點這裡</a></li>
@@ -304,5 +342,26 @@
   資訊更新日期：<time datetime="2026-12-20">2026 年 12 月 20 日</time>
 </footer>
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="放大照片">
+  <button class="close" type="button" aria-label="關閉照片">×</button>
+  <img alt="">
+</div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img'), btn=box.querySelector('.close'), last=null;
+  function close(){ box.classList.remove('open'); big.removeAttribute('src'); if(last){ last.focus(); } }
+  document.querySelectorAll('a.zoom').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault(); last=a;
+      var img=a.querySelector('img');
+      big.src=a.getAttribute('href'); big.alt=img ? img.alt : '';
+      box.classList.add('open'); btn.focus();
+    });
+  });
+  btn.addEventListener('click', close);
+  box.addEventListener('click', function(e){ if(e.target===box){ close(); } });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && box.classList.contains('open')){ close(); } });
+})();
+</script>
 </body>
 </html>
