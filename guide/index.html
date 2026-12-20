@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山腳下的金剛芭比民宿｜旅人小冊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Huninn&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#4a3f35;--soft:#8a7a6a;--paper:#f4ead8;--card:#fffaf0;--line:#d8c8ae;--red:#a8483a;--green:#6f8d68}
+body{font-family:"LXGW WenKai TC","Huninn",serif;color:var(--ink);background:var(--paper);min-height:100vh;transition:background .4s}
+.wrap{max-width:480px;margin:0 auto;padding:16px 18px 40px}
+
+
+/* 抬頭 */
+header{text-align:center;padding:4px 0 16px}
+.logo-box{width:230px;margin:0 auto 4px;color:var(--ink)}
+.logo-box>svg{width:100%;height:auto;display:block}
+.lg-3{--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57}
+h1{font-size:22px;letter-spacing:2px;font-weight:700}
+.sub{font-size:13px;color:var(--soft);margin-top:4px;letter-spacing:2px}
+
+/* 共用卡片 */
+.must{background:var(--card);border-radius:6px;padding:18px 16px 14px;margin:8px 0 22px;position:relative}
+.must h2{font-size:16px;margin-bottom:8px}
+.must .ph{font-size:13px;color:var(--soft);line-height:1.7}
+.sec-title{font-size:15px;margin:0 0 12px 4px;letter-spacing:1px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{background:var(--card);border-radius:6px;padding:22px 10px 16px;text-align:center;position:relative;cursor:pointer;transition:transform .15s;border:none;font:inherit;color:inherit}
+.tile:active{transform:scale(.97)!important}
+.tile .ic{width:44px;height:44px;margin:0 auto 8px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--soft)}
+.tile b{display:block;font-size:15px}
+.tile small{display:block;font-size:11px;color:var(--soft);margin-top:3px;font-family:"Huninn",sans-serif}
+footer{text-align:center;font-size:11px;color:var(--soft);margin-top:28px;line-height:1.8}
+
+/* ── 牛皮紙膠帶風 ── */
+body.kraft{--paper:#e6d3b3;--card:#fbf6ec;--ink:#4b3a2c;--soft:#8c7559;--line:#cdb58f;background-image:radial-gradient(rgba(120,90,50,.08) 1px,transparent 1px);background-size:6px 6px}
+body.kraft .tile,body.kraft .must{box-shadow:0 2px 0 var(--line)}
+body.kraft .tile::before,body.kraft .must::before{content:"";position:absolute;top:-9px;left:50%;width:62px;height:18px;transform:translateX(-50%) rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+body.kraft .tile:nth-child(3n+1){--t1:#e8a98f;--t2:#f0c0aa}
+body.kraft .tile:nth-child(3n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+body.kraft .tile:nth-child(3n){--t1:#e8c983;--t2:#f2dba5}
+body.kraft .must{--t1:#b9cbd8;--t2:#d3e0e8}
+body.kraft .tile:nth-child(even){transform:rotate(.8deg)}
+body.kraft .tile:nth-child(odd){transform:rotate(-.8deg)}
+body.kraft .tile .ic{border:1.5px dashed var(--soft)}
+
+
+/* 頁面切換 */
+.view{display:none}.view.on{display:block}
+.back{display:inline-block;font-size:13px;color:var(--soft);text-decoration:none;margin-bottom:6px;font-family:"Huninn",sans-serif}
+.mini-logo{width:150px;margin:0 auto}
+.mini-logo svg{width:100%;height:auto;display:block}
+.doc-title{text-align:center;margin:6px 0 4px;font-size:22px;letter-spacing:3px}
+.doc-ver{text-align:center;font-size:12px;color:var(--soft);margin-bottom:14px}
+.warn{background:#fbeee6;border:1.5px dashed var(--red);border-radius:8px;padding:12px 14px;font-size:14px;line-height:1.7;margin:4px 0 22px;text-align:center}
+.warn b{color:var(--red)}
+.box{background:var(--card);border-radius:6px;padding:20px 16px 8px;margin:0 0 24px;position:relative;box-shadow:0 2px 0 var(--line)}
+.box::before{content:"";position:absolute;top:-9px;left:22px;width:70px;height:18px;transform:rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+.box:nth-of-type(5n+1){--t1:#e8a98f;--t2:#f0c0aa}
+.box:nth-of-type(5n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+.box:nth-of-type(5n+3){--t1:#e8c983;--t2:#f2dba5}
+.box:nth-of-type(5n+4){--t1:#b9cbd8;--t2:#d3e0e8}
+.box:nth-of-type(5n){--t1:#d4b4cf;--t2:#e6cfe2}
+.box h3{font-size:16px;margin-bottom:8px;letter-spacing:1px}
+.box ul{list-style:none}
+.box li{display:flex;gap:10px;padding:9px 0;border-top:1px dashed var(--line);font-size:15px;line-height:1.65}
+.box li:first-child{border-top:none}
+.box li .e{flex:0 0 24px;font-size:18px;line-height:1.4;text-align:center}
+.hl{background:linear-gradient(transparent 55%,rgba(232,169,143,.55) 55%);font-weight:700}
+.agree{background:var(--card);border-radius:10px;padding:18px 16px;margin-top:8px;text-align:center;box-shadow:0 2px 0 var(--line);border:2px solid var(--ink)}
+.agree p{font-size:15px;margin-bottom:12px}
+.agree label{display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;margin-bottom:14px;cursor:pointer}
+.agree input{width:20px;height:20px;accent-color:#06c755}
+.lineBtn{display:block;text-decoration:none;background:#b8b0a4;color:#fff;font-size:17px;padding:14px;border-radius:30px;pointer-events:none;transition:background .2s;font-family:"Huninn",sans-serif;letter-spacing:1px}
+.lineBtn.ready{background:#06c755;pointer-events:auto}
+.agree small{display:block;margin-top:10px;font-size:12px;color:var(--soft);line-height:1.6}
+
+
+/* 入住須知 */
+.mustbox{background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:16px;margin:4px 0 24px;position:relative}
+.mustbox h3{font-size:16px;margin-bottom:10px}
+.mustbox .row{display:flex;gap:10px;padding:8px 0;border-top:1px dashed var(--line);font-size:15px;line-height:1.65}
+.mustbox .row:first-of-type{border-top:none}
+.mustbox .e{flex:0 0 24px;font-size:18px;text-align:center}
+.big{font-size:20px;font-weight:700;letter-spacing:1px}
+.hint{font-size:13px;color:var(--soft);margin:0 0 12px 4px}
+details.acc{background:var(--card);border-radius:6px;margin-bottom:16px;box-shadow:0 2px 0 var(--line);position:relative}
+details.acc::before{content:"";position:absolute;top:-8px;left:18px;width:54px;height:16px;transform:rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+details.acc:nth-of-type(4n+1){--t1:#e8a98f;--t2:#f0c0aa}
+details.acc:nth-of-type(4n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+details.acc:nth-of-type(4n+3){--t1:#e8c983;--t2:#f2dba5}
+details.acc:nth-of-type(4n){--t1:#b9cbd8;--t2:#d3e0e8}
+details.acc summary{list-style:none;cursor:pointer;padding:16px 16px 14px;font-size:16px;font-weight:700;display:flex;align-items:center;gap:10px}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary .e{font-size:20px}
+details.acc summary::after{content:"＋";margin-left:auto;color:var(--soft);font-weight:400}
+details.acc[open] summary::after{content:"－"}
+details.acc .body{padding:0 16px 16px 46px;font-size:15px;line-height:1.75}
+details.acc .body p+p{margin-top:8px}
+.photo-ph{margin-top:10px;border:1.5px dashed var(--line);border-radius:6px;padding:14px;text-align:center;font-size:12px;color:var(--soft);font-family:"Huninn",sans-serif}
+body:not(.meal) .only-meal,body.meal .no-meal{display:none}
+
+
+.pic{display:block;width:100%;border-radius:6px;margin:10px 0 4px;box-shadow:0 2px 6px rgba(0,0,0,.12);cursor:zoom-in;background:#eee}
+.cap{font-size:12px;color:var(--soft);text-align:center;margin-bottom:6px}
+.step{display:flex;gap:8px;margin-top:12px}
+.step .n{flex:0 0 24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:3px;font-family:"Huninn",sans-serif}
+.navBtn{display:block;text-align:center;text-decoration:none;background:#4b3a2c;color:#fff;border-radius:24px;padding:11px;margin-top:14px;font-family:"Huninn",sans-serif;letter-spacing:1px}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20;padding:10px}
+.zoom.show{display:flex}
+.zoom img{max-width:100%;max-height:100%;border-radius:4px}
+details.acc .body{padding-left:16px}
+
+
+.roomBtn{display:block;width:100%;text-align:left;background:var(--card);border:none;border-radius:6px;padding:16px;margin-bottom:14px;font:inherit;color:inherit;font-size:17px;box-shadow:0 2px 0 var(--line);cursor:pointer}
+.roomBtn small{display:block;font-size:13px;color:var(--soft);margin-top:2px}
+.linkcard{display:block;text-decoration:none;color:inherit;background:var(--card);border-radius:6px;padding:14px 16px;margin-bottom:16px;box-shadow:0 2px 0 var(--line);font-size:15px}
+
+
+/* 交通與租車 */
+.biz{padding:12px 0;border-top:1px dashed var(--line)}
+.biz:first-of-type{border-top:none}
+.biz .nm{font-weight:700;font-size:16px;margin-bottom:6px}
+.biz .row2{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.tel{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:#205E47;border-radius:20px;padding:8px 14px;font-size:16px;font-family:"Huninn",sans-serif;letter-spacing:.5px}
+.cp{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:16px;padding:6px 10px;cursor:pointer;font-family:"Huninn",sans-serif}
+.ext{display:inline-block;text-decoration:none;color:#7A5C3E;border:1.5px solid #7A5C3E;border-radius:20px;padding:6px 12px;font-size:14px;font-family:"Huninn",sans-serif}
+.note{font-size:13px;color:var(--soft);line-height:1.7;margin-top:6px}
+.tipbox{background:#eef4ec;border:1.5px dashed #86a27b;border-radius:8px;padding:12px 14px;margin:10px 0 4px;font-size:14px;line-height:1.75}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:rgba(40,30,20,.9);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;display:none;z-index:30}
+
+
+/* 散步地圖 */
+.walkmeta{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 6px}
+.stops{list-style:none;margin:8px 0 4px;padding:0 0 0 14px;border-left:3px solid #c9dcc3}
+.stops li{display:flex;gap:10px;padding:3px 0;font-size:15px;position:relative}
+.stops li::before{content:"";position:absolute;left:-20.5px;top:11px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid #86a27b}
+.stops .tm{font-family:"Huninn",sans-serif;min-width:48px;color:var(--soft)}
+.stops li.me{font-weight:700;color:#205E47}.stops li.me .tm{color:#205E47}
+.stops li.me::before{background:var(--red);border-color:var(--red)}
+.linkbtn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:#205E47;border-radius:20px;padding:9px 16px;font-size:15px;font-family:"Huninn",sans-serif;margin:6px 0 2px}
+.how{margin:8px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.75}
+.how li{display:block;padding:6px 0;border-top:1px dashed var(--line)}.how li:first-child{border-top:none}
+.hsw{position:relative;margin-top:8px}.hsw img{display:block;width:100%}
+.hs{position:absolute;border-radius:12px;-webkit-tap-highlight-color:rgba(32,94,71,.25)}
+.hs:active{background:rgba(32,94,71,.18);outline:2px dashed #205E47}
+.navlist{display:grid;gap:8px;margin:10px 0 4px}
+.navbtn{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;align-items:center;text-decoration:none;color:var(--ink);background:#eef6fb;border:1px solid #c6dfee;border-radius:12px;padding:9px 12px}
+.navbtn b{font-size:16px}.navbtn small{grid-column:1;font-size:13px;color:var(--soft)}
+.navbtn span{grid-row:1/3;grid-column:2;color:#fff;background:#2f7fb0;border-radius:16px;padding:6px 12px;font-size:14px;font-family:"Huninn",sans-serif}
+/* 私藏推薦 */
+.pk-hero{position:relative;margin:4px auto 10px;width:94%;transform:rotate(-1deg);background:#fff;padding:8px;border-radius:6px;box-shadow:0 3px 10px rgba(80,60,30,.15)}
+.pk-hero img{display:block;width:100%;border-radius:3px}
+.tape{position:absolute;width:86px;height:24px;top:-11px;opacity:.85;border-radius:2px;z-index:2}
+.tape.pk{background:repeating-linear-gradient(45deg,#f2b8b5 0 6px,#f8d3d0 6px 12px)}
+.tape.bl{background:repeating-linear-gradient(90deg,#a9c9e3 0 6px,#cfe2f1 6px 12px)}
+.tape.ye{background:repeating-linear-gradient(45deg,#f3d68a 0 6px,#f8e6b3 6px 12px)}
+.tape.gr{background:repeating-linear-gradient(90deg,#b9d3ad 0 6px,#d7e7cf 6px 12px)}
+.pk-intro{font-size:16px;line-height:1.75;margin:6px 4px 18px}
+.pk-cat{display:inline-block;font-family:"Huninn",sans-serif;font-size:17px;font-weight:700;background:var(--card);border:1.5px dashed var(--red);color:var(--red);padding:6px 16px 6px 14px;border-radius:4px 18px 18px 4px;margin:14px 0 6px;transform:rotate(-1.5deg)}
+.pk{margin:18px 0 26px}
+.pk-pic{position:relative;background:#fff;padding:7px 7px 9px;border-radius:5px;box-shadow:0 3px 10px rgba(80,60,30,.16);width:84%}
+.pk-pic img{display:block;width:100%;border-radius:3px}
+.pk.l .pk-pic{margin-right:auto;transform:rotate(-1.8deg)}
+.pk.r .pk-pic{margin-left:auto;transform:rotate(1.6deg)}
+.pk.wide .pk-pic{width:98%;margin:0 auto;transform:rotate(-.6deg)}
+.pk-pic .tape{left:50%;margin-left:-43px}
+.pk-note{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px 12px;margin-top:-14px;box-shadow:0 2px 6px rgba(80,60,30,.08)}
+.pk.l .pk-note{margin-left:10%}.pk.r .pk-note{margin-right:10%}.pk.wide .pk-note{margin-left:3%;margin-right:3%}
+.pk-note h3{margin:4px 0 2px;font-size:18px;font-family:"Huninn",sans-serif}
+.pk-note .q{font-size:15px;color:var(--red);margin:2px 0 8px}
+.pk-note p{font-size:16px;line-height:1.7;margin:0 0 8px}
+.sticker{display:inline-block;font-size:14px;background:#fff6c9;border:1px solid #ecd98a;padding:4px 10px;border-radius:3px;transform:rotate(-2deg);box-shadow:1px 2px 3px rgba(0,0,0,.08);margin:4px 0 6px}
+.hot{display:inline-block;font-family:"Huninn",sans-serif;font-size:15px;font-weight:700;color:#fff;background:#d4533f;padding:5px 12px;border-radius:16px;margin:2px 0 8px}
+.pk-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.pk-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;text-decoration:none;font-family:"Huninn",sans-serif;font-size:15px;color:#fff;background:#205E47}
+.pk-links a.o{background:#fff;color:#205E47;border:1.5px solid #205E47}
+.pk-end{font-size:15px;line-height:1.75;text-align:center;margin:10px 6px 6px}
+/* 生活便利・季節 */
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+.big2 a{display:block;text-align:center;text-decoration:none;background:#fdeceb;border:1.5px solid #e2a29e;border-radius:10px;padding:10px 4px;color:var(--red)}
+.big2 b{display:block;font-size:30px;font-family:"Huninn",sans-serif;line-height:1.1}
+.big2 span{font-size:13px;color:var(--ink)}
+.nav2{display:inline-flex;align-items:center;gap:4px;text-decoration:none;border-radius:20px;padding:8px 14px;font-size:15px;font-family:"Huninn",sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.ltip{background:#f6efe2;border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.7;margin:6px 0 4px}
+.now{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:14px 16px;margin-bottom:24px;text-align:center}
+.now small{display:block;font-size:13px;color:var(--soft);font-family:"Huninn",sans-serif}
+.now b{display:block;font-size:20px;margin:4px 0}
+.now p{font-size:14px;line-height:1.7}
+.season{position:relative;padding:14px 0 12px 64px;border-top:1px dashed var(--line);min-height:70px}
+.box h3+.season{border-top:none}
+.astro{margin-top:6px;font-size:14px;line-height:1.7}
+.astro div{display:flex;justify-content:space-between;gap:8px;border-top:1px dotted var(--line);padding:3px 0}
+.astro div:first-child{border-top:none}.astro .soon{color:#c4161c;font-weight:700}
+.astro .tag{font-size:12px;border-radius:10px;padding:0 8px;white-space:nowrap;align-self:center}
+.astro .good{background:#dcefe3;color:#1d4a31}.astro .bad{background:#f1e4cf;color:#6b4a14}
+.now .nx strong{color:var(--ink)}
+.now .nx{text-align:left;font-size:14px;line-height:1.8;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
+.season .m{position:absolute;left:0;top:14px;width:52px;text-align:center;font-family:"Huninn",sans-serif;font-size:13px;line-height:1.3;background:var(--paper);border-radius:8px;padding:6px 2px}
+.season .m b{display:block;font-size:17px}
+.season h4{font-size:16px;margin-bottom:3px}
+.season p{font-size:14px;line-height:1.7}
+.season.hi .m{background:#2f6b47;color:#fff}
+.season.hi h4::after{content:"　← 現在";color:#c4161c;font-size:13px;font-family:"Huninn",sans-serif}
+.slink{display:inline-block;margin-top:6px;font-size:14px;color:#2f6b47;font-family:"Huninn",sans-serif}
+.chip{font-size:13px;background:#eef4ec;border:1px solid #c9dcc3;color:#3e5a3a;border-radius:14px;padding:3px 10px;font-family:"Huninn",sans-serif}
+.zoom.pan{overflow:auto;align-items:flex-start;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.zoom.pan img{max-width:none;max-height:none;width:230vw}
+.zoomclose{position:fixed;top:12px;right:12px;z-index:21;background:rgba(255,255,255,.92);border:none;border-radius:20px;padding:8px 14px;font:inherit;font-size:14px;display:none}
+.zoom.show~.zoomclose{display:block}
+
+/* 彈出視窗 */
+.modal{position:fixed;inset:0;background:rgba(40,30,20,.45);display:none;align-items:flex-end;justify-content:center;z-index:9}
+.modal.show{display:flex}
+.sheet{background:var(--card);width:100%;max-width:480px;border-radius:18px 18px 0 0;padding:22px 20px 34px;min-height:40vh}
+.sheet h3{font-size:18px;margin-bottom:10px}
+.sheet p{font-size:14px;color:var(--soft);line-height:1.8}
+.sheet button{margin-top:18px;font:inherit;border:1px solid var(--line);background:var(--paper);padding:8px 18px;border-radius:20px;cursor:pointer;color:var(--ink)}
+</style>
+</head>
+<body class="kraft">
+
+<!-- 民宿圖：依實景簡化（山稜線＋白色方盒建築＋上方玻璃屋＋紅門＋右側松樹） -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="scene" viewBox="0 0 240 130">
+    <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 78 L18 54 L30 47 L42 24 L51 18 L60 27 L72 40 L84 51 L97 45 L108 37 L118 30 L126 34 L134 21 L142 30 L152 25 L164 39 L180 44 L196 51 L214 56 L240 68 V121 H0Z" fill="var(--mf)" stroke="none"/>
+      <path d="M0 78 L18 54 L30 47 L42 24 L51 18 L60 27 L72 40 L84 51 L97 45 L108 37 L118 30 L126 34 L134 21 L142 30 L152 25 L164 39 L180 44 L196 51 L214 56 L240 68" fill="none" stroke-width="2.2"/>
+      <path d="M46 40 l6 10 M128 36 l5 8 M150 32 l6 10" fill="none" stroke-width="1.2" opacity=".45"/>
+      <path d="M198 121 L205 92 L212 121 Z M212 121 L220 84 L228 121 Z" fill="var(--tf)" stroke-width="1.6"/>
+      <g fill="var(--hf)" stroke-width="1.8">
+        <rect x="22" y="88" width="98" height="33"/>
+        <rect x="74" y="61" width="46" height="27"/>
+        <rect x="120" y="82" width="74" height="39"/>
+      </g>
+      <path d="M18 88 H122 M116 82 H197" fill="none" stroke-width="3"/>
+      <path d="M28 90 V121 M60 90 V121 M92 90 V121 M140 85 V121" fill="none" stroke-width="2"/>
+      <path d="M90 65 H116 V81 H90 Z M98.7 65 V81 M107.3 65 V81" fill="none" stroke-width="1.3"/>
+      <path d="M78 61 V88 M82 61 V88" fill="none" stroke-width="1" opacity=".6"/>
+      <rect x="37" y="97" width="15" height="17" fill="none" stroke-width="1.3"/>
+      <rect x="166" y="92" width="18" height="22" fill="none" stroke-width="1.3"/>
+      <path d="M154 91 V117" fill="none" stroke-width="2.6"/>
+      <rect x="103" y="101" width="7" height="20" fill="var(--df)" stroke-width="1.2"/>
+      <rect x="126" y="101" width="7" height="20" fill="var(--df)" stroke-width="1.2"/>
+      <path d="M2 121 H238" fill="none" stroke-width="2"/>
+      <path d="M30 126 h6 M70 127 h8 M150 126 h7 M196 127 h6" fill="none" stroke-width="1.2" opacity=".5"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="view" id="v-home">
+<div class="wrap">
+
+  <header>
+    <div class="logo-box">
+
+      <svg class="lg-3" viewBox="0 0 240 130" aria-label="民宿彩色標誌"><use href="#scene"/></svg>
+    </div>
+    <h1>山腳下的金剛芭比</h1>
+    <div class="sub">長濱・旅人小冊</div>
+  </header>
+
+  <section class="must">
+    <h2>📌 一定要知道的事</h2>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>🕒</span><span>Check in <b>15:00</b> 後／Check out <b>11:00</b> 前</span></div>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>🍳</span><span>早餐 <b>8:30</b> 上菜，用餐到 <b>9:30</b></span></div>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>☕</span><span>憩茶室開放到 <b>21:00</b>；21:00 後走廊熄燈</span></div>
+  </section>
+
+  <div class="sec-title">需要時再點開</div>
+  <div class="grid" id="grid"></div>
+
+  <footer>山腳下的金剛芭比民宿<br>台東・長濱</footer>
+</div>
+</div>
+
+
+
+<!-- ===== 入住須知（#checkin 未訂餐／#checkin-meal 有訂餐）===== -->
+<div class="view" id="v-checkin">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">入住須知</h2>
+  <div class="doc-ver">期待與您相見 🏔</div>
+
+  <div class="mustbox">
+    <h3>📌 一定要知道</h3>
+    <div class="row"><span class="e">🕒</span><span>Check in 下午 <span class="big">3:00</span> 之後即可入住<br>Check out <span class="big">11:00</span> 前</span></div>
+    <div class="row"><span class="e">🚗</span><span>開車來請<b>照我們建議的路線</b>，Google 自己選的路可能會帶您走難開的小路。<br><a class="navBtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%B1%E8%85%B3%E4%B8%8B%E7%9A%84%E9%87%91%E5%89%9B%E8%8A%AD%E6%AF%94%E6%B0%91%E5%AE%BF&amp;waypoints=23.333130%2C121.455849%7C23.333564%2C121.448499&amp;travelmode=driving">📍 照建議路線導航到民宿</a><span style="display:block;font-size:13px;color:var(--soft);margin-top:2px">地圖上的 2 個「停靠點」是轉彎處，照著開就好，不用停車。</span></span></div>
+    <div class="row"><span class="e">🌙</span><span>晚上沒有路燈，天黑後才抵達的話，開車要小心一點唷。</span></div>
+    <div class="row"><span class="e">🍳</span><span>早餐 <b>8:30</b> 上菜，用餐到 <b>9:30</b>。<br>☕ 早餐飲料請在<span class="hl">早餐當天凌晨 4:00 前</span>填好選單（連結在 LINE 訊息裡），沒填的話會為您準備熱紅茶。</span></div>
+    <div class="row only-meal"><span class="e">🍽</span><span>Liberation 晚餐 <b>18:00</b> 上菜，在民宿內用餐。</span></div>
+  </div>
+
+  <p class="hint">以下需要時再點開 👇</p>
+
+  <details class="acc">
+    <summary><span class="e">🚗</span>怎麼開到民宿</summary>
+    <div class="body">
+      <div class="step"><span class="n">1</span><span>從台 11 線轉往民宿，建議走<b>「忠孝路」</b>，比較好開，路也比較明顯。</span></div>
+      <img class="pic" src="img/map.jpg" alt="路線地圖" loading="lazy"><div class="cap">紅線是建議路線，紅圈處就是要轉彎的地方（點圖可放大）</div>
+      <div class="step"><span class="n">2</span><span>一路開，會經過這棟<b>綠色屋頂的白色房子</b>。</span></div>
+      <img class="pic" src="img/house.jpg" alt="綠色屋頂的白色房子" loading="lazy">
+      <div class="step"><span class="n">3</span><span>過了白房子後，在<b>第四根電線桿</b>處會看到「金剛大道」指標，請<b>右轉</b>。</span></div>
+      <img class="pic" src="img/sign.jpg" alt="金剛大道指標" loading="lazy"><div class="cap">紅圈：電線桿上的「金剛大道」指標</div>
+      <a class="navBtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%B1%E8%85%B3%E4%B8%8B%E7%9A%84%E9%87%91%E5%89%9B%E8%8A%AD%E6%AF%94%E6%B0%91%E5%AE%BF&amp;waypoints=23.333130%2C121.455849%7C23.333564%2C121.448499&amp;travelmode=driving">📍 照建議路線導航到民宿</a>
+      <div class="cap">已幫您設定走忠孝路的路線，Google 地圖會顯示 2 個「停靠點」，照著開就好，不用停車。</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🅿️</span>停車注意</summary>
+    <div class="body">
+      <p>請把車停在<b>左側草地停車區</b>，盡量靠樹籬停放。</p>
+      <p><span class="hl">車道請保持暢通，不要停在車道上</span>，方便其他房客進出，謝謝您的配合！</p>
+      <img class="pic" src="img/parking.jpg" alt="停車位置說明" loading="lazy"><div class="cap">綠框 ①～④ 是停車位，紅色是車道（點圖可放大）</div>
+      <p>除了停車區以外，草皮下都沒有碎石，是<b>濕軟的泥土</b>。請盡量不要把車開進非停車區的草皮，輪胎很容易卡死。</p>
+      <p>這裡拖吊車不好叫，叫一次大約 <span class="hl">10,000 元</span>。</p>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">⏰</span>提早到了怎麼辦？</summary>
+    <div class="body">
+      <p>附近有兩間 7-11 和全家，3 點前可以先去那裡免費休息一下。</p>
+      <a class="navBtn" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%87%91%E5%89%9B%E9%96%80%E5%B8%82%20%E9%95%B7%E6%BF%B1">📍 導航到 7-11 金剛門市</a>
+      <a class="navBtn" href="https://www.google.com/maps/dir/?api=1&destination=%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97%20%E9%95%B7%E6%BF%B1%E9%87%91%E5%89%9B%E5%BA%97">📍 導航到 全家 長濱金剛店</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🍳</span>早餐</summary>
+    <div class="body">
+      <p>早上 <b>8:30</b> 上菜，用餐到 <b>9:30</b>，請把握最佳賞味期。</p>
+      <p>早餐飲料選單連結在 LINE 訊息裡，請在<b>早餐當天凌晨 4:00 前</b>填寫；沒填的話會為您準備熱紅茶。</p>
+      <p>無法在 9:30 前用餐的話，請<b>提早一天</b>告知，會退您 100 元／人。</p>
+    </div>
+  </details>
+
+  <details class="acc only-meal">
+    <summary><span class="e">🍽</span>晚餐（Liberation）</summary>
+    <div class="body"><p>晚餐 <b>18:00</b> 上菜，在民宿內用餐。</p></div>
+  </details>
+
+  <details class="acc no-meal">
+    <summary><span class="e">🍽</span>晚餐怎麼解決？</summary>
+    <div class="body"><p>長濱的餐廳不多，大部分要事先預訂，記得先做好安排喔。</p><p>🍽 民宿的 <b>Liberation 餐廳</b>也有提供晚餐，<span class="hl">800 元／人</span>，18:00 上菜。需要的話請<b>提早</b>在 LINE 告訴我們（不接受當日預約）。</p></div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🧊</span>冰塊</summary>
+    <div class="body"><p>民宿沒有製冰機，有販售衛生冰塊，一包 50 元。</p></div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">📶</span>WiFi</summary>
+    <div class="body"><p>WiFi 密碼已寫在 LINE 訊息裡，也可以直接問我們 😊</p></div>
+  </details>
+
+  <footer>謝謝您 🙏<br>山腳下的金剛芭比民宿・台東長濱</footer>
+</div>
+</div>
+
+
+<!-- ===== 自行入住（#self 選房／#self-guanxingge／#self-haishe／#self-daoxiangju）===== -->
+<div class="view" id="v-self">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">自行入住說明</h2>
+  <div id="selfBody"></div>
+  <footer>謝謝您 🙏<br>山腳下的金剛芭比民宿・台東長濱</footer>
+</div>
+</div>
+
+
+<!-- ===== 憩茶室（#tea）===== -->
+<div class="view" id="v-tea">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">憩茶室</h2>
+  <div class="doc-ver">歡迎來坐坐、喝杯茶 ☕</div>
+
+  <div class="mustbox">
+    <h3>📌 開放時間</h3>
+    <div class="row"><span class="e">🕘</span><span>聚會聊天開放到<span class="hl">晚上 9:00</span>，避免影響其他客人休息。<br><small style="color:var(--soft)">民宿保有調整開放時間的權利。</small></span></div>
+  </div>
+
+  <section class="box"><h3>🚶 怎麼走</h3><ul><li><span class="e">👉</span><span>從一樓<b>樓梯旁的走道</b>走到底，<b>左手邊</b>就是憩茶室。</span></li></ul>
+    <img class="pic" src="img/walkway.jpg" alt="通往憩茶室的走道"><div class="cap">樓梯旁的走道，一直走到底</div>
+    <img class="pic" src="img/teahouse.jpg" alt="憩茶室"><div class="cap">紅圈：冷熱水飲水機（點圖可放大）</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🆓 免費自取</h3><ul>
+    <li><span class="e">💧</span><span>飲水機冷熱水</span></li>
+    <li><span class="e">🍪</span><span>零食、茶包、咖啡包</span></li>
+    <li><span class="e">🍵</span><span>冬天準備熱飲、夏天準備冰飲（冰飲放在公用冰箱）</span></li>
+    <li><span class="e">🙏</span><span>以上都是隨意提供、數量有限，請大家<b>珍惜、斟酌取用</b>，留一些給其他客人喔。</span></li>
+  </ul></section>
+
+  <section class="box"><h3>💰 付費飲品</h3><ul>
+    <li><span class="e">🥤</span><span>冰箱裡的<b>汽水和酒</b>需要付費，價目表貼在冰箱上（價格可能調整，以現場為準）。</span></li>
+  </ul></section>
+
+  <footer>山腳下的金剛芭比民宿<br>台東・長濱</footer>
+</div>
+</div>
+
+
+<!-- ===== 搭火車來長濱（#transport）===== -->
+<div class="view" id="v-transport">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">搭火車來長濱</h2>
+  <div class="doc-ver">玉里・長濱 交通與租車資訊 🚆</div>
+
+  <section class="box"><h3>🚕 一、玉里－長濱｜計程車接送</h3>
+    <div class="biz"><div class="nm">賴鈺玫</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=lai">📞 0921-531693</a><button type="button" class="cp" data-n="0921-531693">複製</button></div></div>
+    <div class="biz"><div class="nm">林毓師</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=lin">📞 0927-271995</a><button type="button" class="cp" data-n="0927-271995">複製</button></div></div>
+    <div class="tipbox">💡 <b>推薦玩法：計程車＋長濱租機車</b><br>
+      從玉里火車站搭計程車到長濱，先在<b>金剛好事館</b>下車租機車，再請司機幫忙把行李送到民宿。<br>
+      這樣不用騎機車載著大行李走玉長公路，到了長濱也能自由騎車探索周邊。<br>
+      <span style="color:var(--soft)">（請事先和計程車司機說好這樣安排）</span></div>
+    <div class="biz"><div class="nm">長濱鄉農會金剛好事館｜機車出租</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=jingang">📞 089-832289</a><button type="button" class="cp" data-n="089-832289">複製</button></div></div>
+  </section>
+
+  <section class="box"><h3>🍽️ 二、長濱在地｜短程接駁</h3>
+    <div class="biz"><div class="nm">李小豪</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=li">📞 0926-763298</a><button type="button" class="cp" data-n="0926-763298">複製</button></div><div class="note">適合外出用餐、飲酒後不方便自己開車，或其他短程接送需求。請事先確認接送時間及費用。</div></div>
+  </section>
+
+  <section class="box"><h3>🛵 三、玉里火車站｜機車出租</h3>
+    <div class="biz"><div class="nm">TR9 玉里租車站</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=tr9">📞 03-888-9683</a><button type="button" class="cp" data-n="03-888-9683">複製</button></div><div class="row2"><a class="ext" href="https://www.klook.com/zh-TW/activity/49743-hualien-yuli-scooter-rental-railway-station-pick-up/" target="_blank" rel="noopener noreferrer">🔗 Klook 預約</a></div></div>
+    <div class="biz"><div class="nm">億元機車出租</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=yiyuan">📞 0937-991-205</a><button type="button" class="cp" data-n="0937-991-205">複製</button></div></div>
+    <div class="biz"><div class="nm">自由行租車行</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=ziyou">📞 03-888-7879</a><button type="button" class="cp" data-n="03-888-7879">複製</button></div></div>
+    <div class="biz"><div class="nm">國聯機車行</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=guolian">📞 03-888-2523</a><button type="button" class="cp" data-n="03-888-2523">複製</button></div></div>
+  </section>
+
+  <section class="box"><h3>🚗 四、玉里火車站｜汽車出租</h3>
+    <div class="biz"><div class="nm">格上租車－玉里站</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=carplus">📞 03-888-8787</a><button type="button" class="cp" data-n="03-888-8787">複製</button></div><div class="row2"><a class="ext" href="https://www.car-plus.com.tw/" target="_blank" rel="noopener noreferrer">🔗 官方網站</a></div></div>
+    <div class="biz"><div class="nm">TR9 玉里租車站</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=tr9">📞 03-888-9683</a><button type="button" class="cp" data-n="03-888-9683">複製</button></div><div class="row2"><a class="ext" href="https://gogoout.com/zh-tw/shops/925" target="_blank" rel="noopener noreferrer">🔗 線上預約</a></div></div>
+  </section>
+
+  <section class="box"><h3>🚌 五、台灣好行 309｜玉長豐濱線</h3>
+    <p style="margin:4px 0 8px;font-size:15px;line-height:1.75">從玉里火車站出發、翻過海岸山脈繞一圈的觀光公車，車上有導覽員，在幾個景點會停留讓大家下車走走。<b>一天只有一班</b>，請提前上網訂位。</p>
+    <div class="walkmeta"><span class="chip">每天 1 班</span><span class="chip">繞一圈回玉里</span><span class="chip">網路訂位</span></div>
+    <ul class="stops">
+      <li><span class="tm">10:50</span>玉里火車站 發車</li>
+      <li><span class="tm">11:05</span>安通溫泉</li>
+      <li><span class="tm">11:25</span>寧埔休憩區</li>
+      <li><span class="tm">11:35</span>長濱鄉公所</li>
+      <li><span class="tm">12:00</span>奚卜蘭遊客中心</li>
+      <li><span class="tm">13:05</span>石梯坪</li>
+      <li><span class="tm">14:15</span>北回歸線</li>
+      <li class="me"><span class="tm">14:55</span>金剛大道（離民宿最近）</li>
+      <li><span class="tm">15:30</span>金剛好事館</li>
+      <li><span class="tm">16:05</span>長濱鄉公所</li>
+      <li><span class="tm">16:15</span>寧埔休憩區</li>
+      <li><span class="tm">16:35</span>安通溫泉</li>
+      <li><span class="tm">16:50</span>玉里火車站 抵達</li>
+    </ul>
+    <div class="tipbox">💡 <b>住我們這裡怎麼搭？</b>
+      <ul class="how">
+        <li>➡️ <b>來的那天</b>：玉里火車站搭 10:50 的車，跟著繞一圈，<b>14:55 在「金剛大道」下車</b>。這站離民宿最近，時間也剛好接上 15:00 入住。</li>
+        <li>⬅️ <b>回去那天</b>：可以依上面的時刻表，選一站上車回玉里。提醒您，<b>退房時間是早上 11:00</b>。</li>
+      </ul>
+      <div style="font-size:14px;margin-top:6px">🚶 <b>下車後怎麼走？</b>站牌就在金剛大道的涼亭旁，沿著小徑（粉紅點點）走到民宿，<b>約 5 分鐘</b>。</div>
+      <img class="pic map" src="img/arrive.jpg" alt="從金剛大道站走小徑到民宿" loading="lazy" style="margin-top:8px">
+      <div style="font-size:13px;color:var(--soft);margin-top:4px">⚠️ 小徑可以拖行李，但<b>有點陡、路面不太平</b>，請慢慢走。點圖可放大；完整路線見<a href="#walk" style="color:#205E47">散步・看海地圖</a>。</div></div>
+    <a class="linkbtn" href="https://tts.sdbus.tw/bus" target="_blank" rel="noopener">🎫 台灣好行官網訂位</a>
+    <div class="cap" style="text-align:left">超商已不售票，只能在官網購票、劃位。時刻與票價以官網為準。</div>
+  </section>
+
+  <section class="box"><h3>🚐 六、長濱鄉幸福巴士</h3>
+    <p style="margin:4px 0 8px;font-size:15px;line-height:1.75">鄉公所開的小巴，主要載鄉親到玉里看病、採買，沿途停玉里火車站。採<b>預約制</b>，旅客只能「搭便車」：<b>當天剛好有鄉親預約、時間又對得上</b>，才能一起搭。</p>
+    <div class="tipbox">💡 <b>怎麼問？</b><br>
+      請在搭車前幾天<b>打電話給長濱鄉公所</b>，說明想搭的日期、時間和上下車地點，請公所幫忙看當天有沒有車可以一起搭。</div>
+    <div class="biz"><div class="nm">長濱鄉公所</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=town">📞 089-832139</a><button type="button" class="cp" data-n="089-832139">複製</button></div></div>
+    <div class="cap" style="text-align:left">不一定每次都有車，建議同時安排其他交通方式備用。</div>
+  </section>
+
+<div class="warn" style="text-align:left">📌 <b style="color:var(--ink)">溫馨提醒</b><br>
+    以上資訊提供旅人自行聯繫參考。租車車款、取還車時間、接送費用及服務範圍，請直接向各業者確認，並建議<b>提前預約</b>。<br>
+    <span style="font-size:13px;color:var(--soft)">點綠色電話按鈕會先開啟撥號頁，再按「📞 撥打電話」即可撥出；也可以按「複製」自行撥打。</span></div>
+
+  <footer>山腳下的金剛芭比民宿<br>台東・長濱</footer>
+</div>
+</div>
+
+
+<!-- ===== 周邊散步地圖（#walk）===== -->
+<div class="view" id="v-walk">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">散步・看海地圖</h2>
+  <div class="doc-ver">走路散步，或沿著台11線去看海 🌊</div>
+
+  <section class="box"><h3>🌾 路線一｜望海亭・稻田環線</h3>
+    <div class="walkmeta"><span class="chip">約 4 公里</span><span class="chip">慢慢走約 1 小時</span><span class="chip">順時針</span></div>
+    <img class="pic map" src="img/walk1.jpg" alt="周邊散步地圖 路線一" loading="lazy">
+    <div class="cap">點圖可放大，左右滑動看細節</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🐕 路線二｜小徑・金剛大道環線</h3>
+    <div class="walkmeta"><span class="chip">約 3 公里</span><span class="chip">慢慢走約 45 分鐘</span><span class="chip">順時針</span></div>
+    <img class="pic map" src="img/walk2.jpg" alt="周邊散步地圖 路線二" loading="lazy">
+    <div class="cap">經過金剛大道兩側的層層稻田；點圖可放大</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🌊 看海地圖｜沿著台11線看海</h3>
+    <div class="walkmeta"><span class="chip">開車／騎車</span><span class="chip">點景點直接導航</span></div>
+    <div class="hsw"><img class="pic" src="img/sea.jpg?v=2" alt="長濱看海地圖" loading="lazy"><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%98%9F%E9%BE%8D%E8%8A%B1%E5%9C%92%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:5.9%;top:14.7%;width:31.2%;height:11.4%" aria-label="導航到星龍花園"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%B1%E6%96%B9%E8%97%8D%E7%81%A3%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:66.4%;top:27.4%;width:32.2%;height:7.2%" aria-label="導航到東方藍灣"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%A7%E5%9F%94%E4%BC%91%E6%86%A9%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:45.9%;top:38.8%;width:51.8%;height:10.7%" aria-label="導航到寧埔休憩區"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A0%BA%E6%A9%8B%E4%BC%91%E6%81%AF%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:70.3%;top:51.1%;width:26.9%;height:7.8%" aria-label="導航到堺橋休息區"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%83%8F%E7%9F%B3%E9%BC%BB%E6%BC%81%E6%B8%AF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:44.9%;top:62.5%;width:48.8%;height:12.4%" aria-label="導航到烏石鼻涼亭"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AF%94%E8%A5%BF%E9%87%8C%E5%B2%B8%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%88%90%E5%8A%9F%E9%8E%AE&travelmode=driving" style="left:43.0%;top:76.5%;width:50.8%;height:13.4%" aria-label="導航到比西里岸"></a></div>
+    <div class="cap">👆 點地圖上的<b>景點名稱</b>會直接開啟 Google 地圖導航；點其他地方可放大</div>
+    <div class="navlist"><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%98%9F%E9%BE%8D%E8%8A%B1%E5%9C%92%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>星龍花園</b><small>在山上喝杯咖啡看海</small><span>導航 ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%B1%E6%96%B9%E8%97%8D%E7%81%A3%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>東方藍灣</b><small>台11線 84.1K｜秘境海灘・可下水</small><span>導航 ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%A7%E5%9F%94%E4%BC%91%E6%86%A9%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>寧埔休憩區</b><small>平緩沙岸・可以踏浪、親近海水</small><span>導航 ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A0%BA%E6%A9%8B%E4%BC%91%E6%81%AF%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>堺橋休息區</b><small>海灣・礁岩景觀</small><span>導航 ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%83%8F%E7%9F%B3%E9%BC%BB%E6%BC%81%E6%B8%AF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>烏石鼻涼亭</b><small>看海，也看漁港</small><span>導航 ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AF%94%E8%A5%BF%E9%87%8C%E5%B2%B8%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%88%90%E5%8A%9F%E9%8E%AE&travelmode=driving"><b>比西里岸</b><small>圓潤小卵石海岸・可以走近海水踩踩浪花</small><span>導航 ➜</span></a></div>
+    <div class="ltip" style="margin-top:10px">⚠️ 請留意海浪與潮汐，<b>勿貿然下水</b>。</div>
+  </section>
+
+  <div class="warn" style="text-align:left">📌 <b style="color:var(--ink)">散步小提醒</b><br>
+    記得帶水、做好防曬、戴帽子。<br>這裡晚上沒有路燈，散步建議白天出發。</div>
+
+  <footer>山腳下的金剛芭比民宿<br>台東・長濱</footer>
+</div>
+</div>
+
+<!-- ===== 私藏推薦（#picks）===== -->
+<div class="view" id="v-picks">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <h2 class="doc-title" style="position:absolute;left:-9999px">山腳下的金剛芭比｜私藏推薦</h2>
+  <div class="pk-hero"><span class="tape pk" style="left:18%"></span><span class="tape bl" style="right:16%;transform:rotate(4deg)"></span>
+    <img src="img/pick0.jpg" alt="山腳下的金剛芭比｜私藏推薦：最近喜歡的東海岸好味道"></div>
+  <p class="pk-intro">有些好東西，是自己吃過、喜歡，才想推薦給來長濱的旅人。這裡沒有排行榜，只有我們平常愛吃、也願意一去再去的口袋名單。</p>
+
+  <div class="pk-cat">🛍️ 帶一點長濱回家</div>
+
+  <div class="pk l" data-k="rice">
+    <div class="pk-pic"><span class="tape ye"></span><img src="img/pick1.jpg" alt="194香米插畫：一碗冒著熱氣的白飯與稻穗" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>穗記碾米廠｜194香米</h3>
+      <div class="q">我心目中，台灣最好吃的米就在長濱。</div>
+      <p>長濱的稻米一年一作，有較長的休耕時間。我們特別喜歡194香米，煮起來香，吃起來又特別Q彈。推薦直接到碾米廠購買，少了中間的銷售環節，價格也很實在。來長濱，除了帶走風景，也可以帶一包好米回家。</p>
+      <span class="sticker">帶一包好米回家 ♡</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk wide" data-k="shrimp">
+    <div class="pk-pic"><span class="tape bl"></span><img src="img/pick2.jpg" alt="月光海下，戶外木桌上的一盤熟白蝦和一杯酒" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>藏濱水產 × 新東洋養殖場｜熟白蝦</h3>
+      <div class="q">不沾醬，就很好吃的鮮甜白蝦。</div>
+      <p>藏濱使用海水養殖白蝦，我們很喜歡蝦肉吃起來的鮮甜。推薦買熟白蝦，退冰後直接剝殼吃，不用特別料理，也不需要沾醬。</p>
+      <p>之前有旅人買了熟白蝦，再帶幾瓶喜歡的酒，坐在民宿戶外，一邊剝蝦、一邊喝酒，欣賞月光海。我們覺得，這也是一種很棒的長濱晚餐。♡</p>
+      <span class="sticker" style="transform:rotate(1.5deg)">月光海 × 白蝦 × 一杯喜歡的酒</span>
+      <div style="font-size:14px;color:var(--soft);margin:2px 0 6px">ℹ️ 這裡是冷凍水產零售，不是餐廳，沒有代客料理，也沒有現撈活蝦。</div>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk-cat" style="transform:rotate(1deg)">💛 最近的心頭好</div>
+
+  <div class="pk r" data-k="kavalan">
+    <div class="pk-pic"><span class="tape pk"></span><img src="img/pick3.jpg" alt="來去噶瑪蘭插畫：大片玻璃窗外是太平洋，桌上有海鮮料理" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>豐濱｜來去噶瑪蘭餐廳</h3>
+      <div class="q">有海景、有好料理，價格也讓人開心。</div>
+      <p>這家海鮮餐廳十幾年前就頗有名氣，疫情期間曾經休息，後來又重新開幕。現在的用餐空間在二樓，三面大片玻璃窗，坐著吃飯就能欣賞漂亮的太平洋。我們喜歡這裡的料理口味，價格也相當親切。能夠一邊吃海鮮、一邊看海，實在很享受。</p>
+      <span class="sticker">一邊吃海鮮，一邊看太平洋</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk l" data-k="kcg">
+    <div class="pk-pic"><span class="tape gr"></span><img src="img/pick5.jpg" alt="長光食作九宮格開胃菜插畫：木格盒裡九樣小菜與一杯茶" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>長濱｜長光食作</h3>
+      <div class="q">想換換口味？來吃一頓中日式無菜單。</div>
+      <p>民宿的 Liberation 晚餐是西式無菜單；如果想嚐嚐不一樣的風味，推薦表哥和夥伴開的長光食作。兩位主廚都有幾十年的餐飲經驗，主打中日式無菜單，第一道九宮格開胃菜就很豐盛。同行有長輩、喜歡中式口味的話特別適合，離民宿約 2 公里。</p>
+      <span class="hot" style="background:#5f7f57">📞 預約制・每人 NT$900</span><br>
+      <span class="sticker">一次嚐九種好味道 ♡</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk r" data-k="bbq">
+    <div class="pk-pic"><span class="tape gr"></span><img src="img/pick4.jpg" alt="夯霸燒烤插畫：炭火上的烤串與紅辣椒" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>成功｜夯霸燒烤</h3>
+      <div class="q">偶爾就是想吃點邪惡的！</div>
+      <p>想打打牙祭的時候，我們就會想到成功的夯霸燒烤。老闆的烤法搭配特調醬汁，烤出來特別香，讓人忍不住一口接一口。這是我們會定期回訪的小店。</p>
+      <span class="hot">🌶️ 他們的辣椒真的很辣！</span><br>
+      <span class="sticker" style="transform:rotate(1.5deg)">想打牙祭就想到它！</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <p class="pk-end">好吃這件事很主觀，但這五個地方，都是我們自己喜歡、也想分享給旅人的好味道。</p>
+  <div class="cap">營業資訊、商品供應與價格可能調整，請出發前向店家確認。<br>若飲酒，請勿酒駕。</div>
+
+  <footer>山腳下的金剛芭比民宿<br>台東・長濱</footer>
+</div>
+</div>
+
+<!-- ===== 生活便利・緊急（#life）===== -->
+<div class="view" id="v-life">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <h2 class="doc-title">生活便利・緊急資訊</h2>
+  <div class="doc-ver">住在山腳下，這些先存起來比較安心 🏔</div>
+
+  <section class="box"><h3>🚨 緊急時請撥</h3>
+    <div class="big2">
+      <a target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=p110"><b>110</b><span>報警</span></a>
+      <a target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=f119"><b>119</b><span>火災・救護車</span></a>
+    </div>
+    <div class="note" style="text-align:center">也可以直接用手機撥 110 或 119</div>
+    <div class="biz"><div class="nm">民宿主人　陳欣妮</div><div class="note" style="margin:0 0 4px">有任何需要，請直接打給我</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=host">📞 0972-638-548</a><button type="button" class="cp" data-n="0972-638-548">複製</button></div></div>
+    <div class="biz"><div class="nm">長濱分駐所（警察）</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=police">📞 089-831034</a><button type="button" class="cp" data-n="089-831034">複製</button></div></div>
+    <div class="biz"><div class="nm">長濱消防分隊</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=fire">📞 089-831084</a><button type="button" class="cp" data-n="089-831084">複製</button></div></div>
+  </section>
+
+  <section class="box"><h3>🏥 看病</h3>
+    <div class="biz"><div class="nm">長濱診所</div><div class="note" style="margin:0 0 4px">看診時間：週一至週五 7:00～11:30</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=clinic">📞 089-830009</a><button type="button" class="cp" data-n="089-830009">複製</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E9%95%B7%E6%BF%B1%E8%A8%BA%E6%89%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89">📍 導航</a></div></div>
+    <div class="biz"><div class="nm">玉里慈濟醫院（24 小時急診）</div><div class="note" style="margin:0 0 4px">走玉長公路翻過海岸山脈，車程約 40 分鐘，是離長濱最近的急診。<br>急診沒有對外電話，<b>需要時請撥 119 叫救護車</b>。</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=f119">📞 撥 119</a><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%8E%89%E9%87%8C%E6%85%88%E6%BF%9F%E9%86%AB%E9%99%A2">📍 導航</a></div></div>
+    <div class="ltip">⚠️ 晚上、假日或狀況緊急，請<b>直接撥 119</b>，不要自己開夜路。</div>
+    <div class="biz"><div class="nm">哲安西藥房</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=pharm">📞 089-831019</a><button type="button" class="cp" data-n="089-831019">複製</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%93%B2%E5%AE%89%E8%A5%BF%E8%97%A5%E6%88%BF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89">📍 導航</a></div></div>
+  </section>
+
+  <section class="box"><h3>🏪 便利商店</h3>
+    <div class="biz"><div class="nm">7-ELEVEN 長濱門市</div><div class="note" style="margin:0 0 4px">24 小時營業｜長濱路 2 之 5 號</div><div class="row2"><a class="tel" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbxXUg6IwJNhQd3CKlpuuwGgwyoIHbER2hxxBGW7QofA6xXwK0mt7WI4AVbGHgFW1q0g/exec?who=seven">📞 089-832918</a><button type="button" class="cp" data-n="089-832918">複製</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%95%B7%E6%BF%B1%E9%96%80%E5%B8%82">📍 導航</a></div></div>
+    <div class="biz"><div class="nm">7-ELEVEN 金剛門市</div><div class="note" style="margin:0 0 4px">離民宿最近</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%87%91%E5%89%9B%E9%96%80%E5%B8%82%20%E9%95%B7%E6%BF%B1">📍 導航</a></div></div>
+    <div class="biz"><div class="nm">全家 長濱金剛店</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97%20%E9%95%B7%E6%BF%B1%E9%87%91%E5%89%9B%E5%BA%97">📍 導航</a></div></div>
+  </section>
+
+  <section class="box"><h3>⛽ 加油・提款</h3>
+    <div class="biz"><div class="nm">中油加盟 長馨站</div><div class="note" style="margin:0 0 4px">營業時間 6:00～21:00</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%E6%B2%B9%20%E9%95%B7%E9%A6%A8%E5%8A%A0%E6%B2%B9%E7%AB%99">📍 導航</a></div></div>
+    <div class="biz"><div class="nm">長濱郵局</div><div class="note" style="margin:0 0 4px">週一至週五 8:00～16:30｜有 ATM</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E9%95%B7%E6%BF%B1%E9%83%B5%E5%B1%80">📍 導航</a></div></div>
+    <div class="ltip">💡 長濱晚上店家關得早，<b>油和現金建議白天先準備好</b>。</div>
+  </section>
+
+  <div class="cap">點綠色電話按鈕會先開啟撥號頁，再按「📞 撥打電話」即可撥出。</div>
+  <footer>山腳下的金剛芭比民宿<br>台東・長濱</footer>
+</div>
+</div>
+
+<!-- ===== 季節小日曆（#season）===== -->
+<div class="view" id="v-season">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <h2 class="doc-title">季節小日曆</h2>
+  <div class="doc-ver">什麼時候來，會遇見什麼樣的長濱 🌾</div>
+
+  <div class="now" id="now"></div>
+
+  <section class="box"><h3>🌾 跟著稻田過一年</h3>
+    <div class="season" data-m="2"><div class="m"><b>2月</b>插秧</div><h4>稻田放水、插秧</h4><p>長濱的稻米一年只種一次。田裡放滿水，像一面面鏡子映著金剛山。</p></div>
+    <div class="season" data-m="3,4,5"><div class="m"><b>3–5月</b>綠稻</div><h4>綠油油的稻浪</h4><p>秧苗一天天長高，金剛大道兩旁一片翠綠，是散步最舒服的季節。</p></div>
+    <div class="season" data-m="6"><div class="m"><b>6月</b>金黃</div><h4>稻穗金黃、收割</h4><p>稻穗飽滿低頭，整片轉成金黃，接著就是收割。想看金黃稻田，要把握這段短短的時間。</p></div>
+    <div class="season" data-m="7,8,9,10,11,12,1"><div class="m"><b>7–1月</b>休耕</div><h4>土地休息的季節</h4><p>收割後的稻田休耕養地力。稻草香、白鷺鷥在田裡散步，是另一種安靜的風景。</p></div>
+  </section>
+
+  <section class="box"><h3>🌕 夏天的海</h3>
+    <div class="season" data-m="6,7,8,9"><div class="m"><b>6–9月</b>月光海</div><h4>滿月前後的月光海</h4><p>夏天的滿月會在天全黑後從太平洋升起，月光灑在海面上，像一條通往月亮的路。<b>滿月當晚和前後一兩晚</b>最好看，找個面海、高一點的地方等它。</p><div class="astro" id="moonList"></div></div>
+    <div class="season" data-m="6,7,8,9"><div class="m"><b>夏至起</b>音樂會</div><h4>東海岸大地藝術節・月光海音樂會</h4><p>每年夏至開幕，在成功都歷遊客中心辦戶外音樂會，多數場次免費，場次多半排在滿月前後。</p><div class="astro" id="concertList"></div><a class="slink" target="_blank" rel="noopener" href="https://www.eastcoast-nsa.gov.tw/teclandart/">🔗 看今年的場次</a></div>
+    <div class="season" data-m="7,8"><div class="m"><b>7–8月</b>豐年祭</div><h4>阿美族豐年祭</h4><p>阿美族一年中最重要的祭典，各部落日期不同。遇到時請尊重儀式，拍照前先問一聲。</p></div>
+    <div class="season" data-m="7,8,9,10"><div class="m"><b>7–10月</b>颱風</div><h4>颱風季小提醒</h4><p>颱風前後會有長浪，請不要靠近海邊、堤防、消波塊。出發前留意氣象署的警報。</p></div>
+  </section>
+
+  <section class="box"><h3>🍵 秋冬的長濱</h3>
+    <div class="season" data-m="11,12,1,2"><div class="m"><b>11–2月</b>季風</div><h4>東北季風來了</h4><p>天氣常陰、風大，偶爾下雨，請帶件防風外套。這也是衝浪客喜歡的浪季。</p></div>
+    <div class="season" data-m="11,12,1,2"><div class="m"><b>冬天</b>旗魚</div><h4>旗魚最肥美的時候</h4><p>冬天是東海岸鏢旗魚的季節，來吃一盤新鮮的旗魚生魚片吧。</p></div>
+    <div class="season" data-m="11,12,1,2,3"><div class="m"><b>冷天</b>熱飲</div><h4>憩茶室的冬季熱飲</h4><p>天冷時，憩茶室會準備熱飲，散步回來可以來暖暖手。</p></div>
+  </section>
+
+  <section class="box"><h3>✨ 一年四季都有</h3>
+    <div class="season"><div class="m"><b>清晨</b>日出</div><h4>太陽從太平洋升起</h4><p>早起的話，可以看太陽從海平面升起。夏天大約 5 點多，冬天大約 6 點多。</p></div>
+    <div class="season"><div class="m"><b>流星雨</b>極大期</div><h4>一年三場大流星雨</h4><p>流星雨在極大期前後一兩晚最多，月亮越暗看得越清楚。半夜過後、遠離燈光的地方最好。</p><div class="astro" id="meteorList"></div></div>
+    <div class="season"><div class="m"><b>夜晚</b>星空</div><h4>山腳下的星空</h4><p>晚上 9 點後走廊熄燈，就是為了讓大家看星星。月亮越小越暗的晚上，星星越多。</p></div>
+  </section>
+
+  <footer>山腳下的金剛芭比民宿<br>台東・長濱</footer>
+</div>
+</div>
+
+<!-- ===== 訂房須知 ===== -->
+<div class="view" id="v-booking">
+<div class="wrap">
+  <a class="back" href="#">← 旅人小冊首頁</a>
+  <div class="mini-logo"><svg class="lg-3" viewBox="0 0 240 130"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">訂房須知</h2>
+  <div class="doc-ver">訂房前請先閱讀 🙏</div>
+  <div class="agree">
+    <p>請點下方按鈕閱讀訂房須知，看完後在頁面上勾選同意即可。</p>
+    <a class="lineBtn ready" target="_blank" rel="noopener" href="https://vacancy.sidney-chen.workers.dev/terms.html">查看並同意訂房須知</a>
+  </div>
+  <footer>山腳下的金剛芭比民宿<br>台東・長濱</footer>
+</div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="zoom" id="zoom"><img alt=""></div><button type="button" class="zoomclose" id="zoomclose">✕ 關閉</button>
+<div class="modal" id="modal">
+  <div class="sheet">
+    <h3 id="mt"></h3>
+    <p>這個入口的內容還在規劃中 ✍️</p>
+    <button id="close">關閉</button>
+  </div>
+</div>
+
+<script>
+/* 首頁入口 */
+const tiles=[
+ {t:'訂房須知',s:'訂房前必讀',i:'📋',go:'booking'},
+ {t:'入住須知',s:'路線・停車・餐點',i:'🏡',go:'checkin'},{t:'憩茶室',s:'免費茶點・開放時間',i:'☕',go:'tea'},
+ {t:'搭火車來長濱',s:'交通・租車資訊',i:'🚆',go:'transport'},{t:'散步・看海地圖',s:'散步路線・看海景點',i:'🚶',go:'walk'},{t:'私藏推薦',s:'東海岸好味道',i:'🍤',go:'picks'},
+ {t:'生活便利・緊急',s:'看病・超商・加油',i:'🧭',go:'life'},{t:'季節小日曆',s:'什麼時候來看什麼',i:'🌾',go:'season'}];
+const g=document.getElementById('grid');
+const m=document.getElementById('modal');
+tiles.forEach(x=>{
+  const b=document.createElement('button');b.className='tile';
+  b.innerHTML=`<div class="ic">${x.i}</div><b>${x.t}</b><small>${x.s}</small>`;
+  b.onclick=()=>{if(x.go){location.hash=x.go}else{document.getElementById('mt').textContent=x.t;m.classList.add('show')}};
+  g.appendChild(b);
+});
+document.getElementById('close').onclick=()=>m.classList.remove('show');
+m.onclick=e=>{if(e.target===m)m.classList.remove('show')};
+
+const zm=document.getElementById('zoom');
+document.addEventListener('click',e=>{const p=e.target.closest('.pic');if(p){zm.querySelector('img').src=p.src;zm.classList.toggle('pan',p.classList.contains('map'));zm.classList.add('show');zm.scrollTo(0,0);}});
+zm.onclick=()=>{if(!zm.classList.contains('pan'))zm.classList.remove('show');};
+document.getElementById('zoomclose').onclick=()=>zm.classList.remove('show','pan');
+
+
+/* 交通頁：複製電話（點電話撥不出去時的備案） */
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.cp');if(!b)return;
+  const n=b.dataset.n,t=document.getElementById('toast');
+  const show=m=>{t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',2200);};
+  try{navigator.clipboard.writeText(n).then(()=>show('已複製 '+n),()=>show('請長按號碼複製：'+n));}catch(x){show('請長按號碼複製：'+n);}
+});
+/* 依網址 #booking 顯示對應頁 */
+
+/* 私藏推薦連結：確認後再填入（留空就不顯示按鈕） */
+const PICK_LINKS={
+ rice:{map:'https://maps.app.goo.gl/J2hm4TpMgxGXJGeDA',web:''},
+ shrimp:{map:'https://maps.app.goo.gl/WqkNdw9rtdKm8Wpk9',web:''},
+ kavalan:{map:'https://maps.app.goo.gl/tBUqKXWCJu1jk5Jq6',web:''},
+ kcg:{map:'https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E5%85%89%E9%A3%9F%E4%BD%9C%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89',web:''},
+ bbq:{map:'https://maps.app.goo.gl/MBqwwaEPkpyw6Q447',web:''}
+};
+document.querySelectorAll('.pk[data-k]').forEach(el=>{const L=PICK_LINKS[el.dataset.k]||{};const box=el.querySelector('.pk-links');
+ if(L.map)box.insertAdjacentHTML('beforeend',`<a target="_blank" rel="noopener" href="${L.map}">📍 在 Google 地圖查看</a>`);
+ if(L.web)box.insertAdjacentHTML('beforeend',`<a class="o" target="_blank" rel="noopener" href="${L.web}">官方資訊</a>`);});
+/* 季節小日曆：標出本月 */
+(function(){const mo=new Date().getMonth()+1;const hi=[];
+document.querySelectorAll('.season[data-m]').forEach(x=>{if((','+x.dataset.m+',').includes(','+mo+',')){x.classList.add('hi');hi.push(x.querySelector('h4').textContent)}});
+document.getElementById('now').innerHTML='<small>現在是 '+mo+' 月，長濱正值</small><b>'+(hi.slice(0,3).join('・')||'安靜的好季節')+'</b><p>下面標「← 現在」的就是這個月的風景</p>';})();
+/* ===== 季節小日曆：月相、流星雨、音樂會（自動計算，不用每年更新）===== */
+/* 月光海音樂會：場次公布後填入，格式 ['2027-06-21','開幕場']；留空會顯示「尚未公布」 */
+const CONCERTS=[];
+const METEORS=[['象限儀座',1,3],['英仙座',8,12],['雙子座',12,14]];
+function moonPhaseJD(k){ // Meeus ch.49：k 整數為新月、+0.5 為滿月；回傳 JDE
+ const T=k/1236.85,r=Math.PI/180;
+ let jde=2451550.09766+29.530588861*k+0.00015437*T*T-0.00000015*T*T*T+0.00000000073*T*T*T*T;
+ const E=1-0.002516*T-0.0000074*T*T,M=(2.5534+29.1053567*k-0.0000014*T*T)*r,Mp=(201.5643+385.81693528*k+0.0107582*T*T+0.00001238*T*T*T)*r,
+ F=(160.7108+390.67050284*k-0.0016118*T*T)*r,Om=(124.7746-1.56375588*k+0.0020672*T*T)*r;
+ const full=Math.abs(k%1)>0.25;
+ const c=full?[-0.40614*Math.sin(Mp),0.17302*E*Math.sin(M),0.01614*Math.sin(2*Mp),0.01043*Math.sin(2*F),0.00734*E*Math.sin(Mp-M),-0.00515*E*Math.sin(Mp+M),0.00209*E*E*Math.sin(2*M),-0.00111*Math.sin(Mp-2*F),-0.00057*Math.sin(Mp+2*F),0.00056*E*Math.sin(2*Mp+M),-0.00042*Math.sin(3*Mp),0.00042*E*Math.sin(M+2*F),0.00038*E*Math.sin(M-2*F),-0.00024*E*Math.sin(2*Mp-M),-0.00017*Math.sin(Om)]
+ :[-0.40720*Math.sin(Mp),0.17241*E*Math.sin(M),0.01608*Math.sin(2*Mp),0.01039*Math.sin(2*F),0.00739*E*Math.sin(Mp-M),-0.00514*E*Math.sin(Mp+M),0.00208*E*E*Math.sin(2*M),-0.00111*Math.sin(Mp-2*F),-0.00057*Math.sin(Mp+2*F),0.00056*E*Math.sin(2*Mp+M),-0.00042*Math.sin(3*Mp),0.00042*E*Math.sin(M+2*F),0.00038*E*Math.sin(M-2*F),-0.00024*E*Math.sin(2*Mp-M),-0.00017*Math.sin(Om)];
+ return jde+c.reduce((a,b)=>a+b,0);
+}
+function jdToTW(jd){const d=new Date((jd-2440587.5)*86400000-69000+8*3600000);return {y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate()};} // 換成台灣日期
+function twDate(o){return new Date(o.y,o.m-1,o.d);}
+function fmt(o){return o.m+'/'+o.d+'（'+'日一二三四五六'[twDate(o).getDay()]+'）';}
+function phases(from,months,half){const out=[];let k=Math.floor((from.getFullYear()+(from.getMonth())/12-2000)*12.3685)-1+(half?0.5:0);
+ for(let i=0;i<months+3;i++,k++){const o=jdToTW(moonPhaseJD(k));if(twDate(o)>=from)out.push(o);}return out;}
+function moonLit(date){const p=phases(new Date(date.getTime()-40*86400000),3,false);let best=1e9;
+ p.forEach(o=>{const dd=Math.abs((twDate(o)-date)/86400000);if(dd<best)best=dd;});return best;} // 距離最近新月幾天
+(function(){
+ const today=new Date();today.setHours(0,0,0,0);const dayMs=86400000;
+ const fulls=phases(today,14,true),news=phases(today,3,false);
+ // 月光海：今年或明年 6–9 月的滿月
+ let y=today.getFullYear();if(today.getMonth()>8)y++;
+ const summer=phases(new Date(y,4,20),6,true).filter(o=>o.y===y&&o.m>=6&&o.m<=9);
+ document.getElementById('moonList').innerHTML='<b>'+y+' 年夏天的滿月：</b>'+summer.map(o=>'<div><span>🌕 '+fmt(o)+'</span><span>前後一兩晚都好看</span></div>').join('');
+ // 音樂會
+ const cs=CONCERTS.filter(c=>new Date(c[0])>=today);
+ document.getElementById('concertList').innerHTML=cs.length?cs.map(c=>{const p=c[0].split('-').map(Number);return '<div><span>🎶 '+fmt({y:p[0],m:p[1],d:p[2]})+'</span><span>'+(c[1]||'')+'</span></div>'}).join('')
+   :'<div><span>🎶 '+y+' 年場次尚未公布</span><span>往年約 5 月公布</span></div>';
+ // 流星雨：接下來三場
+ const ms=[];for(let yy=today.getFullYear();yy<=today.getFullYear()+1;yy++)METEORS.forEach(m=>{const d=new Date(yy,m[1]-1,m[2]);if(d>=today)ms.push({n:m[0],d:d,o:{y:yy,m:m[1],d:m[2]}})});
+ ms.sort((a,b)=>a.d-b.d);const next3=ms.slice(0,3);
+ const q=x=>{const nm=moonLit(x.d);return nm<=6?['good','月光干擾小']:nm>=11?['bad','接近滿月・下半夜較好']:['bad','有些月光']};
+ document.getElementById('meteorList').innerHTML=next3.map(x=>{const t=q(x),left=Math.round((x.d-today)/dayMs);return '<div><span'+(left<=30?' class="soon"':'')+'>🌠 '+x.n+' '+fmt(x.o)+' 前後</span><span class="tag '+t[0]+'">'+t[1]+'</span></div>'}).join('');
+ // 頂部「現在」框
+ const nf=fulls[0],nn=news[0],nm=next3[0];
+ const dleft=o=>Math.round((twDate(o)-today)/dayMs);
+ const say=n=>n===0?'就是今天':n===1?'就是明天':'還有 '+n+' 天';
+ document.getElementById('now').insertAdjacentHTML('beforeend','<div class="nx">🌕 下次滿月：<strong>'+fmt(nf)+'</strong>（'+say(dleft(nf))+'）<br>✨ 星星最多：新月 <strong>'+fmt(nn)+'</strong> 前後幾晚<br>🌠 下一場流星雨：<strong>'+nm.n+' '+fmt(nm.o)+'</strong>（'+say(Math.round((nm.d-today)/dayMs))+'）</div>');
+})();
+/* 自行入住 */
+const ROOMS={
+ guanxingge:{name:'觀星閣',where:'<b>二樓</b>，上了樓梯就是（二樓只有這一間房）。',key:'鑰匙<b>插在門上</b>。',door:null},
+ haishe:{name:'海舍',where:'<b>一樓</b>。',key:'鑰匙<b>插在門上</b>。',door:'img/door-haishe.jpg'},
+ daoxiangju:{name:'稻香居',where:'<b>一樓</b>。',key:'鑰匙放在<b>電視下方的櫃子上</b>。',door:'img/door-daoxiangju.jpg'}
+};
+const ph=t=>`<div class="photo-ph">📷 之後放：${t}</div>`;
+function renderSelf(id){
+  const box=document.getElementById('selfBody');
+  const r=ROOMS[id];
+  if(!r){
+    box.innerHTML='<div class="doc-ver">請選擇您的房間</div>'+Object.entries(ROOMS).map(([k,v])=>`<button class="roomBtn" onclick="location.hash='self-${k}'">🔑 ${v.name}<small>${v.where.replace(/<[^>]+>/g,'')}</small></button>`).join('');
+    return;
+  }
+  box.innerHTML=`
+  <div class="doc-ver">主人有事外出，要麻煩您自行入住喔 🙏</div>
+  <div class="mustbox">
+    <h3>📌 您的房間：${r.name}</h3>
+    <div class="row"><span class="e">🚪</span><span>房間在${r.where}${r.door?`<img class="pic" src="${r.door}" alt="${r.name}房門位置"><div class="cap">紅圈就是${r.name}的房門（點圖可放大）</div>`:''}</span></div>
+    <div class="row"><span class="e">🔑</span><span>${r.key}</span></div>
+    <div class="row"><span class="e">🥿</span><span>進房間請<b>脫鞋</b>，裡面有乾淨的室內拖鞋（<span class="hl">請勿穿到戶外</span>）。</span></div>
+  </div>
+  <p class="hint">以下需要時再點開 👇</p>
+  <details class="acc"><summary><span class="e">☕</span>憩茶室與飲水機</summary><div class="body">
+    <p>從一樓<b>樓梯旁的走道</b>走到底，<b>左手邊</b>就是憩茶室，裡面有冷熱水飲水機，可以自行取用。</p>
+    <img class="pic" src="img/walkway.jpg" alt="樓梯旁通往憩茶室的走道"><div class="cap">樓梯旁的走道，一直走到底</div><img class="pic" src="img/teahouse.jpg" alt="憩茶室與飲水機"><div class="cap">紅圈：冷熱水飲水機（點圖可放大）</div></div></details>
+  <details class="acc"><summary><span class="e">🍳</span>用餐區（早餐／晚餐）</summary><div class="body">
+    <p>用餐區在一樓這扇<b>黑色百葉窗旁的玻璃門</b>裡面。</p><img class="pic" src="img/dining.jpg" alt="用餐區"><p>早餐 8:30 上菜，用餐到 9:30。</p></div></details>
+  <details class="acc"><summary><span class="e">🧽</span>房內小提醒</summary><div class="body">
+    <p>房內有<b>黃色抹布</b>，需要的話可以使用。</p>
+    <p>若有飲食，麻煩把剩下的廚餘垃圾<b>放進冰箱</b>，避免蟑螂、螞蟻跑來作伴。</p></div></details>
+  <a class="linkcard" href="#checkin">🚗 路線、停車、早餐飲料等，請看<b>入住須知</b> →</a>`;
+}
+function route(){
+  let h=location.hash.replace('#','');
+  document.body.classList.toggle('meal',h==='checkin-meal');
+  if(h==='self'||h.startsWith('self-')){renderSelf(h.slice(5));h='self';}
+  if(h==='checkin-meal')h='checkin';
+  const v=document.getElementById('v-'+h)?h:'home';
+  document.querySelectorAll('details.acc').forEach(d=>d.open=false);
+  document.querySelectorAll('.view').forEach(el=>el.classList.toggle('on',el.id==='v-'+v));
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
