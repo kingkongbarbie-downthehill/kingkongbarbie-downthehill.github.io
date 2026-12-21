@@ -808,22 +808,24 @@ function moonLit(date){const p=phases(new Date(date.getTime()-40*86400000),3,fal
 })();
 /* 自行入住 */
 const ROOMS={
-  guanxingge:{name:'觀星閣'},
-  haishe:{name:'海舍'},
-  daoxiangju:{name:'稻香居'}
+ guanxingge:{name:'觀星閣',where:'<b>二樓</b>，上了樓梯就是（二樓只有這一間房）。',key:'鑰匙<b>插在門上</b>。',door:null},
+ haishe:{name:'海舍',where:'<b>一樓</b>。',key:'鑰匙<b>插在門上</b>。',door:'img/door-haishe.jpg'},
+ daoxiangju:{name:'稻香居',where:'<b>一樓</b>。',key:'鑰匙放在<b>電視下方的櫃子上</b>。',door:'img/door-daoxiangju.jpg'}
 };
 const ph=t=>`<div class="photo-ph">📷 之後放：${t}</div>`;
 function renderSelf(id){
   const box=document.getElementById('selfBody');
   const r=ROOMS[id];
   if(!r){
-    box.innerHTML='<div class="doc-ver">請選擇您的房間</div><p class="hint">自助入住方式請以訂房確認後收到的 LINE 訊息為準。</p>'+Object.entries(ROOMS).map(([k,v])=>`<button class="roomBtn" onclick="location.hash='self-${k}'">${v.name}</button>`).join('');
+    box.innerHTML='<div class="doc-ver">請選擇您的房間</div>'+Object.entries(ROOMS).map(([k,v])=>`<button class="roomBtn" onclick="location.hash='self-${k}'">🔑 ${v.name}<small>${v.where.replace(/<[^>]+>/g,'')}</small></button>`).join('');
     return;
   }
   box.innerHTML=`
-  <div class="doc-ver">自助入住方式請以訂房確認後收到的 LINE 訊息為準。</div>
+  <div class="doc-ver">主人有事外出，要麻煩您自行入住喔 🙏</div>
   <div class="mustbox">
     <h3>📌 您的房間：${r.name}</h3>
+    <div class="row"><span class="e">🚪</span><span>房間在${r.where}${r.door?`<img class="pic" src="${r.door}" alt="${r.name}房門位置"><div class="cap">紅圈就是${r.name}的房門（點圖可放大）</div>`:''}</span></div>
+    <div class="row"><span class="e">🔑</span><span>${r.key}</span></div>
     <div class="row"><span class="e">🥿</span><span>進房間請<b>脫鞋</b>，裡面有乾淨的室內拖鞋（<span class="hl">請勿穿到戶外</span>）。</span></div>
   </div>
   <p class="hint">以下需要時再點開 👇</p>
