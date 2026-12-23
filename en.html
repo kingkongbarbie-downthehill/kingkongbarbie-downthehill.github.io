@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://kingkongbarbie-downthehill.github.io/en.html">
 <link rel="alternate" hreflang="zh-Hant-TW" href="https://kingkongbarbie-downthehill.github.io/">
 <link rel="alternate" hreflang="en" href="https://kingkongbarbie-downthehill.github.io/en.html">
+<link rel="alternate" hreflang="ja" href="https://kingkongbarbie-downthehill.github.io/ja.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="King Kong Barbie Down the Hill B&amp;B｜Changbin, Taitung, Taiwan">
 <meta property="og:description" content="A licensed 3-room guesthouse at the foot of King Kong Mountain, with views of rice fields, the Pacific and the stars.">
@@ -75,13 +76,27 @@
   .note { color:var(--muted); font-size:16px; }
   .back { display:block; text-align:center; text-decoration:none; padding:14px 12px; margin:36px 0 0; border:1px solid var(--ink); color:var(--ink); letter-spacing:2px; }
   footer { margin-top:48px; border-top:1px solid var(--ink); padding:26px 22px 40px; text-align:center; font-size:14px; color:var(--soft); }
+  .req { border:1px solid var(--ink); padding:18px 16px 8px; margin:8px 0 18px; background:#fff; }
+  .req h3 { margin:0 0 6px; font-size:19px; font-family:"Chiron GoRound TC","PingFang TC",sans-serif; }
+  .req-intro, .req-small { font-size:15px; color:var(--muted); }
+  .req-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px 12px; }
+  .req-f { display:block; margin:0 0 10px; font-size:15px; }
+  .req-f span { display:block; color:var(--soft); margin-bottom:3px; }
+  .req input[type=date], .req input[type=text], .req select, .req textarea { width:100%; font:inherit; font-size:16px; padding:8px; border:1px solid var(--line); border-radius:4px; background:#fff; color:var(--ink); }
+  .req-age { display:block; margin:6px 0; font-size:15px; }
+  .req-err { color:#a33; font-size:15px; min-height:1em; margin:4px 0; }
+  .req-send { display:block; margin:6px 0 8px; }
+  .req input[type=email] { width:100%; font:inherit; font-size:16px; padding:8px; border:1px solid var(--line); border-radius:4px; background:#fff; color:var(--ink); }
+  .req-mail { width:100%; background:#fff; cursor:pointer; }
+  .req-status { font-size:15px; color:var(--soft); margin:4px 0 8px; }
+  .req-copy { background:none; border:none; color:var(--accent); text-decoration:underline; font:inherit; font-size:14px; padding:0; cursor:pointer; text-align:left; }
 </style>
 </head>
 <body>
 
 <div class="topbar">
   <a class="brand" href="./">KING KONG BARBIE</a>
-  <a href="./" lang="zh-Hant-TW">中文</a>
+  <span><a href="./" lang="zh-Hant-TW">中文</a> · <a href="ja.html" lang="ja">日本語</a></span>
 </div>
 
 <main class="wrap">
@@ -140,6 +155,7 @@
 
   <section>
     <h2>Book and contact</h2>
+    <div class="req" data-lang="en"></div>
     <div class="btns">
       <a class="btn dark" href="https://vacancy.sidney-chen.workers.dev/">Check availability &amp; book</a>
       <a class="btn" href="https://line.me/R/ti/p/@935wchxa">LINE @935wchxa (English OK)</a>
@@ -161,5 +177,6 @@
   No. 1-3, Litouzhen, Zhongyong Village, Changbin, Taitung 962, Taiwan・Taitung County Licensed B&amp;B No. 1972
 </footer>
 
+<script src="booking-request.js"></script>
 </body>
 </html>

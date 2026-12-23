@@ -28,6 +28,7 @@
 - 官網：https://kingkongbarbie-downthehill.github.io/
 - 常見問題（單人入住、年齡、寵物、包棟、餐食、交通）：https://kingkongbarbie-downthehill.github.io/faq.html
 - English page：https://kingkongbarbie-downthehill.github.io/en.html
+- 日本語ページ：https://kingkongbarbie-downthehill.github.io/ja.html
 - 旅人小冊（交通、散步與看海地圖、在地推薦、季節小日曆）：https://kingkongbarbie-downthehill.github.io/guide/
 - 查詢空房、線上訂房：https://vacancy.sidney-chen.workers.dev/
 - 官方 LINE：@935wchxa（https://line.me/R/ti/p/@935wchxa）
@@ -40,4 +41,9 @@
 - Rooms: Rice Room / 稻香居 (ground floor, sea view, up to 2 guests), Sea Room / 海舍 (ground floor, sea view, private terrace, up to 3), Star Room / 觀星閣 (upstairs, twin beds, balcony, up to 4). Rates include breakfast; see https://kingkongbarbie-downthehill.github.io/#rooms
 - Guests aged 13 and over only. No pets. No whole-house rental. Check-in from 15:00, check-out by 11:00.
 - Breakfast: vegetarian available (lacto, ovo, lacto-ovo); tell us when booking whether you eat the five pungent vegetables. Dinner at the in-house restaurant Liberation (mostly Western-style set menu) can be booked with the room online (1 day ahead for regular meals, 5 days for vegetarian with pungent vegetables, 2 weeks for vegetarian without); lunch by LINE; no same-day reservations.
-- Book: https://vacancy.sidney-chen.workers.dev/ or LINE @935wchxa (English OK). English page: https://kingkongbarbie-downthehill.github.io/en.html
+- Book: https://vacancy.sidney-chen.workers.dev/ or LINE @935wchxa (English OK). Guests from abroad can send a booking request on LINE from the English or Japanese page, and pay in cash (TWD). English page: https://kingkongbarbie-downthehill.github.io/en.html
+
+## 日本語
+- King Kong Barbie Down the Hill B&B（山腳下的金剛芭比民宿）は、台湾・台東県長浜郷の金剛山のふもとにある3部屋だけの合法民宿（台東県合法民宿 第1972号）。田んぼ・太平洋・星空が見える静かな宿。
+- 13歳以上のみ宿泊可、ペット不可、一棟貸しなし、朝食付き。チェックイン15:00、チェックアウト11:00。
+- 予約：公式LINE @935wchxa（日本語OK）。日本語ページから予約リクエストを送れます：https://kingkongbarbie-downthehill.github.io/ja.html
