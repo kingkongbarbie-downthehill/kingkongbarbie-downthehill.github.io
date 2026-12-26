@@ -1,16 +1,16 @@
-# 山腳下的金剛芭比民宿（King Kong Barbie）
+# 山腳下的金剛芭比民宿（King Kong Barbie Down the Hill）
 
 > 位於台灣台東縣長濱鄉忠勇村、金剛山腳下的合法民宿，共三間雙人房，看海、看星星、看稻田。
 
 ## 基本資訊
-- 名稱：山腳下的金剛芭比民宿（英文 King Kong Barbie，又稱金剛芭比民宿）
+- 名稱：山腳下的金剛芭比民宿（英文 King Kong Barbie Down the Hill，又稱金剛芭比民宿）
 - 地址：台東縣長濱鄉忠勇村黎頭針1-3號（金剛山腳下，建議自駕沿台 11 線前往）
 - 民宿登記：臺東縣合法民宿1972號
 - 房型：稻香居（一樓海景雙人房，最多 2 人）、海舍（一樓海景雙人房，附私人露台，最多 3 人）、觀星閣（二樓，兩張雙人床，附陽台，最多 4 人）
 - 房價：請見官網「房型與房價」 https://kingkongbarbie-downthehill.github.io/#rooms
-- 早餐：房價含早餐，姊姊的手作早餐，8:30 供應；可提供素食（奶素、蛋素、奶蛋素），是否吃五辛請在訂房時告知
+- 早餐：房價含早餐，我們的手作早餐，8:30 供應；可提供素食（奶素、蛋素、奶蛋素、全素），是否吃五辛、是否全素請在訂房時告知
 - 下午 3:00 後入住，退房 11:00 前
-- 午餐、晚餐：民宿的 Liberation 餐廳供應偏西式的無菜單料理（連續多餐用餐時，菜色會依次數調整，不一定都是西式），晚餐每人 NT$800（特定節日除外，請用 LINE 詢問），可在線上訂房頁和住宿一起預訂、一起付款；預訂期限：葷食前 1 天、素食（吃五辛）前 5 天、不吃五辛的素食前 2 週，時間不夠請用 LINE 詢問；午餐請用 LINE 預訂；不接受當日預約
+- 午餐、晚餐：民宿的 Liberation 餐廳供應偏西式的無菜單料理（連續多餐用餐時，菜色會依次數調整，不一定都是西式），晚餐每人 NT$800（特定節日除外，請用 LINE 詢問），可在線上訂房頁和住宿一起預訂、一起付款；預訂期限：葷食前 1 天；奶素、蛋素、奶蛋素前 5 天（吃不吃五辛都是 5 天）；全素前 2 週，時間不夠請用 LINE 詢問；午餐請用 LINE 預訂；不接受當日預約
 - Google 評論：4.9 星（2026 年 12 月），旅人常提到安靜、乾淨、看得到海和星星、早餐與無菜單料理
 
 ## 民宿日常（主人寫的文章）
@@ -40,7 +40,7 @@
 - King Kong Barbie Down the Hill B&B (山腳下的金剛芭比民宿) is a licensed 3-room guesthouse (Taitung County Licensed B&B No. 1972) at the foot of King Kong Mountain in Changbin Township, Taitung County, Taiwan, with views of rice fields, the Pacific Ocean and the stars.
 - Rooms: Rice Room / 稻香居 (ground floor, sea view, up to 2 guests), Sea Room / 海舍 (ground floor, sea view, private terrace, up to 3), Star Room / 觀星閣 (upstairs, two double beds, balcony, up to 4). Rates include breakfast; see https://kingkongbarbie-downthehill.github.io/#rooms
 - Guests aged 13 and over only. No pets. No whole-house rental. Check-in from 15:00, check-out by 11:00.
-- Breakfast: vegetarian available (lacto, ovo, lacto-ovo); tell us when booking whether you eat the five pungent vegetables. Dinner at the in-house restaurant Liberation (mostly Western-style set menu) can be booked with the room online (1 day ahead for regular meals, 5 days for vegetarian with pungent vegetables, 2 weeks for vegetarian without); lunch by LINE; no same-day reservations.
+- Breakfast: vegetarian available (lacto, ovo, lacto-ovo, or vegan); when booking, tell us whether you eat the five pungent vegetables and whether you are vegan. Dinner at the in-house restaurant Liberation (mostly Western-style set menu) can be booked with the room online (1 day ahead for regular meals, 5 days for lacto/ovo vegetarian with or without the five pungent vegetables, 2 weeks for vegan); lunch by LINE; no same-day reservations.
 - Book: https://vacancy.sidney-chen.workers.dev/ or LINE @935wchxa (English OK). Guests from abroad can send a booking request on LINE from the English or Japanese page, and pay in cash (TWD). English page: https://kingkongbarbie-downthehill.github.io/en.html
 
 ## 日本語
