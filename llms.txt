@@ -6,7 +6,7 @@
 - 名稱：山腳下的金剛芭比民宿（英文 King Kong Barbie Down the Hill，又稱金剛芭比民宿）
 - 地址：台東縣長濱鄉忠勇村黎頭針1-3號（金剛山腳下，建議自駕沿台 11 線前往）
 - 民宿登記：臺東縣合法民宿1972號
-- 房型：稻香居（一樓海景雙人房，最多 2 人）、海舍（一樓海景雙人房，附私人露台，最多 3 人）、觀星閣（二樓，兩張雙人床，附陽台，最多 4 人）
+- 房型：稻香居（一樓海景雙人房，一張雙人床，最多 2 人；房間約 6.5 坪、浴室約 2 坪）、海舍（一樓海景雙人房，附私人露台，可加 1 人睡沙發床，最多 3 人；房間約 8 坪、浴室約 2 坪、露台約 3.5 坪）、觀星閣（二樓，兩張雙人床，附陽台可遠眺海景、山景和稻田，最多 4 人；房間約 10 坪、浴室約 1.5 坪、陽台約 4 坪）。每間房都有獨立衛浴、小冰箱和 Wi-Fi；房內電視可看 Netflix，沒有電視頻道
 - 房價：請見官網「房型與房價」 https://kingkongbarbie-downthehill.github.io/#rooms
 - 早餐：房價含早餐，我們的手作早餐，8:30 供應；可提供素食（奶蛋素、全素；全素請提早預約；是否吃五辛，請在訂房時告知）
 - 下午 3:00 後入住，退房 11:00 前
@@ -38,7 +38,7 @@
 
 ## In English
 - King Kong Barbie Down the Hill B&B (山腳下的金剛芭比民宿) is a licensed 3-room guesthouse (Taitung County Licensed B&B No. 1972) at the foot of King Kong Mountain in Changbin Township, Taitung County, Taiwan, with views of rice fields, the Pacific Ocean and the stars.
-- Rooms: Rice Room / 稻香居 (ground floor, sea view, up to 2 guests), Sea Room / 海舍 (ground floor, sea view, private terrace, up to 3), Star Room / 觀星閣 (upstairs, two double beds, balcony, up to 4). Rates include breakfast; see https://kingkongbarbie-downthehill.github.io/#rooms
+- Rooms: Rice Room / 稻香居 (ground floor, sea view, one double bed, up to 2 guests; room about 21 m², bathroom about 7 m²), Sea Room / 海舍 (ground floor, sea view, private terrace, sofa bed for one extra guest, up to 3; room about 26 m², bathroom about 7 m², terrace about 12 m²), Star Room / 觀星閣 (upstairs, two double beds, balcony, up to 4; room about 33 m², bathroom about 5 m², balcony about 13 m²). Every room has a private bathroom, a mini fridge and Wi-Fi; the TV has Netflix but no TV channels. Rates include breakfast; see https://kingkongbarbie-downthehill.github.io/#rooms
 - Guests aged 13 and over only. No pets. No whole-house rental. Check-in from 15:00, check-out by 11:00.
 - Breakfast: vegetarian breakfast is available (lacto-ovo or vegan; please book vegan in advance, and let us know when booking if you eat the five pungent vegetables). Dinner at the in-house restaurant Liberation (mostly Western-style set menu) can be booked with the room online (1 day ahead for regular meals, 5 days for vegetarian with the five pungent vegetables, 2 weeks for vegetarian without them); lunch by LINE; no same-day reservations.
 - Book: https://vacancy.sidney-chen.workers.dev/ or LINE @935wchxa (English OK). Guests from abroad can send a booking request on LINE from the English or Japanese page, and pay in cash (TWD). English page: https://kingkongbarbie-downthehill.github.io/en.html
