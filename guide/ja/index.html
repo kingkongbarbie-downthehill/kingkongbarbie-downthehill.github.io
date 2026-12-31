@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Kong Barbie Down the Hill B&amp;B｜旅のしおり</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=LXGW+WenKai+TC:wght@400;700&family=Huninn&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#4a3f35;--soft:#8a7a6a;--paper:#f4ead8;--card:#fffaf0;--line:#d8c8ae;--red:#a8483a;--green:#6f8d68}
+body{font-family:"Klee One","LXGW WenKai TC","Huninn",serif;color:var(--ink);background:var(--paper);min-height:100vh;transition:background .4s}
+.wrap{max-width:480px;margin:0 auto;padding:16px 18px 40px}
+
+
+header{text-align:center;padding:4px 0 16px}
+.logo-box{width:230px;margin:0 auto 4px;color:var(--ink)}
+.logo-box>svg{width:100%;height:auto;display:block}
+.lg-3{--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57}
+h1{font-size:22px;letter-spacing:2px;font-weight:700}
+.sub{font-size:13px;color:var(--soft);margin-top:4px;letter-spacing:2px}
+
+.must{background:var(--card);border-radius:6px;padding:18px 16px 14px;margin:8px 0 22px;position:relative}
+.must h2{font-size:16px;margin-bottom:8px}
+.must .ph{font-size:13px;color:var(--soft);line-height:1.7}
+.sec-title{font-size:15px;margin:0 0 12px 4px;letter-spacing:1px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{background:var(--card);border-radius:6px;padding:22px 10px 16px;text-align:center;position:relative;cursor:pointer;transition:transform .15s;border:none;font:inherit;color:inherit}
+.tile:active{transform:scale(.97)!important}
+.tile .ic{width:44px;height:44px;margin:0 auto 8px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--soft)}
+.tile b{display:block;font-size:15px}
+.tile small{display:block;font-size:11px;color:var(--soft);margin-top:3px;font-family:"Huninn",sans-serif}
+footer{text-align:center;font-size:11px;color:var(--soft);margin-top:28px;line-height:1.8}
+footer a.sitelink{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+body.kraft{--paper:#e6d3b3;--card:#fbf6ec;--ink:#4b3a2c;--soft:#8c7559;--line:#cdb58f;background-image:radial-gradient(rgba(120,90,50,.08) 1px,transparent 1px);background-size:6px 6px}
+body.kraft .tile,body.kraft .must{box-shadow:0 2px 0 var(--line)}
+body.kraft .tile::before,body.kraft .must::before{content:"";position:absolute;top:-9px;left:50%;width:62px;height:18px;transform:translateX(-50%) rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+body.kraft .tile:nth-child(3n+1){--t1:#e8a98f;--t2:#f0c0aa}
+body.kraft .tile:nth-child(3n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+body.kraft .tile:nth-child(3n){--t1:#e8c983;--t2:#f2dba5}
+body.kraft .must{--t1:#b9cbd8;--t2:#d3e0e8}
+body.kraft .tile:nth-child(even){transform:rotate(.8deg)}
+body.kraft .tile:nth-child(odd){transform:rotate(-.8deg)}
+body.kraft .tile .ic{border:1.5px dashed var(--soft)}
+
+
+.view{display:none}.view.on{display:block}
+.back{display:inline-block;font-size:13px;color:var(--soft);text-decoration:none;margin-bottom:6px;font-family:"Huninn",sans-serif}
+.mini-logo{width:150px;margin:0 auto}
+.mini-logo svg{width:100%;height:auto;display:block}
+.doc-title{text-align:center;margin:6px 0 4px;font-size:22px;letter-spacing:3px}
+.doc-ver{text-align:center;font-size:12px;color:var(--soft);margin-bottom:14px}
+.warn{background:#fbeee6;border:1.5px dashed var(--red);border-radius:8px;padding:12px 14px;font-size:14px;line-height:1.7;margin:4px 0 22px;text-align:center}
+.warn b{color:var(--red)}
+.box{background:var(--card);border-radius:6px;padding:20px 16px 8px;margin:0 0 24px;position:relative;box-shadow:0 2px 0 var(--line)}
+.box::before{content:"";position:absolute;top:-9px;left:22px;width:70px;height:18px;transform:rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+.box:nth-of-type(5n+1){--t1:#e8a98f;--t2:#f0c0aa}
+.box:nth-of-type(5n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+.box:nth-of-type(5n+3){--t1:#e8c983;--t2:#f2dba5}
+.box:nth-of-type(5n+4){--t1:#b9cbd8;--t2:#d3e0e8}
+.box:nth-of-type(5n){--t1:#d4b4cf;--t2:#e6cfe2}
+.box h3{font-size:16px;margin-bottom:8px;letter-spacing:1px}
+.box ul{list-style:none}
+.box li{display:flex;gap:10px;padding:9px 0;border-top:1px dashed var(--line);font-size:15px;line-height:1.65}
+.box li:first-child{border-top:none}
+.box li .e{flex:0 0 24px;font-size:18px;line-height:1.4;text-align:center}
+.hl{background:linear-gradient(transparent 55%,rgba(232,169,143,.55) 55%);font-weight:700}
+.agree{background:var(--card);border-radius:10px;padding:18px 16px;margin-top:8px;text-align:center;box-shadow:0 2px 0 var(--line);border:2px solid var(--ink)}
+.agree p{font-size:15px;margin-bottom:12px}
+.agree label{display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;margin-bottom:14px;cursor:pointer}
+.agree input{width:20px;height:20px;accent-color:#06c755}
+.lineBtn{display:block;text-decoration:none;background:#b8b0a4;color:#fff;font-size:17px;padding:14px;border-radius:30px;pointer-events:none;transition:background .2s;font-family:"Huninn",sans-serif;letter-spacing:1px}
+.lineBtn.ready{background:#06c755;pointer-events:auto}
+.agree small{display:block;margin-top:10px;font-size:12px;color:var(--soft);line-height:1.6}
+
+
+.mustbox{background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:16px;margin:4px 0 24px;position:relative}
+.mustbox h3{font-size:16px;margin-bottom:10px}
+.mustbox .row{display:flex;gap:10px;padding:8px 0;border-top:1px dashed var(--line);font-size:15px;line-height:1.65}
+.mustbox .row:first-of-type{border-top:none}
+.mustbox .e{flex:0 0 24px;font-size:18px;text-align:center}
+.big{font-size:20px;font-weight:700;letter-spacing:1px}
+.hint{font-size:13px;color:var(--soft);margin:0 0 12px 4px}
+details.acc{background:var(--card);border-radius:6px;margin-bottom:16px;box-shadow:0 2px 0 var(--line);position:relative}
+details.acc::before{content:"";position:absolute;top:-8px;left:18px;width:54px;height:16px;transform:rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+details.acc:nth-of-type(4n+1){--t1:#e8a98f;--t2:#f0c0aa}
+details.acc:nth-of-type(4n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+details.acc:nth-of-type(4n+3){--t1:#e8c983;--t2:#f2dba5}
+details.acc:nth-of-type(4n){--t1:#b9cbd8;--t2:#d3e0e8}
+details.acc summary{list-style:none;cursor:pointer;padding:16px 16px 14px;font-size:16px;font-weight:700;display:flex;align-items:center;gap:10px}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary .e{font-size:20px}
+details.acc summary::after{content:"＋";margin-left:auto;color:var(--soft);font-weight:400}
+details.acc[open] summary::after{content:"－"}
+details.acc .body{padding:0 16px 16px 46px;font-size:15px;line-height:1.75}
+details.acc .body p+p{margin-top:8px}
+.photo-ph{margin-top:10px;border:1.5px dashed var(--line);border-radius:6px;padding:14px;text-align:center;font-size:12px;color:var(--soft);font-family:"Huninn",sans-serif}
+body:not(.meal) .only-meal,body.meal .no-meal{display:none}
+
+
+.pic{display:block;width:100%;border-radius:6px;margin:10px 0 4px;box-shadow:0 2px 6px rgba(0,0,0,.12);cursor:zoom-in;background:#eee}
+.cap{font-size:12px;color:var(--soft);text-align:center;margin-bottom:6px}
+.step{display:flex;gap:8px;margin-top:12px}
+.step .n{flex:0 0 24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:3px;font-family:"Huninn",sans-serif}
+.navBtn{display:block;text-align:center;text-decoration:none;background:#4b3a2c;color:#fff;border-radius:24px;padding:11px;margin-top:14px;font-family:"Huninn",sans-serif;letter-spacing:1px}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20;padding:10px}
+.zoom.show{display:flex}
+.zoom img{max-width:100%;max-height:100%;border-radius:4px}
+details.acc .body{padding-left:16px}
+
+
+.roomBtn{display:block;width:100%;text-align:left;background:var(--card);border:none;border-radius:6px;padding:16px;margin-bottom:14px;font:inherit;color:inherit;font-size:17px;box-shadow:0 2px 0 var(--line);cursor:pointer}
+.roomBtn small{display:block;font-size:13px;color:var(--soft);margin-top:2px}
+.linkcard{display:block;text-decoration:none;color:inherit;background:var(--card);border-radius:6px;padding:14px 16px;margin-bottom:16px;box-shadow:0 2px 0 var(--line);font-size:15px}
+
+
+.biz{padding:12px 0;border-top:1px dashed var(--line)}
+.biz:first-of-type{border-top:none}
+.biz .nm{font-weight:700;font-size:16px;margin-bottom:6px}
+.biz .row2{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.tel{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:#205E47;border-radius:20px;padding:8px 14px;font-size:16px;font-family:"Huninn",sans-serif;letter-spacing:.5px}
+.cp{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:16px;padding:6px 10px;cursor:pointer;font-family:"Huninn",sans-serif}
+.ext{display:inline-block;text-decoration:none;color:#7A5C3E;border:1.5px solid #7A5C3E;border-radius:20px;padding:6px 12px;font-size:14px;font-family:"Huninn",sans-serif}
+.note{font-size:13px;color:var(--soft);line-height:1.7;margin-top:6px}
+.tipbox{background:#eef4ec;border:1.5px dashed #86a27b;border-radius:8px;padding:12px 14px;margin:10px 0 4px;font-size:14px;line-height:1.75}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:rgba(40,30,20,.9);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;display:none;z-index:30}
+
+
+.walkmeta{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 6px}
+.stops{list-style:none;margin:8px 0 4px;padding:0 0 0 14px;border-left:3px solid #c9dcc3}
+.stops li{display:flex;gap:10px;padding:3px 0;font-size:15px;position:relative}
+.stops li::before{content:"";position:absolute;left:-20.5px;top:11px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid #86a27b}
+.stops .tm{font-family:"Huninn",sans-serif;min-width:48px;color:var(--soft)}
+.stops li.me{font-weight:700;color:#205E47}.stops li.me .tm{color:#205E47}
+.stops li.me::before{background:var(--red);border-color:var(--red)}
+.linkbtn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:#205E47;border-radius:20px;padding:9px 16px;font-size:15px;font-family:"Huninn",sans-serif;margin:6px 0 2px}
+.how{margin:8px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.75}
+.how li{display:block;padding:6px 0;border-top:1px dashed var(--line)}.how li:first-child{border-top:none}
+.hsw{position:relative;margin-top:8px}.hsw img{display:block;width:100%}
+.hs{position:absolute;border-radius:12px;-webkit-tap-highlight-color:rgba(32,94,71,.25)}
+.hs:active{background:rgba(32,94,71,.18);outline:2px dashed #205E47}
+.navlist{display:grid;gap:8px;margin:10px 0 4px}
+.navbtn{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;align-items:center;text-decoration:none;color:var(--ink);background:#eef6fb;border:1px solid #c6dfee;border-radius:12px;padding:9px 12px}
+.navbtn b{font-size:16px}.navbtn small{grid-column:1;font-size:13px;color:var(--soft)}
+.navbtn span{grid-row:1/3;grid-column:2;color:#fff;background:#2f7fb0;border-radius:16px;padding:6px 12px;font-size:14px;font-family:"Huninn",sans-serif}
+.pk-hero{position:relative;margin:4px auto 10px;width:94%;transform:rotate(-1deg);background:#fff;padding:8px;border-radius:6px;box-shadow:0 3px 10px rgba(80,60,30,.15)}
+.pk-hero img{display:block;width:100%;border-radius:3px}
+.tape{position:absolute;width:86px;height:24px;top:-11px;opacity:.85;border-radius:2px;z-index:2}
+.tape.pk{background:repeating-linear-gradient(45deg,#f2b8b5 0 6px,#f8d3d0 6px 12px)}
+.tape.bl{background:repeating-linear-gradient(90deg,#a9c9e3 0 6px,#cfe2f1 6px 12px)}
+.tape.ye{background:repeating-linear-gradient(45deg,#f3d68a 0 6px,#f8e6b3 6px 12px)}
+.tape.gr{background:repeating-linear-gradient(90deg,#b9d3ad 0 6px,#d7e7cf 6px 12px)}
+.pk-intro{font-size:16px;line-height:1.75;margin:6px 4px 18px}
+.pk-cat{display:inline-block;font-family:"Huninn",sans-serif;font-size:17px;font-weight:700;background:var(--card);border:1.5px dashed var(--red);color:var(--red);padding:6px 16px 6px 14px;border-radius:4px 18px 18px 4px;margin:14px 0 6px;transform:rotate(-1.5deg)}
+.pk{margin:18px 0 26px}
+.pk-pic{position:relative;background:#fff;padding:7px 7px 9px;border-radius:5px;box-shadow:0 3px 10px rgba(80,60,30,.16);width:84%}
+.pk-pic img{display:block;width:100%;border-radius:3px}
+.pk.l .pk-pic{margin-right:auto;transform:rotate(-1.8deg)}
+.pk.r .pk-pic{margin-left:auto;transform:rotate(1.6deg)}
+.pk.wide .pk-pic{width:98%;margin:0 auto;transform:rotate(-.6deg)}
+.pk-pic .tape{left:50%;margin-left:-43px}
+.pk-note{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px 12px;margin-top:-14px;box-shadow:0 2px 6px rgba(80,60,30,.08)}
+.pk.l .pk-note{margin-left:10%}.pk.r .pk-note{margin-right:10%}.pk.wide .pk-note{margin-left:3%;margin-right:3%}
+.pk-note h3{margin:4px 0 2px;font-size:18px;font-family:"Huninn",sans-serif}
+.pk-note .q{font-size:15px;color:var(--red);margin:2px 0 8px}
+.pk-note p{font-size:16px;line-height:1.7;margin:0 0 8px}
+.sticker{display:inline-block;font-size:14px;background:#fff6c9;border:1px solid #ecd98a;padding:4px 10px;border-radius:3px;transform:rotate(-2deg);box-shadow:1px 2px 3px rgba(0,0,0,.08);margin:4px 0 6px}
+.hot{display:inline-block;font-family:"Huninn",sans-serif;font-size:15px;font-weight:700;color:#fff;background:#d4533f;padding:5px 12px;border-radius:16px;margin:2px 0 8px}
+.pk-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.pk-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;text-decoration:none;font-family:"Huninn",sans-serif;font-size:15px;color:#fff;background:#205E47}
+.pk-links a.o{background:#fff;color:#205E47;border:1.5px solid #205E47}
+.pk-end{font-size:15px;line-height:1.75;text-align:center;margin:10px 6px 6px}
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+.big2 a{display:block;text-align:center;text-decoration:none;background:#fdeceb;border:1.5px solid #e2a29e;border-radius:10px;padding:10px 4px;color:var(--red)}
+.big2 b{display:block;font-size:30px;font-family:"Huninn",sans-serif;line-height:1.1}
+.big2 span{font-size:13px;color:var(--ink)}
+.nav2{display:inline-flex;align-items:center;gap:4px;text-decoration:none;border-radius:20px;padding:8px 14px;font-size:15px;font-family:"Huninn",sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.ltip{background:#f6efe2;border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.7;margin:6px 0 4px}
+.now{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:14px 16px;margin-bottom:24px;text-align:center}
+.now small{display:block;font-size:13px;color:var(--soft);font-family:"Huninn",sans-serif}
+.now b{display:block;font-size:20px;margin:4px 0}
+.now p{font-size:14px;line-height:1.7}
+.season{position:relative;padding:14px 0 12px 64px;border-top:1px dashed var(--line);min-height:70px}
+.box h3+.season{border-top:none}
+.astro{margin-top:6px;font-size:14px;line-height:1.7}
+.astro div{display:flex;justify-content:space-between;gap:8px;border-top:1px dotted var(--line);padding:3px 0}
+.astro div:first-child{border-top:none}.astro .soon{color:#c4161c;font-weight:700}
+.astro .tag{font-size:12px;border-radius:10px;padding:0 8px;white-space:nowrap;align-self:center}
+.astro .good{background:#dcefe3;color:#1d4a31}.astro .bad{background:#f1e4cf;color:#6b4a14}
+.now .nx strong{color:var(--ink)}
+.now .nx{text-align:left;font-size:14px;line-height:1.8;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
+.season .m{position:absolute;left:0;top:14px;width:52px;text-align:center;font-family:"Huninn",sans-serif;font-size:13px;line-height:1.3;background:var(--paper);border-radius:8px;padding:6px 2px}
+.season .m b{display:block;font-size:17px}
+.season h4{font-size:16px;margin-bottom:3px}
+.season p{font-size:14px;line-height:1.7}
+.season.hi .m{background:#2f6b47;color:#fff}
+.season.hi h4::after{content:"　← 今";color:#c4161c;font-size:13px;font-family:"Huninn",sans-serif}
+.slink{display:inline-block;margin-top:6px;font-size:14px;color:#2f6b47;font-family:"Huninn",sans-serif}
+.chip{font-size:13px;background:#eef4ec;border:1px solid #c9dcc3;color:#3e5a3a;border-radius:14px;padding:3px 10px;font-family:"Huninn",sans-serif}
+.zoom.pan{overflow:auto;align-items:flex-start;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.zoom.pan img{max-width:none;max-height:none;width:230vw}
+.zoomclose{position:fixed;top:12px;right:12px;z-index:21;background:rgba(255,255,255,.92);border:none;border-radius:20px;padding:8px 14px;font:inherit;font-size:14px;display:none}
+.zoom.show~.zoomclose{display:block}
+
+.modal{position:fixed;inset:0;background:rgba(40,30,20,.45);display:none;align-items:flex-end;justify-content:center;z-index:9}
+.modal.show{display:flex}
+.sheet{background:var(--card);width:100%;max-width:480px;border-radius:18px 18px 0 0;padding:22px 20px 34px;min-height:40vh}
+.sheet h3{font-size:18px;margin-bottom:10px}
+.sheet p{font-size:14px;color:var(--soft);line-height:1.8}
+.sheet button{margin-top:18px;font:inherit;border:1px solid var(--line);background:var(--paper);padding:8px 18px;border-radius:20px;cursor:pointer;color:var(--ink)}
+.lgd{font-size:14px;line-height:1.7;color:var(--soft);margin:6px 2px 0}.lgs{display:flex;justify-content:center;gap:6px;margin:10px 0 0}.lgs a,.lgs b{padding:7px 14px;border-radius:20px;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card)}.lgs b{background:var(--green);color:#fff}
+</style>
+</head>
+<body class="kraft">
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="scene" viewBox="0 0 240 130">
+    <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 78 L18 54 L30 47 L42 24 L51 18 L60 27 L72 40 L84 51 L97 45 L108 37 L118 30 L126 34 L134 21 L142 30 L152 25 L164 39 L180 44 L196 51 L214 56 L240 68 V121 H0Z" fill="var(--mf)" stroke="none"/>
+      <path d="M0 78 L18 54 L30 47 L42 24 L51 18 L60 27 L72 40 L84 51 L97 45 L108 37 L118 30 L126 34 L134 21 L142 30 L152 25 L164 39 L180 44 L196 51 L214 56 L240 68" fill="none" stroke-width="2.2"/>
+      <path d="M46 40 l6 10 M128 36 l5 8 M150 32 l6 10" fill="none" stroke-width="1.2" opacity=".45"/>
+      <path d="M198 121 L205 92 L212 121 Z M212 121 L220 84 L228 121 Z" fill="var(--tf)" stroke-width="1.6"/>
+      <g fill="var(--hf)" stroke-width="1.8">
+        <rect x="22" y="88" width="98" height="33"/>
+        <rect x="74" y="61" width="46" height="27"/>
+        <rect x="120" y="82" width="74" height="39"/>
+      </g>
+      <path d="M18 88 H122 M116 82 H197" fill="none" stroke-width="3"/>
+      <path d="M28 90 V121 M60 90 V121 M92 90 V121 M140 85 V121" fill="none" stroke-width="2"/>
+      <path d="M90 65 H116 V81 H90 Z M98.7 65 V81 M107.3 65 V81" fill="none" stroke-width="1.3"/>
+      <path d="M78 61 V88 M82 61 V88" fill="none" stroke-width="1" opacity=".6"/>
+      <rect x="37" y="97" width="15" height="17" fill="none" stroke-width="1.3"/>
+      <rect x="166" y="92" width="18" height="22" fill="none" stroke-width="1.3"/>
+      <path d="M154 91 V117" fill="none" stroke-width="2.6"/>
+      <rect x="103" y="101" width="7" height="20" fill="var(--df)" stroke-width="1.2"/>
+      <rect x="126" y="101" width="7" height="20" fill="var(--df)" stroke-width="1.2"/>
+      <path d="M2 121 H238" fill="none" stroke-width="2"/>
+      <path d="M30 126 h6 M70 127 h8 M150 126 h7 M196 127 h6" fill="none" stroke-width="1.2" opacity=".5"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="view" id="v-home">
+<div class="wrap">
+
+  <header>
+    <div class="logo-box">
+
+      <svg class="lg-3" viewBox="0 0 240 130" aria-label="King Kong Barbie ロゴ"><use href="#scene"/></svg>
+    </div>
+    <h1>King Kong Barbie</h1>
+    <div class="sub">長浜・旅のしおり</div>
+    <div class="lgs"><a href="../">中文</a><a href="../en/">English</a><b>日本語</b></div>
+  </header>
+
+  <section class="must">
+    <h2>📌 まずはこちらをご確認ください</h2>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>🕒</span><span>チェックイン <b>15:00</b> 以降／チェックアウト <b>11:00</b> まで</span></div>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>🍳</span><span>朝食は <b>8:30</b>〜<b>9:30</b> です</span></div>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>☕</span><span>ラウンジ「憩茶室」は <b>21:00</b> まで。21:00以降は廊下の照明を消します</span></div>
+  </section>
+
+  <div class="sec-title">必要なときにお開きください</div>
+  <div class="grid" id="grid"></div>
+
+  <a class="navBtn" href="https://kingkongbarbie-downthehill.github.io/ja.html" style="margin-top:22px">🏡 公式サイト</a>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+
+
+<div class="view" id="v-checkin">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">ご到着のご案内</h2>
+  <div class="doc-ver">お会いできるのを楽しみにしています 🏔</div>
+
+  <div class="mustbox">
+    <h3>📌 必ずご確認ください</h3>
+    <div class="row"><span class="e">🕒</span><span>チェックイン <span class="big">15:00</span> 以降<br>チェックアウト <span class="big">11:00</span> まで</span></div>
+    <div class="row"><span class="e">🚗</span><span>お車の方は<b>おすすめルート</b>をご利用ください。Googleの自動ルートは細い農道になることがあります。<br><a class="navBtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%B1%E8%85%B3%E4%B8%8B%E7%9A%84%E9%87%91%E5%89%9B%E8%8A%AD%E6%AF%94%E6%B0%91%E5%AE%BF&amp;waypoints=23.333130%2C121.455849%7C23.333564%2C121.448499&amp;travelmode=driving">📍 おすすめルートでナビ</a><span style="display:block;font-size:13px;color:var(--soft);margin-top:2px">地図上の2つの経由地は曲がり角の目印です。停車は不要です。</span></span></div>
+    <div class="row"><span class="e">🌙</span><span>街灯がありません。暗くなってからのご到着は、運転にお気をつけください。</span></div>
+    <div class="row"><span class="e">🍳</span><span>朝食は <b>8:30</b>〜<b>9:30</b> です。<br>☕ 朝食の飲み物は<span class="hl">当日の午前4:00まで</span>にお選びください（ご予約ページ、またはLINEメッセージのリンクから）。未選択の場合は温かい紅茶をご用意します。</span></div>
+    <div class="row only-meal"><span class="e">🍽</span><span>Liberation の夕食は <b>18:00</b> から、民宿内でご用意します。</span></div>
+  </div>
+
+  <p class="hint">必要な項目をお開きください 👇</p>
+
+  <details class="acc">
+    <summary><span class="e">🚗</span>お車での道順</summary>
+    <div class="body">
+      <div class="step"><span class="n">1</span><span>台11線から<b>「忠孝路（Zhongxiao Road）」</b>に入ります。走りやすく、わかりやすい道です。</span></div>
+      <img class="pic" src="../img/map.jpg" alt="ルート地図" loading="lazy"><div class="cap">赤い線がおすすめルート、赤い丸が曲がる場所です（タップで拡大）</div>
+      <div class="step"><span class="n">2</span><span>道なりに進むと、<b>緑の屋根の白い建物</b>の前を通ります。</span></div>
+      <img class="pic" src="../img/house.jpg" alt="緑の屋根の白い建物" loading="lazy">
+      <div class="step"><span class="n">3</span><span>白い建物を過ぎて<b>4本目の電柱</b>に「金剛大道」の標識があります。そこを<b>右へ</b>進んでください。</span></div>
+      <img class="pic" src="../img/sign.jpg" alt="金剛大道の標識" loading="lazy"><div class="cap">赤い丸：電柱の「金剛大道」の標識</div>
+      <a class="navBtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%B1%E8%85%B3%E4%B8%8B%E7%9A%84%E9%87%91%E5%89%9B%E8%8A%AD%E6%AF%94%E6%B0%91%E5%AE%BF&amp;waypoints=23.333130%2C121.455849%7C23.333564%2C121.448499&amp;travelmode=driving">📍 おすすめルートでナビ</a>
+      <div class="cap">忠孝路を通るルートに設定済みです。経由地が2つ表示されますが、停車は不要です。</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🅿️</span>駐車について</summary>
+    <div class="body">
+      <p><b>左側の芝生の駐車スペース</b>に、できるだけ生け垣に寄せて停めてください。</p>
+      <p><span class="hl">車道は空けておき、車道には停めないでください</span>。ほかのお客様が出入りできるよう、ご協力をお願いします。</p>
+      <img class="pic" src="../img/parking.jpg" alt="駐車位置のご案内" loading="lazy"><div class="cap">緑の枠①〜④が駐車スペース、赤は車道（駐車不可）です（タップで拡大）</div>
+      <p>駐車スペース以外の芝生の下には砂利がなく、<b>やわらかくぬかるんだ土</b>です。タイヤがはまりやすいため、乗り入れないでください。</p>
+      <p>このあたりはレッカー車を呼びにくく、1回およそ <span class="hl">10,000元</span> かかります。</p>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">⏰</span>早く着いた場合</summary>
+    <div class="body">
+      <p>近くにセブン-イレブンが2軒とファミリーマートがあります。15:00まではそちらで無料で休憩できます。</p>
+      <a class="navBtn" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%87%91%E5%89%9B%E9%96%80%E5%B8%82%20%E9%95%B7%E6%BF%B1">📍 セブン-イレブン金剛店（金剛門市）へ</a>
+      <a class="navBtn" href="https://www.google.com/maps/dir/?api=1&destination=%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97%20%E9%95%B7%E6%BF%B1%E9%87%91%E5%89%9B%E5%BA%97">📍 ファミリーマート（長濱金剛店）へ</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🍳</span>朝食</summary>
+    <div class="body">
+      <p><b>8:30</b>〜<b>9:30</b> です。できたてをお召し上がりください。</p>
+      <p>飲み物は、ご予約ページまたはLINEメッセージのリンクから、<b>当日の午前4:00まで</b>にお選びください。未選択の場合は温かい紅茶をご用意します。</p>
+      <p>9:30までに召し上がれない場合は、<b>前日まで</b>にお知らせください。お一人様100元を返金します。</p>
+      <p>🌱 ベジタリアン（乳卵可）・ヴィーガンの朝食にも対応します。ヴィーガンは事前にご予約ください。ネギ・ニンニクなどの五葷を召し上がるかどうかも、ご予約時にお知らせください。</p>
+    </div>
+  </details>
+
+  <details class="acc only-meal">
+    <summary><span class="e">🍽</span>夕食（Liberation）</summary>
+    <div class="body"><p>夕食は <b>18:00</b> から、民宿内でご用意します。</p></div>
+  </details>
+
+  <details class="acc no-meal">
+    <summary><span class="e">🍽</span>夕食について</summary>
+    <div class="body"><p>長浜はレストランが少なく、多くは事前予約が必要です。早めにご手配ください。</p><p>🍽 民宿内の<b>レストラン「Liberation」</b>でも18:00から夕食をご用意します。<span class="hl">お一人様800元</span>（特定の祝日を除く。お問い合わせください）。オンライン予約ページでお部屋と一緒にご予約・お支払いいただくか、私たちにお知らせください。</p><p>⏰ 事前にご予約ください：通常のお食事は<b>前日まで</b>、ベジタリアン（五葷可）は<b>5日前まで</b>、五葷不可は<b>2週間前まで</b>。間に合わない場合や特別なご事情がある場合はご相談ください。<b>当日のご予約はお受けできません。</b></p><p>🥪 昼食はメッセージでご予約ください（オンラインは夕食のみです）。</p></div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🧊</span>氷</summary>
+    <div class="body"><p>製氷機はありませんが、袋入りの氷を1袋50元で販売しています。</p></div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">📶</span>WiFi</summary>
+    <div class="body"><p>WiFiのパスワードは、ご到着の前日からご予約ページに表示されます（LINEの方はメッセージに記載）。直接お尋ねいただいても大丈夫です 😊</p></div>
+  </details>
+
+  <footer>ありがとうございます 🙏<br><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+
+<div class="view" id="v-self">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">セルフチェックイン</h2>
+  <div id="selfBody"></div>
+  <footer>ありがとうございます 🙏<br><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+
+<div class="view" id="v-tea">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">ラウンジ「憩茶室」</h2>
+  <div class="doc-ver">お茶でも飲みながら、ごゆっくりどうぞ ☕</div>
+
+  <div class="mustbox">
+    <h3>📌 ご利用時間</h3>
+    <div class="row"><span class="e">🕘</span><span>ほかのお客様の休息のため、おしゃべりなどのご利用は<span class="hl">21:00まで</span>です。<br><small style="color:var(--soft)">利用時間は変更する場合があります。</small></span></div>
+  </div>
+
+  <section class="box"><h3>🚶 行き方</h3><ul><li><span class="e">👉</span><span>1階の<b>階段横の通路</b>を突き当たりまで進むと、<b>左手</b>が憩茶室です。</span></li></ul>
+    <img class="pic" src="../img/walkway.jpg" alt="憩茶室への通路"><div class="cap">階段横の通路を突き当たりまで</div>
+    <img class="pic" src="../img/teahouse.jpg" alt="憩茶室"><div class="cap">赤い丸：冷水・温水のウォーターサーバー（タップで拡大）</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🆓 無料でご自由にどうぞ</h3><ul>
+    <li><span class="e">💧</span><span>ウォーターサーバー（冷水・温水）</span></li>
+    <li><span class="e">🍪</span><span>お菓子、ティーバッグ、コーヒー</span></li>
+    <li><span class="e">🍵</span><span>冬は温かい飲み物、夏は冷たい飲み物（共用の冷蔵庫にあります）</span></li>
+    <li><span class="e">🙏</span><span>いずれも心ばかりのもので、数に限りがあります。<b>必要な分だけ</b>お取りいただき、ほかのお客様の分も残していただけるとうれしいです。</span></li>
+  </ul></section>
+
+  <section class="box"><h3>💰 有料の飲み物</h3><ul>
+    <li><span class="e">🥤</span><span>冷蔵庫の<b>ソフトドリンクとお酒</b>は有料です。料金表は冷蔵庫に貼ってあります（料金は変わることがあります）。</span></li>
+  </ul></section>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+
+<div class="view" id="v-transport">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">電車で長浜へ</h2>
+  <div class="doc-ver">玉里・長浜の交通とレンタル情報 🚆</div>
+
+  <section class="box"><h3>🚕 1. 玉里〜長浜のタクシー</h3>
+    <div class="biz"><div class="nm">タクシー：賴鈺玫（Lai）さん</div><div class="row2"><a class="tel" href="tel:+886921531693">📞 0921-531693</a><button type="button" class="cp" data-n="0921-531693">コピー</button></div></div>
+    <div class="biz"><div class="nm">タクシー：林毓師（Lin）さん</div><div class="row2"><a class="tel" href="tel:+886927271995">📞 0927-271995</a><button type="button" class="cp" data-n="0927-271995">コピー</button></div></div>
+    <div class="tipbox">💡 <b>おすすめ：タクシー＋長浜でスクーターを借りる</b><br>
+      玉里駅からタクシーで長浜へ。<b>「金剛好事館」</b>で降りてスクーターを借り、荷物は運転手さんに民宿まで運んでもらいます。<br>
+      大きな荷物を載せて玉長公路を走らずに済み、長浜では自由にスクーターで回れます。<br>
+      <span style="color:var(--soft)">（事前にタクシーの運転手さんとご相談ください）</span></div>
+    <div class="biz"><div class="nm">長濱鄉農會 金剛好事館｜スクーターレンタル</div><div class="row2"><a class="tel" href="tel:+88689832289">📞 089-832289</a><button type="button" class="cp" data-n="089-832289">コピー</button></div></div>
+  </section>
+
+  <section class="box"><h3>🍽️ 2. 長浜の近距離送迎</h3>
+    <div class="biz"><div class="nm">李小豪（Li）さん</div><div class="row2"><a class="tel" href="tel:+886926763298">📞 0926-763298</a><button type="button" class="cp" data-n="0926-763298">コピー</button></div><div class="note">外食やお酒を飲んだ後など、近距離の移動に便利です。時間と料金は事前にご確認ください。</div></div>
+  </section>
+
+  <section class="box"><h3>🛵 3. 玉里駅のスクーターレンタル</h3>
+    <div class="biz"><div class="nm">TR9 玉里租車站</div><div class="row2"><a class="tel" href="tel:+88638889683">📞 03-888-9683</a><button type="button" class="cp" data-n="03-888-9683">コピー</button></div><div class="row2"><a class="ext" href="https://www.klook.com/ja/activity/49743-hualien-yuli-scooter-rental-railway-station-pick-up/" target="_blank" rel="noopener noreferrer">🔗 Klookで予約</a></div></div>
+    <div class="biz"><div class="nm">億元機車出租</div><div class="row2"><a class="tel" href="tel:+886937991205">📞 0937-991-205</a><button type="button" class="cp" data-n="0937-991-205">コピー</button></div></div>
+    <div class="biz"><div class="nm">自由行租車行</div><div class="row2"><a class="tel" href="tel:+88638887879">📞 03-888-7879</a><button type="button" class="cp" data-n="03-888-7879">コピー</button></div></div>
+    <div class="biz"><div class="nm">國聯機車行</div><div class="row2"><a class="tel" href="tel:+88638882523">📞 03-888-2523</a><button type="button" class="cp" data-n="03-888-2523">コピー</button></div></div>
+  </section>
+
+  <section class="box"><h3>🚗 4. 玉里駅のレンタカー</h3>
+    <div class="biz"><div class="nm">格上租車（Car Plus）玉里駅</div><div class="row2"><a class="tel" href="tel:+88638888787">📞 03-888-8787</a><button type="button" class="cp" data-n="03-888-8787">コピー</button></div><div class="row2"><a class="ext" href="https://www.car-plus.com.tw/" target="_blank" rel="noopener noreferrer">🔗 公式サイト</a></div></div>
+    <div class="biz"><div class="nm">TR9 玉里租車站</div><div class="row2"><a class="tel" href="tel:+88638889683">📞 03-888-9683</a><button type="button" class="cp" data-n="03-888-9683">コピー</button></div><div class="row2"><a class="ext" href="https://gogoout.com/zh-tw/shops/925" target="_blank" rel="noopener noreferrer">🔗 オンライン予約</a></div></div>
+  </section>
+
+  <section class="box"><h3>🚌 5. 台湾好行バス309番｜玉長豊浜線</h3>
+    <p style="margin:4px 0 8px;font-size:15px;line-height:1.75">玉里駅を出発し、海岸山脈を越えて一周する観光バスです。ガイドが同乗し、いくつかの観光地で下車して散策できます。<b>1日1便のみ</b>ですので、事前にオンラインでご予約ください。</p>
+    <div class="walkmeta"><span class="chip">1日1便</span><span class="chip">玉里に戻る周回</span><span class="chip">オンライン予約</span></div>
+    <ul class="stops">
+      <li><span class="tm">10:50</span>玉里駅 発</li>
+      <li><span class="tm">11:05</span>安通温泉</li>
+      <li><span class="tm">11:25</span>寧埔休憩区</li>
+      <li><span class="tm">11:35</span>長浜郷公所（役場）</li>
+      <li><span class="tm">12:00</span>奚卜蘭ビジターセンター</li>
+      <li><span class="tm">13:05</span>石梯坪</li>
+      <li><span class="tm">14:15</span>北回帰線</li>
+      <li class="me"><span class="tm">14:55</span>金剛大道（民宿の最寄り）</li>
+      <li><span class="tm">15:30</span>金剛好事館</li>
+      <li><span class="tm">16:05</span>長浜郷公所（役場）</li>
+      <li><span class="tm">16:15</span>寧埔休憩区</li>
+      <li><span class="tm">16:35</span>安通温泉</li>
+      <li><span class="tm">16:50</span>玉里駅 着</li>
+    </ul>
+    <div class="tipbox">💡 <b>当館へお越しの場合</b>
+      <ul class="how">
+        <li>➡️ <b>お越しの日</b>：玉里駅10:50発に乗り、一周しながら<b>14:55に「金剛大道」で下車</b>。民宿の最寄りで、15:00のチェックインにちょうど間に合います。</li>
+        <li>⬅️ <b>お帰りの日</b>：上の時刻表から乗る停留所を選び、玉里へ戻れます。<b>チェックアウトは11:00まで</b>ですのでご注意ください。</li>
+      </ul>
+      <div style="font-size:14px;margin-top:6px">🚶 <b>下車後</b>：バス停は金剛大道のあずまやの横です。小道（ピンクの点線）を歩いて<b>約5分</b>で民宿に着きます。</div>
+      <img class="pic map" src="../img/arrive.jpg" alt="金剛大道バス停から民宿までの小道" loading="lazy" style="margin-top:8px">
+      <div style="font-size:13px;color:var(--soft);margin-top:4px">⚠️ スーツケースを引いて通れますが、<b>少し急で路面がでこぼこ</b>しています。ゆっくりお歩きください。画像はタップで拡大できます。全体の道は<a href="#walk" style="color:#205E47">散歩と海の地図</a>へ。</div></div>
+    <a class="linkbtn" href="https://tts.sdbus.tw/bus" target="_blank" rel="noopener">🎫 公式サイトで予約</a>
+    <div class="cap" style="text-align:left">コンビニでは販売していません。チケット購入と座席指定は公式サイトのみです。時刻と運賃は公式サイトでご確認ください。</div>
+  </section>
+
+  <section class="box"><h3>🚐 6. 長浜郷のコミュニティバス（幸福巴士）</h3>
+    <p style="margin:4px 0 8px;font-size:15px;line-height:1.75">郷公所（役場）が運行する小型バスで、主に住民の通院や買い物のために玉里へ行き、玉里駅にも停まります。<b>予約制</b>で、旅行者は<b>その日に住民の予約があり、時間が合う場合のみ</b>同乗できます。</p>
+    <div class="tipbox">💡 <b>問い合わせ方法</b><br>
+      乗車の数日前に<b>長浜郷公所へ電話</b>し、日にち・時間・乗り降りする場所を伝えて、同乗できるバスがあるか確認してもらってください。</div>
+    <div class="biz"><div class="nm">長浜郷公所（長濱鄉公所）</div><div class="row2"><a class="tel" href="tel:+88689832139">📞 089-832139</a><button type="button" class="cp" data-n="089-832139">コピー</button></div></div>
+    <div class="cap" style="text-align:left">必ずバスがあるとは限りません。ほかの交通手段もご用意ください。</div>
+  </section>
+
+<div class="warn" style="text-align:left">📌 <b style="color:var(--ink)">ご案内</b><br>
+    上記はご自身でお問い合わせいただくための参考情報です。車種、貸出・返却時間、料金、対応範囲は各業者へ直接ご確認のうえ、<b>事前のご予約</b>をおすすめします。<br>
+    <span style="font-size:13px;color:var(--soft)">緑の電話ボタンをタップすると発信します。「コピー」して発信することもできます。</span></div>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+
+<div class="view" id="v-walk">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">散歩と海の地図</h2>
+  <div class="doc-ver">のんびり散歩、または台11線沿いに海を見に 🌊</div>
+
+  <section class="box"><h3>🌾 ルート1｜望海亭と田んぼの周回コース</h3>
+    <div class="walkmeta"><span class="chip">約4km</span><span class="chip">ゆっくり歩いて約1時間</span><span class="chip">時計回り</span></div>
+    <img class="pic map" src="../img/walk1.jpg" alt="散歩マップ ルート1" loading="lazy">
+    <div class="cap">タップで拡大、左右にスライドできます</div><div class="lgd"><b>地図の見方</b>：山腳下的金剛芭比＝当館・望海亭＝海の見えるあずまや・稻田＝田んぼ・工寮＝作業小屋・住家＝民家・台11線＝台11号線。北は右側です。</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🐕 ルート2｜小道と金剛大道の周回コース</h3>
+    <div class="walkmeta"><span class="chip">約3km</span><span class="chip">ゆっくり歩いて約45分</span><span class="chip">時計回り</span></div>
+    <img class="pic map" src="../img/walk2.jpg" alt="散歩マップ ルート2" loading="lazy">
+    <div class="cap">金剛大道の両側に広がる棚田を通ります。タップで拡大</div><div class="lgd"><b>地図の見方</b>：起點・終點＝スタート・ゴール（当館）・小徑＝小道（ピンクの点線）・涼亭＝あずまや・綠色屋頂的白房子＝緑の屋根の白い建物・台11線＝台11号線。北は右側です。</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🌊 海の地図｜台11線沿いの海</h3>
+    <div class="walkmeta"><span class="chip">車・バイクで</span><span class="chip">場所をタップしてナビ</span></div>
+    <div class="hsw"><img class="pic" src="../img/sea.jpg?v=2" alt="長浜 海の地図" loading="lazy"><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%98%9F%E9%BE%8D%E8%8A%B1%E5%9C%92%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:5.9%;top:14.7%;width:31.2%;height:11.4%" aria-label="星龍花園へナビ"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%B1%E6%96%B9%E8%97%8D%E7%81%A3%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:66.4%;top:27.4%;width:32.2%;height:7.2%" aria-label="東方藍灣へナビ"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%A7%E5%9F%94%E4%BC%91%E6%86%A9%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:45.9%;top:38.8%;width:51.8%;height:10.7%" aria-label="寧埔休憩区へナビ"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A0%BA%E6%A9%8B%E4%BC%91%E6%81%AF%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:70.3%;top:51.1%;width:26.9%;height:7.8%" aria-label="堺橋休憩区へナビ"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%83%8F%E7%9F%B3%E9%BC%BB%E6%BC%81%E6%B8%AF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:44.9%;top:62.5%;width:48.8%;height:12.4%" aria-label="烏石鼻のあずまやへナビ"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AF%94%E8%A5%BF%E9%87%8C%E5%B2%B8%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%88%90%E5%8A%9F%E9%8E%AE&travelmode=driving" style="left:43.0%;top:76.5%;width:50.8%;height:13.4%" aria-label="比西里岸へナビ"></a></div>
+    <div class="cap">👆 地図の<b>場所の名前</b>をタップするとGoogleマップが開きます。ほかの部分をタップすると拡大します</div>
+    <div class="navlist"><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%98%9F%E9%BE%8D%E8%8A%B1%E5%9C%92%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>星龍花園</b><small>山の上でコーヒーを飲みながら海を眺める</small><span>ナビ ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%B1%E6%96%B9%E8%97%8D%E7%81%A3%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>東方藍灣</b><small>台11線 84.1K｜隠れ家ビーチ・水に入れます。<b style="font-size:inherit;display:inline">波が高いときは入らないでください。</b></small><span>ナビ ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%A7%E5%9F%94%E4%BC%91%E6%86%A9%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>寧埔休憩区</b><small>なだらかな砂浜・波打ち際を歩けます</small><span>ナビ ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A0%BA%E6%A9%8B%E4%BC%91%E6%81%AF%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>堺橋休憩区</b><small>入り江と岩礁の眺め</small><span>ナビ ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%83%8F%E7%9F%B3%E9%BC%BB%E6%BC%81%E6%B8%AF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>烏石鼻のあずまや</b><small>海と漁港の眺め</small><span>ナビ ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AF%94%E8%A5%BF%E9%87%8C%E5%B2%B8%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%88%90%E5%8A%9F%E9%8E%AE&travelmode=driving"><b>比西里岸（ピシリアン）</b><small>丸い小石の海岸・波打ち際まで歩けます</small><span>ナビ ➜</span></a></div>
+    <div class="ltip" style="margin-top:10px">⚠️ 波と潮の満ち引きにご注意ください。<b>むやみに海に入らないでください。</b></div>
+  </section>
+
+  <div class="warn" style="text-align:left">📌 <b style="color:var(--ink)">散歩の前に</b><br>
+    お水、日焼け止め、帽子をお忘れなく。<br>夜は街灯がありませんので、日中のお散歩をおすすめします。</div>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+<div class="view" id="v-picks">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <h2 class="doc-title" style="position:absolute;left:-9999px">King Kong Barbie｜私たちのおすすめ</h2>
+  <div class="pk-hero"><span class="tape pk" style="left:18%"></span><span class="tape bl" style="right:16%;transform:rotate(4deg)"></span>
+    <img src="../img/pick0.jpg" alt="私たちのおすすめ：東海岸のおいしいもの"></div>
+  <p class="pk-intro"><b>私たちのおすすめ</b><br>自分たちで食べて、好きになったものだけをご紹介します。ランキングではなく、普段からよく食べ、何度も通っているお店です。</p>
+
+  <div class="pk-cat">🛍️ 長浜をおみやげに</div>
+
+  <div class="pk l" data-k="rice">
+    <div class="pk-pic"><span class="tape ye"></span><img src="../img/pick1.jpg" alt="湯気の立つご飯と稲穂のイラスト" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>穗記碾米廠（精米所）｜194香米</h3>
+      <div class="q">私にとって、台湾でいちばんおいしいお米は長浜にあります。</div>
+      <p>長浜のお米は年に一度だけの収穫で、田んぼを長く休ませます。私たちのお気に入りは194香米。炊くと香りがよく、もちもちとした食感です。精米所で直接買うのがおすすめで、お値段も良心的。景色と一緒に、おいしいお米もお持ち帰りください。</p>
+      <span class="sticker">おいしいお米をおみやげに ♡</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk wide" data-k="shrimp">
+    <div class="pk-pic"><span class="tape bl"></span><img src="../img/pick2.jpg" alt="月夜の海、テーブルの上のエビとお酒のイラスト" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>藏濱水產 × 新東洋養殖場｜ゆで白エビ</h3>
+      <div class="q">何もつけなくてもおいしい、甘みのある白エビ。</div>
+      <p>海水で養殖された白エビで、身の甘みが気に入っています。おすすめはゆでた白エビ。解凍して殻をむくだけで、調理もソースもいりません。</p>
+      <p>以前、ゆでエビと好きなお酒を買ってきて、民宿の外でエビをむきながら月明かりの海を眺めていたお客様がいました。これも素敵な長浜の夕食だと思います。♡</p>
+      <span class="sticker" style="transform:rotate(1.5deg)">月夜の海 × 白エビ × お好きなお酒</span>
+      <div style="font-size:14px;color:var(--soft);margin:2px 0 6px">ℹ️ 冷凍水産物の販売店で、レストランではありません。調理サービスや活エビの販売はありません。</div>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk-cat" style="transform:rotate(1deg)">💛 最近のお気に入り</div>
+
+  <div class="pk r" data-k="kavalan">
+    <div class="pk-pic"><span class="tape pk"></span><img src="../img/pick3.jpg" alt="大きな窓の外に太平洋、テーブルに海鮮料理のイラスト" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>豊浜｜來去噶瑪蘭餐廳（海鮮レストラン）</h3>
+      <div class="q">海の眺めとおいしい料理、うれしいお値段。</div>
+      <p>十数年前から評判の海鮮レストランで、コロナ禍で一度休業し、その後再開しました。お食事は2階で、三方の大きな窓から美しい太平洋を眺められます。味もよく、お値段も手頃。海を見ながら海鮮を味わえるのは、本当に贅沢です。</p>
+      <span class="sticker">海鮮を食べながら太平洋を眺める</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk l" data-k="kcg">
+    <div class="pk-pic"><span class="tape gr"></span><img src="../img/pick5.jpg" alt="九つの小鉢が入った木箱とお茶のイラスト" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>長浜｜長光食作</h3>
+      <div class="q">気分を変えたいときは、和と中華のおまかせコースを。</div>
+      <p>当館の Liberation の夕食は洋風のおまかせコースです。違う味も試したい方には、いとこが仲間と開いた「長光食作」をおすすめします。二人の料理人はともに数十年の経験があり、和と中華のおまかせコースが中心。最初に出る九種の前菜だけでも豪華です。年配の方や中華風の味がお好きな方に特に向いています。当館から約2km。</p>
+      <span class="hot" style="background:#5f7f57">📞 予約制・お一人様 NT$900</span><br>
+      <span class="sticker">一度に九つの味 ♡</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk r" data-k="bbq">
+    <div class="pk-pic"><span class="tape gr"></span><img src="../img/pick4.jpg" alt="炭火の串焼きと赤唐辛子のイラスト" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>成功｜夯霸燒烤（串焼き）</h3>
+      <div class="q">たまには、ちょっと罪な味を！</div>
+      <p>ごちそうが食べたくなると、成功にあるこのお店を思い出します。店主の焼き方と特製ダレで香ばしく、つい次の一本に手が伸びます。定期的に通っている小さなお店です。</p>
+      <span class="hot">🌶️ ここの唐辛子は本当に辛いです！</span><br>
+      <span class="sticker" style="transform:rotate(1.5deg)">ごちそうといえばここ！</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <p class="pk-end">おいしさの感じ方は人それぞれですが、この五つはどれも私たちが好きで、旅の方にお伝えしたい味です。</p>
+  <div class="cap">営業時間、商品、価格は変わることがあります。お出かけ前にお店へご確認ください。<br>飲酒運転は絶対におやめください。</div>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+<div class="view" id="v-life">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <h2 class="doc-title">便利な場所と緊急時</h2>
+  <div class="doc-ver">山のふもとでのご滞在に、控えておくと安心です 🏔</div>
+
+  <section class="box"><h3>🚨 緊急のとき</h3>
+    <div class="big2">
+      <a href="tel:110"><b>110</b><span>警察</span></a>
+      <a href="tel:119"><b>119</b><span>消防・救急車</span></a>
+    </div>
+    <div class="note" style="text-align:center">携帯電話からもそのまま110・119にかけられます</div>
+    <div class="biz"><div class="nm">オーナー Sidney Chen（陳欣妮）</div><div class="note" style="margin:0 0 4px">何かありましたら、直接お電話ください</div><div class="row2"><a class="tel" href="tel:+886972638548">📞 0972-638-548</a><button type="button" class="cp" data-n="0972-638-548">コピー</button></div></div>
+    <div class="biz"><div class="nm">長浜の警察署（長濱分駐所）</div><div class="row2"><a class="tel" href="tel:+88689831034">📞 089-831034</a><button type="button" class="cp" data-n="089-831034">コピー</button></div></div>
+    <div class="biz"><div class="nm">長浜の消防署（長濱消防分隊）</div><div class="row2"><a class="tel" href="tel:+88689831084">📞 089-831084</a><button type="button" class="cp" data-n="089-831084">コピー</button></div></div>
+  </section>
+
+  <section class="box"><h3>🏥 病院・薬局</h3>
+    <div class="biz"><div class="nm">長濱診所（クリニック）</div><div class="note" style="margin:0 0 4px">診療時間：月〜金 7:00〜11:30</div><div class="row2"><a class="tel" href="tel:+88689830009">📞 089-830009</a><button type="button" class="cp" data-n="089-830009">コピー</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E9%95%B7%E6%BF%B1%E8%A8%BA%E6%89%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89">📍 ナビ</a></div></div>
+    <div class="biz"><div class="nm">玉里慈済病院（玉里慈濟醫院）24時間救急</div><div class="note" style="margin:0 0 4px">玉長公路で海岸山脈を越えて車で約40分、長浜から最も近い救急外来です。<br>救急外来に外線電話はありません。<b>必要なときは119で救急車を呼んでください。</b></div><div class="row2"><a class="tel" href="tel:119">📞 119に電話</a><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%8E%89%E9%87%8C%E6%85%88%E6%BF%9F%E9%86%AB%E9%99%A2">📍 ナビ</a></div></div>
+    <div class="ltip">⚠️ 夜間・休日・緊急のときは<b>すぐに119へお電話</b>ください。ご自身で夜道を運転しないでください。</div>
+    <div class="biz"><div class="nm">哲安西藥房（薬局）</div><div class="row2"><a class="tel" href="tel:+88689831019">📞 089-831019</a><button type="button" class="cp" data-n="089-831019">コピー</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%93%B2%E5%AE%89%E8%A5%BF%E8%97%A5%E6%88%BF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89">📍 ナビ</a></div></div>
+  </section>
+
+  <section class="box"><h3>🏪 コンビニ</h3>
+    <div class="biz"><div class="nm">セブン-イレブン 長濱門市</div><div class="note" style="margin:0 0 4px">24時間営業｜長濱路2之5號</div><div class="row2"><a class="tel" href="tel:+88689832918">📞 089-832918</a><button type="button" class="cp" data-n="089-832918">コピー</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%95%B7%E6%BF%B1%E9%96%80%E5%B8%82">📍 ナビ</a></div></div>
+    <div class="biz"><div class="nm">セブン-イレブン 金剛門市</div><div class="note" style="margin:0 0 4px">民宿から最寄り</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%87%91%E5%89%9B%E9%96%80%E5%B8%82%20%E9%95%B7%E6%BF%B1">📍 ナビ</a></div></div>
+    <div class="biz"><div class="nm">ファミリーマート 長濱金剛店</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97%20%E9%95%B7%E6%BF%B1%E9%87%91%E5%89%9B%E5%BA%97">📍 ナビ</a></div></div>
+  </section>
+
+  <section class="box"><h3>⛽ ガソリン・ATM</h3>
+    <div class="biz"><div class="nm">ガソリンスタンド（中油 長馨站）</div><div class="note" style="margin:0 0 4px">営業時間 6:00〜21:00</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%E6%B2%B9%20%E9%95%B7%E9%A6%A8%E5%8A%A0%E6%B2%B9%E7%AB%99">📍 ナビ</a></div></div>
+    <div class="biz"><div class="nm">長浜郵便局（長濱郵局）</div><div class="note" style="margin:0 0 4px">月〜金 8:00〜16:30｜ATMあり</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E9%95%B7%E6%BF%B1%E9%83%B5%E5%B1%80">📍 ナビ</a></div></div>
+    <div class="ltip">💡 長浜のお店は夜早く閉まります。<b>ガソリンと現金は日中にご用意ください。</b></div>
+  </section>
+
+  <div class="cap">緑の電話ボタンをタップすると発信します。</div>
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+<div class="view" id="v-season">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <h2 class="doc-title">季節のこよみ</h2>
+  <div class="doc-ver">いつ来ると、どんな長浜に出会えるか 🌾</div>
+
+  <div class="now" id="now"></div>
+
+  <section class="box"><h3>🌾 田んぼの一年</h3>
+    <div class="season" data-m="2"><div class="m"><b>2月</b>田植え</div><h4>田んぼに水が入り、田植え</h4><p>長浜の稲作は年に一度だけ。水を張った田んぼが鏡のように金剛山を映します。</p></div>
+    <div class="season" data-m="3,4,5"><div class="m"><b>3–5月</b>緑の稲</div><h4>緑の稲の波</h4><p>苗が日ごとに伸び、金剛大道の両側は一面の緑に。散歩にいちばん気持ちのいい季節です。</p></div>
+    <div class="season" data-m="6"><div class="m"><b>6月</b>黄金色</div><h4>黄金色の稲穂と収穫</h4><p>稲穂が重く垂れて一面黄金色になり、続いて収穫です。黄金色の田んぼが見られるのは、この短い期間だけです。</p></div>
+    <div class="season" data-m="7,8,9,10,11,12,1"><div class="m"><b>7–1月</b>休耕</div><h4>土を休ませる季節</h4><p>収穫後の田んぼは休ませて地力を養います。わらの香り、田んぼを歩く白鷺。静かな風景が広がります。</p></div>
+  </section>
+
+  <section class="box"><h3>🌕 夏の海</h3>
+    <div class="season" data-m="6,7,8,9"><div class="m"><b>6–9月</b>月光海</div><h4>満月の頃の「月光海」</h4><p>夏の満月は、すっかり暗くなってから太平洋に昇り、海面に月へ続く道のような光を落とします。<b>満月の夜とその前後1〜2晩</b>がいちばんきれい。海に面した少し高い場所でお待ちください。</p><div class="astro" id="moonList"></div></div>
+    <div class="season" data-m="6,7,8,9"><div class="m"><b>夏至から</b>音楽会</div><h4>東海岸大地芸術祭・月光海音楽会</h4><p>毎年夏至に開幕し、成功の都歷ビジターセンター（都歷遊客中心）で野外コンサートが開かれます。多くは無料で、満月の頃に行われます。</p><div class="astro" id="concertList"></div><a class="slink" target="_blank" rel="noopener" href="https://www.eastcoast-nsa.gov.tw/teclandart/">🔗 今年の日程を見る</a></div>
+    <div class="season" data-m="7,8"><div class="m"><b>7–8月</b>豊年祭</div><h4>アミ族の豊年祭</h4><p>アミ族にとって一年で最も大切なお祭りで、日程は集落ごとに異なります。儀式を尊重し、撮影の前にひと声おかけください。</p></div>
+    <div class="season" data-m="7,8,9,10"><div class="m"><b>7–10月</b>台風</div><h4>台風シーズンのご注意</h4><p>台風の前後はうねりが強くなります。海辺、堤防、消波ブロックには近づかないでください。お出かけ前に中央気象署の警報をご確認ください。</p></div>
+  </section>
+
+  <section class="box"><h3>🍵 秋と冬の長浜</h3>
+    <div class="season" data-m="11,12,1,2"><div class="m"><b>11–2月</b>季節風</div><h4>北東の季節風</h4><p>曇りがちで風が強く、時々雨が降ります。防風の上着をお持ちください。サーファーに人気の波の季節でもあります。</p></div>
+    <div class="season" data-m="11,12,1,2"><div class="m"><b>冬</b>カジキ</div><h4>カジキがいちばんおいしい頃</h4><p>冬は東海岸のカジキの突きん棒漁の季節。新鮮なカジキのお刺身をぜひどうぞ。</p></div>
+    <div class="season" data-m="11,12,1,2,3"><div class="m"><b>寒い日</b>温かい飲み物</div><h4>憩茶室の冬の温かい飲み物</h4><p>寒い日には、憩茶室に温かい飲み物をご用意します。お散歩のあとに手を温めてください。</p></div>
+  </section>
+
+  <section class="box"><h3>✨ 一年を通して</h3>
+    <div class="season"><div class="m"><b>早朝</b>日の出</div><h4>太平洋から昇る朝日</h4><p>早起きすると、水平線から昇る朝日が見られます。夏は5時過ぎ、冬は6時過ぎです。</p></div>
+    <div class="season"><div class="m"><b>流星群</b>極大</div><h4>一年に三度の流星群</h4><p>極大の前後1〜2晩がいちばん多く、月が暗いほどよく見えます。真夜中過ぎ、明かりから離れた場所がおすすめです。</p><div class="astro" id="meteorList"></div></div>
+    <div class="season"><div class="m"><b>夜</b>星空</div><h4>山のふもとの星空</h4><p>21:00以降に廊下の照明を消すのは、星を見ていただくためです。月が細く暗い夜ほど、星がたくさん見えます。</p></div>
+  </section>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+<div class="view" id="v-booking">
+<div class="wrap">
+  <a class="back" href="#">← しおりのトップへ</a>
+  <div class="mini-logo"><svg class="lg-3" viewBox="0 0 240 130"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">宿泊規定</h2>
+  <div class="doc-ver">ご予約の前にお読みください 🙏</div>
+  <div class="agree">
+    <p>規定の全文はご予約ページに表示され、そこで同意していただきます。主な規定は公式サイトでもご覧いただけます。</p>
+    <a class="lineBtn ready" target="_blank" rel="noopener" href="https://kingkongbarbie-downthehill.github.io/ja.html">公式サイトの宿泊のきまり</a>
+  </div>
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/ja.html">King Kong Barbie Down the Hill B&amp;B</a><br>台東・長浜</footer>
+</div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="zoom" id="zoom"><img alt=""></div><button type="button" class="zoomclose" id="zoomclose">✕ 閉じる</button>
+<div class="modal" id="modal">
+  <div class="sheet">
+    <h3 id="mt"></h3>
+    <p>準備中です ✍️</p>
+    <button id="close">閉じる</button>
+  </div>
+</div>
+
+<script>
+const tiles=[
+ {t:'宿泊規定',s:'ご予約の前に',i:'📋',go:'booking'},
+ {t:'ご到着のご案内',s:'道順・駐車・お食事',i:'🏡',go:'checkin'},{t:'憩茶室',s:'無料のお茶とお菓子',i:'☕',go:'tea'},
+ {t:'電車で長浜へ',s:'交通・レンタル',i:'🚆',go:'transport'},{t:'散歩と海の地図',s:'散歩道・海の名所',i:'🚶',go:'walk'},{t:'おすすめ',s:'東海岸のおいしいもの',i:'🍤',go:'picks'},
+ {t:'便利・緊急',s:'病院・コンビニ・ガソリン',i:'🧭',go:'life'},{t:'季節のこよみ',s:'いつ何が見られるか',i:'🌾',go:'season'}];
+const g=document.getElementById('grid');
+const m=document.getElementById('modal');
+tiles.forEach(x=>{
+  const b=document.createElement('button');b.className='tile';
+  b.innerHTML=`<div class="ic">${x.i}</div><b>${x.t}</b><small>${x.s}</small>`;
+  b.onclick=()=>{if(x.go){location.hash=x.go}else{document.getElementById('mt').textContent=x.t;m.classList.add('show')}};
+  g.appendChild(b);
+});
+document.getElementById('close').onclick=()=>m.classList.remove('show');
+m.onclick=e=>{if(e.target===m)m.classList.remove('show')};
+
+const zm=document.getElementById('zoom');
+document.addEventListener('click',e=>{const p=e.target.closest('.pic');if(p){zm.querySelector('img').src=p.src;zm.classList.toggle('pan',p.classList.contains('map'));zm.classList.add('show');zm.scrollTo(0,0);}});
+zm.onclick=()=>{if(!zm.classList.contains('pan'))zm.classList.remove('show');};
+document.getElementById('zoomclose').onclick=()=>zm.classList.remove('show','pan');
+
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.cp');if(!b)return;
+  const n=b.dataset.n,t=document.getElementById('toast');
+  const show=m=>{t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',2200);};
+  try{navigator.clipboard.writeText(n).then(()=>show('コピーしました '+n),()=>show('番号を長押ししてコピー：'+n));}catch(x){show('番号を長押ししてコピー：'+n);}
+});
+
+const PICK_LINKS={
+ rice:{map:'https://maps.app.goo.gl/J2hm4TpMgxGXJGeDA',web:''},
+ shrimp:{map:'https://maps.app.goo.gl/WqkNdw9rtdKm8Wpk9',web:''},
+ kavalan:{map:'https://maps.app.goo.gl/tBUqKXWCJu1jk5Jq6',web:''},
+ kcg:{map:'https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E5%85%89%E9%A3%9F%E4%BD%9C%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89',web:''},
+ bbq:{map:'https://maps.app.goo.gl/MBqwwaEPkpyw6Q447',web:''}
+};
+document.querySelectorAll('.pk[data-k]').forEach(el=>{const L=PICK_LINKS[el.dataset.k]||{};const box=el.querySelector('.pk-links');
+ if(L.map)box.insertAdjacentHTML('beforeend',`<a target="_blank" rel="noopener" href="${L.map}">📍 Googleマップで見る</a>`);
+ if(L.web)box.insertAdjacentHTML('beforeend',`<a class="o" target="_blank" rel="noopener" href="${L.web}">公式情報</a>`);});
+(function(){const mo=new Date().getMonth()+1;const hi=[];
+document.querySelectorAll('.season[data-m]').forEach(x=>{if((','+x.dataset.m+',').includes(','+mo+',')){x.classList.add('hi');hi.push(x.querySelector('h4').textContent)}});
+document.getElementById('now').innerHTML='<small>今は '+mo+' 月、長浜は</small><b>'+(hi.slice(0,3).join('・')||'静かで心地よい季節')+'</b><p>下の「← 今」が今月の風景です</p>';})();
+const CONCERTS=[];
+const METEORS=[['しぶんぎ座流星群',1,3],['ペルセウス座流星群',8,12],['ふたご座流星群',12,14]];
+function moonPhaseJD(k){ 
+ const T=k/1236.85,r=Math.PI/180;
+ let jde=2451550.09766+29.530588861*k+0.00015437*T*T-0.00000015*T*T*T+0.00000000073*T*T*T*T;
+ const E=1-0.002516*T-0.0000074*T*T,M=(2.5534+29.1053567*k-0.0000014*T*T)*r,Mp=(201.5643+385.81693528*k+0.0107582*T*T+0.00001238*T*T*T)*r,
+ F=(160.7108+390.67050284*k-0.0016118*T*T)*r,Om=(124.7746-1.56375588*k+0.0020672*T*T)*r;
+ const full=Math.abs(k%1)>0.25;
+ const c=full?[-0.40614*Math.sin(Mp),0.17302*E*Math.sin(M),0.01614*Math.sin(2*Mp),0.01043*Math.sin(2*F),0.00734*E*Math.sin(Mp-M),-0.00515*E*Math.sin(Mp+M),0.00209*E*E*Math.sin(2*M),-0.00111*Math.sin(Mp-2*F),-0.00057*Math.sin(Mp+2*F),0.00056*E*Math.sin(2*Mp+M),-0.00042*Math.sin(3*Mp),0.00042*E*Math.sin(M+2*F),0.00038*E*Math.sin(M-2*F),-0.00024*E*Math.sin(2*Mp-M),-0.00017*Math.sin(Om)]
+ :[-0.40720*Math.sin(Mp),0.17241*E*Math.sin(M),0.01608*Math.sin(2*Mp),0.01039*Math.sin(2*F),0.00739*E*Math.sin(Mp-M),-0.00514*E*Math.sin(Mp+M),0.00208*E*E*Math.sin(2*M),-0.00111*Math.sin(Mp-2*F),-0.00057*Math.sin(Mp+2*F),0.00056*E*Math.sin(2*Mp+M),-0.00042*Math.sin(3*Mp),0.00042*E*Math.sin(M+2*F),0.00038*E*Math.sin(M-2*F),-0.00024*E*Math.sin(2*Mp-M),-0.00017*Math.sin(Om)];
+ return jde+c.reduce((a,b)=>a+b,0);
+}
+function jdToTW(jd){const d=new Date((jd-2440587.5)*86400000-69000+8*3600000);return {y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate()};} 
+function twDate(o){return new Date(o.y,o.m-1,o.d);}
+function fmt(o){return o.m+'/'+o.d+'（'+'日月火水木金土'[twDate(o).getDay()]+'）';}
+function phases(from,months,half){const out=[];let k=Math.floor((from.getFullYear()+(from.getMonth())/12-2000)*12.3685)-1+(half?0.5:0);
+ for(let i=0;i<months+3;i++,k++){const o=jdToTW(moonPhaseJD(k));if(twDate(o)>=from)out.push(o);}return out;}
+function moonLit(date){const p=phases(new Date(date.getTime()-40*86400000),3,false);let best=1e9;
+ p.forEach(o=>{const dd=Math.abs((twDate(o)-date)/86400000);if(dd<best)best=dd;});return best;} 
+(function(){
+ const today=new Date();today.setHours(0,0,0,0);const dayMs=86400000;
+ const fulls=phases(today,14,true),news=phases(today,3,false);
+ 
+ let y=today.getFullYear();if(today.getMonth()>8)y++;
+ const summer=phases(new Date(y,4,20),6,true).filter(o=>o.y===y&&o.m>=6&&o.m<=9);
+ document.getElementById('moonList').innerHTML='<b>'+y+'年 夏の満月：</b>'+summer.map(o=>'<div><span>🌕 '+fmt(o)+'</span><span>前後1〜2晩もきれい</span></div>').join('');
+ 
+ const cs=CONCERTS.filter(c=>new Date(c[0])>=today);
+ document.getElementById('concertList').innerHTML=cs.length?cs.map(c=>{const p=c[0].split('-').map(Number);return '<div><span>🎶 '+fmt({y:p[0],m:p[1],d:p[2]})+'</span><span>'+(c[1]||'')+'</span></div>'}).join('')
+   :'<div><span>🎶 '+y+'年の日程は未発表</span><span>例年5月頃に発表</span></div>';
+ 
+ const ms=[];for(let yy=today.getFullYear();yy<=today.getFullYear()+1;yy++)METEORS.forEach(m=>{const d=new Date(yy,m[1]-1,m[2]);if(d>=today)ms.push({n:m[0],d:d,o:{y:yy,m:m[1],d:m[2]}})});
+ ms.sort((a,b)=>a.d-b.d);const next3=ms.slice(0,3);
+ const q=x=>{const nm=moonLit(x.d);return nm<=6?['good','月明かりの影響は少なめ']:nm>=11?['bad','満月に近い・夜更けがおすすめ']:['bad','やや月明かりあり']};
+ document.getElementById('meteorList').innerHTML=next3.map(x=>{const t=q(x),left=Math.round((x.d-today)/dayMs);return '<div><span'+(left<=30?' class="soon"':'')+'>🌠 '+x.n+' '+fmt(x.o)+' 頃</span><span class="tag '+t[0]+'">'+t[1]+'</span></div>'}).join('');
+ 
+ const nf=fulls[0],nn=news[0],nm=next3[0];
+ const dleft=o=>Math.round((twDate(o)-today)/dayMs);
+ const say=n=>n===0?'今日':n===1?'明日':'あと'+n+'日';
+ document.getElementById('now').insertAdjacentHTML('beforeend','<div class="nx">🌕 次の満月：<strong>'+fmt(nf)+'</strong>（'+say(dleft(nf))+'）<br>✨ 星がいちばん多いのは：新月 <strong>'+fmt(nn)+'</strong> の前後数晩<br>🌠 次の流星群：<strong>'+nm.n+' '+fmt(nm.o)+'</strong>（'+say(Math.round((nm.d-today)/dayMs))+'）</div>');
+})();
+const ROOMS={
+ guanxingge:{name:'Star Room（觀星閣）',where:'<b>2階</b>、階段を上がったところです（2階はこの1部屋だけ）。',key:'鍵は<b>ドアに差してあります</b>。',door:null},
+ haishe:{name:'Sea Room（海舍）',where:'<b>1階</b>です。',key:'鍵は<b>ドアに差してあります</b>。',door:'../img/door-haishe.jpg'},
+ daoxiangju:{name:'Rice Room（稻香居）',where:'<b>1階</b>です。',key:'鍵は<b>テレビの下の棚の上</b>にあります。',door:'../img/door-daoxiangju.jpg'}
+};
+const ph=t=>`<div class="photo-ph">📷 準備中：${t}</div>`;
+function renderSelf(id){
+  const box=document.getElementById('selfBody');
+  const r=ROOMS[id];
+  if(!r){
+    box.innerHTML='<div class="doc-ver">お部屋をお選びください</div>'+Object.entries(ROOMS).map(([k,v])=>`<button class="roomBtn" onclick="location.hash='self-${k}'">🔑 ${v.name}<small>${v.where.replace(/<[^>]+>/g,'')}</small></button>`).join('');
+    return;
+  }
+  box.innerHTML=`
+  <div class="doc-ver">オーナーが外出しているため、ご自身でチェックインをお願いします 🙏</div>
+  <div class="mustbox">
+    <h3>📌 お部屋：${r.name}</h3>
+    <div class="row"><span class="e">🚪</span><span>お部屋は${r.where}${r.door?`<img class="pic" src="${r.door}" alt="${r.name}のドアの位置"><div class="cap">赤い丸が${r.name}のドアです（タップで拡大）</div>`:''}</span></div>
+    <div class="row"><span class="e">🔑</span><span>${r.key}</span></div>
+    <div class="row"><span class="e">🥿</span><span>お部屋では<b>靴を脱いで</b>ください。清潔な室内用スリッパがあります（<span class="hl">外では履かないでください</span>）。</span></div>
+  </div>
+  <p class="hint">必要な項目をお開きください 👇</p>
+  <details class="acc"><summary><span class="e">☕</span>憩茶室とウォーターサーバー</summary><div class="body">
+    <p>1階の<b>階段横の通路</b>を突き当たりまで進むと、<b>左手</b>が憩茶室です。冷水・温水のウォーターサーバーをご自由にお使いください。</p>
+    <img class="pic" src="../img/walkway.jpg" alt="階段横の通路"><div class="cap">階段横の通路を突き当たりまで</div><img class="pic" src="../img/teahouse.jpg" alt="憩茶室とウォーターサーバー"><div class="cap">赤い丸：冷水・温水のウォーターサーバー（タップで拡大）</div></div></details>
+  <details class="acc"><summary><span class="e">🍳</span>お食事の場所（朝食・夕食）</summary><div class="body">
+    <p>お食事の場所は1階、<b>黒いよろい戸の横のガラスドア</b>の中です。</p><img class="pic" src="../img/dining.jpg" alt="お食事の場所"><p>朝食は8:30〜9:30です。</p></div></details>
+  <details class="acc"><summary><span class="e">🧽</span>お部屋でのお願い</summary><div class="body">
+    <p>お部屋に<b>黄色いふきん</b>があります。必要なときにお使いください。</p>
+    <p>お部屋で飲食された場合は、アリやゴキブリが来ないよう、残った生ごみは<b>冷蔵庫に入れて</b>ください。</p></div></details>
+  <a class="linkcard" href="#checkin">🚗 道順・駐車・朝食の飲み物などは<b>ご到着のご案内</b>へ →</a>`;
+}
+function route(){
+  let h=location.hash.replace('#','');
+  document.body.classList.toggle('meal',h==='checkin-meal');
+  if(h==='self'||h.startsWith('self-')){renderSelf(h.slice(5));h='self';}
+  if(h==='checkin-meal')h='checkin';
+  const v=document.getElementById('v-'+h)?h:'home';
+  document.querySelectorAll('details.acc').forEach(d=>d.open=false);
+  document.querySelectorAll('.view').forEach(el=>el.classList.toggle('on',el.id==='v-'+v));
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>

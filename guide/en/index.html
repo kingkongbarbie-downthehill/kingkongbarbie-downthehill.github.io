@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Kong Barbie Down the Hill B&amp;B | Guest Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Huninn&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#4a3f35;--soft:#8a7a6a;--paper:#f4ead8;--card:#fffaf0;--line:#d8c8ae;--red:#a8483a;--green:#6f8d68}
+body{font-family:"LXGW WenKai TC","Huninn",serif;color:var(--ink);background:var(--paper);min-height:100vh;transition:background .4s}
+.wrap{max-width:480px;margin:0 auto;padding:16px 18px 40px}
+
+
+header{text-align:center;padding:4px 0 16px}
+.logo-box{width:230px;margin:0 auto 4px;color:var(--ink)}
+.logo-box>svg{width:100%;height:auto;display:block}
+.lg-3{--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57}
+h1{font-size:22px;letter-spacing:2px;font-weight:700}
+.sub{font-size:13px;color:var(--soft);margin-top:4px;letter-spacing:2px}
+
+.must{background:var(--card);border-radius:6px;padding:18px 16px 14px;margin:8px 0 22px;position:relative}
+.must h2{font-size:16px;margin-bottom:8px}
+.must .ph{font-size:13px;color:var(--soft);line-height:1.7}
+.sec-title{font-size:15px;margin:0 0 12px 4px;letter-spacing:1px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{background:var(--card);border-radius:6px;padding:22px 10px 16px;text-align:center;position:relative;cursor:pointer;transition:transform .15s;border:none;font:inherit;color:inherit}
+.tile:active{transform:scale(.97)!important}
+.tile .ic{width:44px;height:44px;margin:0 auto 8px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--soft)}
+.tile b{display:block;font-size:15px}
+.tile small{display:block;font-size:11px;color:var(--soft);margin-top:3px;font-family:"Huninn",sans-serif}
+footer{text-align:center;font-size:11px;color:var(--soft);margin-top:28px;line-height:1.8}
+footer a.sitelink{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+body.kraft{--paper:#e6d3b3;--card:#fbf6ec;--ink:#4b3a2c;--soft:#8c7559;--line:#cdb58f;background-image:radial-gradient(rgba(120,90,50,.08) 1px,transparent 1px);background-size:6px 6px}
+body.kraft .tile,body.kraft .must{box-shadow:0 2px 0 var(--line)}
+body.kraft .tile::before,body.kraft .must::before{content:"";position:absolute;top:-9px;left:50%;width:62px;height:18px;transform:translateX(-50%) rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+body.kraft .tile:nth-child(3n+1){--t1:#e8a98f;--t2:#f0c0aa}
+body.kraft .tile:nth-child(3n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+body.kraft .tile:nth-child(3n){--t1:#e8c983;--t2:#f2dba5}
+body.kraft .must{--t1:#b9cbd8;--t2:#d3e0e8}
+body.kraft .tile:nth-child(even){transform:rotate(.8deg)}
+body.kraft .tile:nth-child(odd){transform:rotate(-.8deg)}
+body.kraft .tile .ic{border:1.5px dashed var(--soft)}
+
+
+.view{display:none}.view.on{display:block}
+.back{display:inline-block;font-size:13px;color:var(--soft);text-decoration:none;margin-bottom:6px;font-family:"Huninn",sans-serif}
+.mini-logo{width:150px;margin:0 auto}
+.mini-logo svg{width:100%;height:auto;display:block}
+.doc-title{text-align:center;margin:6px 0 4px;font-size:22px;letter-spacing:3px}
+.doc-ver{text-align:center;font-size:12px;color:var(--soft);margin-bottom:14px}
+.warn{background:#fbeee6;border:1.5px dashed var(--red);border-radius:8px;padding:12px 14px;font-size:14px;line-height:1.7;margin:4px 0 22px;text-align:center}
+.warn b{color:var(--red)}
+.box{background:var(--card);border-radius:6px;padding:20px 16px 8px;margin:0 0 24px;position:relative;box-shadow:0 2px 0 var(--line)}
+.box::before{content:"";position:absolute;top:-9px;left:22px;width:70px;height:18px;transform:rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+.box:nth-of-type(5n+1){--t1:#e8a98f;--t2:#f0c0aa}
+.box:nth-of-type(5n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+.box:nth-of-type(5n+3){--t1:#e8c983;--t2:#f2dba5}
+.box:nth-of-type(5n+4){--t1:#b9cbd8;--t2:#d3e0e8}
+.box:nth-of-type(5n){--t1:#d4b4cf;--t2:#e6cfe2}
+.box h3{font-size:16px;margin-bottom:8px;letter-spacing:1px}
+.box ul{list-style:none}
+.box li{display:flex;gap:10px;padding:9px 0;border-top:1px dashed var(--line);font-size:15px;line-height:1.65}
+.box li:first-child{border-top:none}
+.box li .e{flex:0 0 24px;font-size:18px;line-height:1.4;text-align:center}
+.hl{background:linear-gradient(transparent 55%,rgba(232,169,143,.55) 55%);font-weight:700}
+.agree{background:var(--card);border-radius:10px;padding:18px 16px;margin-top:8px;text-align:center;box-shadow:0 2px 0 var(--line);border:2px solid var(--ink)}
+.agree p{font-size:15px;margin-bottom:12px}
+.agree label{display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;margin-bottom:14px;cursor:pointer}
+.agree input{width:20px;height:20px;accent-color:#06c755}
+.lineBtn{display:block;text-decoration:none;background:#b8b0a4;color:#fff;font-size:17px;padding:14px;border-radius:30px;pointer-events:none;transition:background .2s;font-family:"Huninn",sans-serif;letter-spacing:1px}
+.lineBtn.ready{background:#06c755;pointer-events:auto}
+.agree small{display:block;margin-top:10px;font-size:12px;color:var(--soft);line-height:1.6}
+
+
+.mustbox{background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:16px;margin:4px 0 24px;position:relative}
+.mustbox h3{font-size:16px;margin-bottom:10px}
+.mustbox .row{display:flex;gap:10px;padding:8px 0;border-top:1px dashed var(--line);font-size:15px;line-height:1.65}
+.mustbox .row:first-of-type{border-top:none}
+.mustbox .e{flex:0 0 24px;font-size:18px;text-align:center}
+.big{font-size:20px;font-weight:700;letter-spacing:1px}
+.hint{font-size:13px;color:var(--soft);margin:0 0 12px 4px}
+details.acc{background:var(--card);border-radius:6px;margin-bottom:16px;box-shadow:0 2px 0 var(--line);position:relative}
+details.acc::before{content:"";position:absolute;top:-8px;left:18px;width:54px;height:16px;transform:rotate(-3deg);opacity:.85;background:repeating-linear-gradient(45deg,var(--t1) 0 6px,var(--t2) 6px 12px)}
+details.acc:nth-of-type(4n+1){--t1:#e8a98f;--t2:#f0c0aa}
+details.acc:nth-of-type(4n+2){--t1:#9fbfa8;--t2:#b8d3bf}
+details.acc:nth-of-type(4n+3){--t1:#e8c983;--t2:#f2dba5}
+details.acc:nth-of-type(4n){--t1:#b9cbd8;--t2:#d3e0e8}
+details.acc summary{list-style:none;cursor:pointer;padding:16px 16px 14px;font-size:16px;font-weight:700;display:flex;align-items:center;gap:10px}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary .e{font-size:20px}
+details.acc summary::after{content:"＋";margin-left:auto;color:var(--soft);font-weight:400}
+details.acc[open] summary::after{content:"－"}
+details.acc .body{padding:0 16px 16px 46px;font-size:15px;line-height:1.75}
+details.acc .body p+p{margin-top:8px}
+.photo-ph{margin-top:10px;border:1.5px dashed var(--line);border-radius:6px;padding:14px;text-align:center;font-size:12px;color:var(--soft);font-family:"Huninn",sans-serif}
+body:not(.meal) .only-meal,body.meal .no-meal{display:none}
+
+
+.pic{display:block;width:100%;border-radius:6px;margin:10px 0 4px;box-shadow:0 2px 6px rgba(0,0,0,.12);cursor:zoom-in;background:#eee}
+.cap{font-size:12px;color:var(--soft);text-align:center;margin-bottom:6px}
+.step{display:flex;gap:8px;margin-top:12px}
+.step .n{flex:0 0 24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:3px;font-family:"Huninn",sans-serif}
+.navBtn{display:block;text-align:center;text-decoration:none;background:#4b3a2c;color:#fff;border-radius:24px;padding:11px;margin-top:14px;font-family:"Huninn",sans-serif;letter-spacing:1px}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20;padding:10px}
+.zoom.show{display:flex}
+.zoom img{max-width:100%;max-height:100%;border-radius:4px}
+details.acc .body{padding-left:16px}
+
+
+.roomBtn{display:block;width:100%;text-align:left;background:var(--card);border:none;border-radius:6px;padding:16px;margin-bottom:14px;font:inherit;color:inherit;font-size:17px;box-shadow:0 2px 0 var(--line);cursor:pointer}
+.roomBtn small{display:block;font-size:13px;color:var(--soft);margin-top:2px}
+.linkcard{display:block;text-decoration:none;color:inherit;background:var(--card);border-radius:6px;padding:14px 16px;margin-bottom:16px;box-shadow:0 2px 0 var(--line);font-size:15px}
+
+
+.biz{padding:12px 0;border-top:1px dashed var(--line)}
+.biz:first-of-type{border-top:none}
+.biz .nm{font-weight:700;font-size:16px;margin-bottom:6px}
+.biz .row2{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.tel{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:#205E47;border-radius:20px;padding:8px 14px;font-size:16px;font-family:"Huninn",sans-serif;letter-spacing:.5px}
+.cp{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:16px;padding:6px 10px;cursor:pointer;font-family:"Huninn",sans-serif}
+.ext{display:inline-block;text-decoration:none;color:#7A5C3E;border:1.5px solid #7A5C3E;border-radius:20px;padding:6px 12px;font-size:14px;font-family:"Huninn",sans-serif}
+.note{font-size:13px;color:var(--soft);line-height:1.7;margin-top:6px}
+.tipbox{background:#eef4ec;border:1.5px dashed #86a27b;border-radius:8px;padding:12px 14px;margin:10px 0 4px;font-size:14px;line-height:1.75}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:rgba(40,30,20,.9);color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;display:none;z-index:30}
+
+
+.walkmeta{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 6px}
+.stops{list-style:none;margin:8px 0 4px;padding:0 0 0 14px;border-left:3px solid #c9dcc3}
+.stops li{display:flex;gap:10px;padding:3px 0;font-size:15px;position:relative}
+.stops li::before{content:"";position:absolute;left:-20.5px;top:11px;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid #86a27b}
+.stops .tm{font-family:"Huninn",sans-serif;min-width:48px;color:var(--soft)}
+.stops li.me{font-weight:700;color:#205E47}.stops li.me .tm{color:#205E47}
+.stops li.me::before{background:var(--red);border-color:var(--red)}
+.linkbtn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:#205E47;border-radius:20px;padding:9px 16px;font-size:15px;font-family:"Huninn",sans-serif;margin:6px 0 2px}
+.how{margin:8px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.75}
+.how li{display:block;padding:6px 0;border-top:1px dashed var(--line)}.how li:first-child{border-top:none}
+.hsw{position:relative;margin-top:8px}.hsw img{display:block;width:100%}
+.hs{position:absolute;border-radius:12px;-webkit-tap-highlight-color:rgba(32,94,71,.25)}
+.hs:active{background:rgba(32,94,71,.18);outline:2px dashed #205E47}
+.navlist{display:grid;gap:8px;margin:10px 0 4px}
+.navbtn{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;align-items:center;text-decoration:none;color:var(--ink);background:#eef6fb;border:1px solid #c6dfee;border-radius:12px;padding:9px 12px}
+.navbtn b{font-size:16px}.navbtn small{grid-column:1;font-size:13px;color:var(--soft)}
+.navbtn span{grid-row:1/3;grid-column:2;color:#fff;background:#2f7fb0;border-radius:16px;padding:6px 12px;font-size:14px;font-family:"Huninn",sans-serif}
+.pk-hero{position:relative;margin:4px auto 10px;width:94%;transform:rotate(-1deg);background:#fff;padding:8px;border-radius:6px;box-shadow:0 3px 10px rgba(80,60,30,.15)}
+.pk-hero img{display:block;width:100%;border-radius:3px}
+.tape{position:absolute;width:86px;height:24px;top:-11px;opacity:.85;border-radius:2px;z-index:2}
+.tape.pk{background:repeating-linear-gradient(45deg,#f2b8b5 0 6px,#f8d3d0 6px 12px)}
+.tape.bl{background:repeating-linear-gradient(90deg,#a9c9e3 0 6px,#cfe2f1 6px 12px)}
+.tape.ye{background:repeating-linear-gradient(45deg,#f3d68a 0 6px,#f8e6b3 6px 12px)}
+.tape.gr{background:repeating-linear-gradient(90deg,#b9d3ad 0 6px,#d7e7cf 6px 12px)}
+.pk-intro{font-size:16px;line-height:1.75;margin:6px 4px 18px}
+.pk-cat{display:inline-block;font-family:"Huninn",sans-serif;font-size:17px;font-weight:700;background:var(--card);border:1.5px dashed var(--red);color:var(--red);padding:6px 16px 6px 14px;border-radius:4px 18px 18px 4px;margin:14px 0 6px;transform:rotate(-1.5deg)}
+.pk{margin:18px 0 26px}
+.pk-pic{position:relative;background:#fff;padding:7px 7px 9px;border-radius:5px;box-shadow:0 3px 10px rgba(80,60,30,.16);width:84%}
+.pk-pic img{display:block;width:100%;border-radius:3px}
+.pk.l .pk-pic{margin-right:auto;transform:rotate(-1.8deg)}
+.pk.r .pk-pic{margin-left:auto;transform:rotate(1.6deg)}
+.pk.wide .pk-pic{width:98%;margin:0 auto;transform:rotate(-.6deg)}
+.pk-pic .tape{left:50%;margin-left:-43px}
+.pk-note{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px 12px;margin-top:-14px;box-shadow:0 2px 6px rgba(80,60,30,.08)}
+.pk.l .pk-note{margin-left:10%}.pk.r .pk-note{margin-right:10%}.pk.wide .pk-note{margin-left:3%;margin-right:3%}
+.pk-note h3{margin:4px 0 2px;font-size:18px;font-family:"Huninn",sans-serif}
+.pk-note .q{font-size:15px;color:var(--red);margin:2px 0 8px}
+.pk-note p{font-size:16px;line-height:1.7;margin:0 0 8px}
+.sticker{display:inline-block;font-size:14px;background:#fff6c9;border:1px solid #ecd98a;padding:4px 10px;border-radius:3px;transform:rotate(-2deg);box-shadow:1px 2px 3px rgba(0,0,0,.08);margin:4px 0 6px}
+.hot{display:inline-block;font-family:"Huninn",sans-serif;font-size:15px;font-weight:700;color:#fff;background:#d4533f;padding:5px 12px;border-radius:16px;margin:2px 0 8px}
+.pk-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.pk-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;text-decoration:none;font-family:"Huninn",sans-serif;font-size:15px;color:#fff;background:#205E47}
+.pk-links a.o{background:#fff;color:#205E47;border:1.5px solid #205E47}
+.pk-end{font-size:15px;line-height:1.75;text-align:center;margin:10px 6px 6px}
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+.big2 a{display:block;text-align:center;text-decoration:none;background:#fdeceb;border:1.5px solid #e2a29e;border-radius:10px;padding:10px 4px;color:var(--red)}
+.big2 b{display:block;font-size:30px;font-family:"Huninn",sans-serif;line-height:1.1}
+.big2 span{font-size:13px;color:var(--ink)}
+.nav2{display:inline-flex;align-items:center;gap:4px;text-decoration:none;border-radius:20px;padding:8px 14px;font-size:15px;font-family:"Huninn",sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.ltip{background:#f6efe2;border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.7;margin:6px 0 4px}
+.now{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:14px 16px;margin-bottom:24px;text-align:center}
+.now small{display:block;font-size:13px;color:var(--soft);font-family:"Huninn",sans-serif}
+.now b{display:block;font-size:20px;margin:4px 0}
+.now p{font-size:14px;line-height:1.7}
+.season{position:relative;padding:14px 0 12px 64px;border-top:1px dashed var(--line);min-height:70px}
+.box h3+.season{border-top:none}
+.astro{margin-top:6px;font-size:14px;line-height:1.7}
+.astro div{display:flex;justify-content:space-between;gap:8px;border-top:1px dotted var(--line);padding:3px 0}
+.astro div:first-child{border-top:none}.astro .soon{color:#c4161c;font-weight:700}
+.astro .tag{font-size:12px;border-radius:10px;padding:0 8px;white-space:nowrap;align-self:center}
+.astro .good{background:#dcefe3;color:#1d4a31}.astro .bad{background:#f1e4cf;color:#6b4a14}
+.now .nx strong{color:var(--ink)}
+.now .nx{text-align:left;font-size:14px;line-height:1.8;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
+.season .m{position:absolute;left:0;top:14px;width:52px;text-align:center;font-family:"Huninn",sans-serif;font-size:13px;line-height:1.3;background:var(--paper);border-radius:8px;padding:6px 2px}
+.season .m b{display:block;font-size:17px}
+.season h4{font-size:16px;margin-bottom:3px}
+.season p{font-size:14px;line-height:1.7}
+.season.hi .m{background:#2f6b47;color:#fff}
+.season.hi h4::after{content:"　← now";color:#c4161c;font-size:13px;font-family:"Huninn",sans-serif}
+.slink{display:inline-block;margin-top:6px;font-size:14px;color:#2f6b47;font-family:"Huninn",sans-serif}
+.chip{font-size:13px;background:#eef4ec;border:1px solid #c9dcc3;color:#3e5a3a;border-radius:14px;padding:3px 10px;font-family:"Huninn",sans-serif}
+.zoom.pan{overflow:auto;align-items:flex-start;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.zoom.pan img{max-width:none;max-height:none;width:230vw}
+.zoomclose{position:fixed;top:12px;right:12px;z-index:21;background:rgba(255,255,255,.92);border:none;border-radius:20px;padding:8px 14px;font:inherit;font-size:14px;display:none}
+.zoom.show~.zoomclose{display:block}
+
+.modal{position:fixed;inset:0;background:rgba(40,30,20,.45);display:none;align-items:flex-end;justify-content:center;z-index:9}
+.modal.show{display:flex}
+.sheet{background:var(--card);width:100%;max-width:480px;border-radius:18px 18px 0 0;padding:22px 20px 34px;min-height:40vh}
+.sheet h3{font-size:18px;margin-bottom:10px}
+.sheet p{font-size:14px;color:var(--soft);line-height:1.8}
+.sheet button{margin-top:18px;font:inherit;border:1px solid var(--line);background:var(--paper);padding:8px 18px;border-radius:20px;cursor:pointer;color:var(--ink)}
+.lgd{font-size:14px;line-height:1.7;color:var(--soft);margin:6px 2px 0}.lgs{display:flex;justify-content:center;gap:6px;margin:10px 0 0}.lgs a,.lgs b{padding:7px 14px;border-radius:20px;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card)}.lgs b{background:var(--green);color:#fff}
+.season{padding-left:88px}.season .m{width:76px}.season .m b{font-size:15px}
+</style>
+</head>
+<body class="kraft">
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="scene" viewBox="0 0 240 130">
+    <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 78 L18 54 L30 47 L42 24 L51 18 L60 27 L72 40 L84 51 L97 45 L108 37 L118 30 L126 34 L134 21 L142 30 L152 25 L164 39 L180 44 L196 51 L214 56 L240 68 V121 H0Z" fill="var(--mf)" stroke="none"/>
+      <path d="M0 78 L18 54 L30 47 L42 24 L51 18 L60 27 L72 40 L84 51 L97 45 L108 37 L118 30 L126 34 L134 21 L142 30 L152 25 L164 39 L180 44 L196 51 L214 56 L240 68" fill="none" stroke-width="2.2"/>
+      <path d="M46 40 l6 10 M128 36 l5 8 M150 32 l6 10" fill="none" stroke-width="1.2" opacity=".45"/>
+      <path d="M198 121 L205 92 L212 121 Z M212 121 L220 84 L228 121 Z" fill="var(--tf)" stroke-width="1.6"/>
+      <g fill="var(--hf)" stroke-width="1.8">
+        <rect x="22" y="88" width="98" height="33"/>
+        <rect x="74" y="61" width="46" height="27"/>
+        <rect x="120" y="82" width="74" height="39"/>
+      </g>
+      <path d="M18 88 H122 M116 82 H197" fill="none" stroke-width="3"/>
+      <path d="M28 90 V121 M60 90 V121 M92 90 V121 M140 85 V121" fill="none" stroke-width="2"/>
+      <path d="M90 65 H116 V81 H90 Z M98.7 65 V81 M107.3 65 V81" fill="none" stroke-width="1.3"/>
+      <path d="M78 61 V88 M82 61 V88" fill="none" stroke-width="1" opacity=".6"/>
+      <rect x="37" y="97" width="15" height="17" fill="none" stroke-width="1.3"/>
+      <rect x="166" y="92" width="18" height="22" fill="none" stroke-width="1.3"/>
+      <path d="M154 91 V117" fill="none" stroke-width="2.6"/>
+      <rect x="103" y="101" width="7" height="20" fill="var(--df)" stroke-width="1.2"/>
+      <rect x="126" y="101" width="7" height="20" fill="var(--df)" stroke-width="1.2"/>
+      <path d="M2 121 H238" fill="none" stroke-width="2"/>
+      <path d="M30 126 h6 M70 127 h8 M150 126 h7 M196 127 h6" fill="none" stroke-width="1.2" opacity=".5"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="view" id="v-home">
+<div class="wrap">
+
+  <header>
+    <div class="logo-box">
+
+      <svg class="lg-3" viewBox="0 0 240 130" aria-label="King Kong Barbie logo"><use href="#scene"/></svg>
+    </div>
+    <h1>King Kong Barbie</h1>
+    <div class="sub">Changbin · Guest Guide</div>
+    <div class="lgs"><a href="../">中文</a><b>English</b><a href="../ja/">日本語</a></div>
+  </header>
+
+  <section class="must">
+    <h2>📌 Good to know first</h2>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>🕒</span><span>Check-in from <b>3:00 p.m.</b> / Check-out by <b>11:00 a.m.</b></span></div>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>🍳</span><span>Breakfast is served from <b>8:30</b> to <b>9:30 a.m.</b></span></div>
+    <div class="row" style="display:flex;gap:10px;padding:6px 0;font-size:15px;line-height:1.65"><span>☕</span><span>The tea room is open until <b>9:00 p.m.</b> Hallway lights go off after 9:00 p.m.</span></div>
+  </section>
+
+  <div class="sec-title">Open what you need</div>
+  <div class="grid" id="grid"></div>
+
+  <a class="navBtn" href="https://kingkongbarbie-downthehill.github.io/en.html" style="margin-top:22px">🏡 Our website</a>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+
+
+<div class="view" id="v-checkin">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">Arrival guide</h2>
+  <div class="doc-ver">We look forward to seeing you 🏔</div>
+
+  <div class="mustbox">
+    <h3>📌 Please read this first</h3>
+    <div class="row"><span class="e">🕒</span><span>Check-in from <span class="big">3:00</span> p.m.<br>Check-out by <span class="big">11:00</span> a.m.</span></div>
+    <div class="row"><span class="e">🚗</span><span>If you drive, please <b>follow our suggested route</b>. Google’s own route may take you onto narrow farm lanes.<br><a class="navBtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%B1%E8%85%B3%E4%B8%8B%E7%9A%84%E9%87%91%E5%89%9B%E8%8A%AD%E6%AF%94%E6%B0%91%E5%AE%BF&amp;waypoints=23.333130%2C121.455849%7C23.333564%2C121.448499&amp;travelmode=driving">📍 Open our route in Google Maps</a><span style="display:block;font-size:13px;color:var(--soft);margin-top:2px">The 2 stops on the map are only turning points. You do not need to stop there.</span></span></div>
+    <div class="row"><span class="e">🌙</span><span>There are no street lights. Please drive carefully if you arrive after dark.</span></div>
+    <div class="row"><span class="e">🍳</span><span>Breakfast is served from <b>8:30</b> to <b>9:30 a.m.</b><br>☕ Please choose your breakfast drink <span class="hl">before 4:00 a.m. that day</span> (on your booking page, or the link in our LINE message). If you do not choose, we make hot black tea.</span></div>
+    <div class="row only-meal"><span class="e">🍽</span><span>Dinner at Liberation starts at <b>6:00 p.m.</b>, here in the house.</span></div>
+  </div>
+
+  <p class="hint">Open the parts you need 👇</p>
+
+  <details class="acc">
+    <summary><span class="e">🚗</span>Driving to us</summary>
+    <div class="body">
+      <div class="step"><span class="n">1</span><span>From Highway 11, turn onto <b>Zhongxiao Road (忠孝路)</b>. It is easier to drive and easier to see.</span></div>
+      <img class="pic" src="../img/map.jpg" alt="Route map" loading="lazy"><div class="cap">The red line is our route. The red circle is where you turn (tap to enlarge)</div>
+      <div class="step"><span class="n">2</span><span>Keep going. You will pass this <b>white building with a green roof</b>.</span></div>
+      <img class="pic" src="../img/house.jpg" alt="White building with a green roof" loading="lazy">
+      <div class="step"><span class="n">3</span><span>After the white building, look for the sign 金剛大道 on the <b>4th utility pole</b>. <b>Turn right</b> there.</span></div>
+      <img class="pic" src="../img/sign.jpg" alt="Jingang Avenue sign" loading="lazy"><div class="cap">Red circle: the 金剛大道 (Jingang Avenue) sign on the pole</div>
+      <a class="navBtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B1%B1%E8%85%B3%E4%B8%8B%E7%9A%84%E9%87%91%E5%89%9B%E8%8A%AD%E6%AF%94%E6%B0%91%E5%AE%BF&amp;waypoints=23.333130%2C121.455849%7C23.333564%2C121.448499&amp;travelmode=driving">📍 Open our route in Google Maps</a>
+      <div class="cap">This route already goes by Zhongxiao Road. Google Maps shows 2 stops; just follow it, no need to stop there.</div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🅿️</span>Parking</summary>
+    <div class="body">
+      <p>Please park on the <b>grass parking area on the left</b>, as close to the hedge as you can.</p>
+      <p><span class="hl">Please keep the driveway clear and do not park on it</span>, so other guests can get in and out. Thank you!</p>
+      <img class="pic" src="../img/parking.jpg" alt="Where to park" loading="lazy"><div class="cap">Green boxes ① to ④ are parking spots. Red is the driveway: no parking (tap to enlarge)</div>
+      <p>Outside the parking area there is no gravel under the grass, only <b>soft, wet mud</b>. Please do not drive onto it. Tires get stuck easily.</p>
+      <p>Tow trucks are hard to get here and cost about <span class="hl">NT$10,000</span> each time.</p>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">⏰</span>Arriving early?</summary>
+    <div class="body">
+      <p>There are two 7-Eleven stores and a FamilyMart nearby. You can rest there for free before 3:00 p.m.</p>
+      <a class="navBtn" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%87%91%E5%89%9B%E9%96%80%E5%B8%82%20%E9%95%B7%E6%BF%B1">📍 Go to 7-Eleven Jingang (金剛門市)</a>
+      <a class="navBtn" href="https://www.google.com/maps/dir/?api=1&destination=%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97%20%E9%95%B7%E6%BF%B1%E9%87%91%E5%89%9B%E5%BA%97">📍 Go to FamilyMart (長濱金剛店)</a>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🍳</span>Breakfast</summary>
+    <div class="body">
+      <p>Served from <b>8:30</b> to <b>9:30 a.m.</b> It is best when freshly served.</p>
+      <p>Choose your drink on your booking page, or from the link in our LINE message, <b>before 4:00 a.m. that day</b>. If you do not choose, we make hot black tea.</p>
+      <p>If you cannot come before 9:30, tell us <b>one day ahead</b> and we refund NT$100 per person.</p>
+      <p>🌱 Vegetarian (with egg and dairy) or vegan breakfast is possible. Please book vegan in advance, and tell us when booking whether you eat onion, garlic and similar.</p>
+    </div>
+  </details>
+
+  <details class="acc only-meal">
+    <summary><span class="e">🍽</span>Dinner (Liberation)</summary>
+    <div class="body"><p>Dinner starts at <b>6:00 p.m.</b>, here in the house.</p></div>
+  </details>
+
+  <details class="acc no-meal">
+    <summary><span class="e">🍽</span>Where to have dinner</summary>
+    <div class="body"><p>Changbin has few restaurants and most need a reservation, so please plan ahead.</p><p>🍽 Our own <b>Liberation restaurant</b> serves dinner at 6:00 p.m. for <span class="hl">NT$800 per person</span> (except on certain holidays; please ask us). Book and pay for it together with your room on our online booking page, or just tell us.</p><p>⏰ Please book ahead: regular meals <b>1 day</b>; vegetarian with onion and garlic <b>5 days</b>; vegetarian without them <b>2 weeks</b>. If there is not enough time, or you have special needs, please ask us. <b>No same-day bookings.</b></p><p>🥪 For lunch, please message us (only dinner can be booked online).</p></div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">🧊</span>Ice</summary>
+    <div class="body"><p>We have no ice machine, but we sell packed ice for NT$50 a bag.</p></div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="e">📶</span>WiFi</summary>
+    <div class="body"><p>The WiFi password is on your booking page from the day before you arrive, or in our LINE message. You can also just ask us 😊</p></div>
+  </details>
+
+  <footer>Thank you 🙏<br><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+
+<div class="view" id="v-self">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">Self check-in</h2>
+  <div id="selfBody"></div>
+  <footer>Thank you 🙏<br><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+
+<div class="view" id="v-tea">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">Tea room (憩茶室)</h2>
+  <div class="doc-ver">Come sit down and have a cup of tea ☕</div>
+
+  <div class="mustbox">
+    <h3>📌 Opening hours</h3>
+    <div class="row"><span class="e">🕘</span><span>Open for chatting until <span class="hl">9:00 p.m.</span>, so that other guests can rest.<br><small style="color:var(--soft)">We may change the opening hours.</small></span></div>
+  </div>
+
+  <section class="box"><h3>🚶 How to get there</h3><ul><li><span class="e">👉</span><span>On the ground floor, take the <b>passage beside the stairs</b> to the end. The tea room is <b>on your left</b>.</span></li></ul>
+    <img class="pic" src="../img/walkway.jpg" alt="Passage to the tea room"><div class="cap">The passage beside the stairs. Walk to the end</div>
+    <img class="pic" src="../img/teahouse.jpg" alt="Tea room"><div class="cap">Red circle: hot and cold water dispenser (tap to enlarge)</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🆓 Free, help yourself</h3><ul>
+    <li><span class="e">💧</span><span>Hot and cold drinking water</span></li>
+    <li><span class="e">🍪</span><span>Snacks, tea bags and coffee</span></li>
+    <li><span class="e">🍵</span><span>Hot drinks in winter and cold drinks in summer (cold drinks are in the shared fridge)</span></li>
+    <li><span class="e">🙏</span><span>These are small extras in limited amounts. Please <b>take only what you need</b> and leave some for other guests.</span></li>
+  </ul></section>
+
+  <section class="box"><h3>💰 Drinks to buy</h3><ul>
+    <li><span class="e">🥤</span><span><b>Soft drinks and alcohol</b> in the fridge are for sale. The price list is on the fridge (prices may change).</span></li>
+  </ul></section>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+
+<div class="view" id="v-transport">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">Coming by train</h2>
+  <div class="doc-ver">Transport and rentals in Yuli and Changbin 🚆</div>
+
+  <section class="box"><h3>🚕 1. Taxi between Yuli and Changbin</h3>
+    <div class="biz"><div class="nm">Taxi: 賴鈺玫 (Lai)</div><div class="row2"><a class="tel" href="tel:+886921531693">📞 0921-531693</a><button type="button" class="cp" data-n="0921-531693">Copy</button></div></div>
+    <div class="biz"><div class="nm">Taxi: 林毓師 (Lin)</div><div class="row2"><a class="tel" href="tel:+886927271995">📞 0927-271995</a><button type="button" class="cp" data-n="0927-271995">Copy</button></div></div>
+    <div class="tipbox">💡 <b>Our tip: taxi + scooter rental in Changbin</b><br>
+      Take a taxi from Yuli Station to Changbin. Get off at <b>金剛好事館 (Jingang Haoshi Guan)</b> to rent a scooter, and ask the driver to take your luggage on to us.<br>
+      This way you do not have to ride the Yuchang Highway with big bags, and you can still explore Changbin freely by scooter.<br>
+      <span style="color:var(--soft)">(Please agree on this with the taxi driver beforehand)</span></div>
+    <div class="biz"><div class="nm">金剛好事館 (Changbin Farmers’ Association) | Scooter rental</div><div class="row2"><a class="tel" href="tel:+88689832289">📞 089-832289</a><button type="button" class="cp" data-n="089-832289">Copy</button></div></div>
+  </section>
+
+  <section class="box"><h3>🍽️ 2. Short rides within Changbin</h3>
+    <div class="biz"><div class="nm">Driver: 李小豪 (Li)</div><div class="row2"><a class="tel" href="tel:+886926763298">📞 0926-763298</a><button type="button" class="cp" data-n="0926-763298">Copy</button></div><div class="note">Good for going out to eat, for after drinking when you cannot drive, or for other short trips. Please confirm the time and price beforehand.</div></div>
+  </section>
+
+  <section class="box"><h3>🛵 3. Scooter rental at Yuli Station</h3>
+    <div class="biz"><div class="nm">TR9 Yuli (TR9 玉里租車站)</div><div class="row2"><a class="tel" href="tel:+88638889683">📞 03-888-9683</a><button type="button" class="cp" data-n="03-888-9683">Copy</button></div><div class="row2"><a class="ext" href="https://www.klook.com/activity/49743-hualien-yuli-scooter-rental-railway-station-pick-up/" target="_blank" rel="noopener noreferrer">🔗 Book on Klook</a></div></div>
+    <div class="biz"><div class="nm">億元機車出租 (Yiyuan Scooter Rental)</div><div class="row2"><a class="tel" href="tel:+886937991205">📞 0937-991-205</a><button type="button" class="cp" data-n="0937-991-205">Copy</button></div></div>
+    <div class="biz"><div class="nm">自由行租車行 (Ziyouxing Rental)</div><div class="row2"><a class="tel" href="tel:+88638887879">📞 03-888-7879</a><button type="button" class="cp" data-n="03-888-7879">Copy</button></div></div>
+    <div class="biz"><div class="nm">國聯機車行 (Guolian Scooters)</div><div class="row2"><a class="tel" href="tel:+88638882523">📞 03-888-2523</a><button type="button" class="cp" data-n="03-888-2523">Copy</button></div></div>
+  </section>
+
+  <section class="box"><h3>🚗 4. Car rental at Yuli Station</h3>
+    <div class="biz"><div class="nm">Car Plus, Yuli Station (格上租車)</div><div class="row2"><a class="tel" href="tel:+88638888787">📞 03-888-8787</a><button type="button" class="cp" data-n="03-888-8787">Copy</button></div><div class="row2"><a class="ext" href="https://www.car-plus.com.tw/" target="_blank" rel="noopener noreferrer">🔗 Website</a></div></div>
+    <div class="biz"><div class="nm">TR9 Yuli (TR9 玉里租車站)</div><div class="row2"><a class="tel" href="tel:+88638889683">📞 03-888-9683</a><button type="button" class="cp" data-n="03-888-9683">Copy</button></div><div class="row2"><a class="ext" href="https://gogoout.com/zh-tw/shops/925" target="_blank" rel="noopener noreferrer">🔗 Book online</a></div></div>
+  </section>
+
+  <section class="box"><h3>🚌 5. Taiwan Tourist Shuttle 309 (Yuchang–Fengbin Line)</h3>
+    <p style="margin:4px 0 8px;font-size:15px;line-height:1.75">A sightseeing bus that leaves Yuli Station, crosses the Coastal Range and makes a loop. There is a guide on board, and it stops at several sights so you can get off and look around. <b>There is only one bus a day</b>, so please book online in advance.</p>
+    <div class="walkmeta"><span class="chip">1 bus a day</span><span class="chip">Loop back to Yuli</span><span class="chip">Book online</span></div>
+    <ul class="stops">
+      <li><span class="tm">10:50</span>Yuli Station (depart)</li>
+      <li><span class="tm">11:05</span>Antong Hot Springs (安通溫泉)</li>
+      <li><span class="tm">11:25</span>Ningpu Recreation Area (寧埔休憩區)</li>
+      <li><span class="tm">11:35</span>Changbin Township Office (長濱鄉公所)</li>
+      <li><span class="tm">12:00</span>Xibulan Visitor Center (奚卜蘭遊客中心)</li>
+      <li><span class="tm">13:05</span>Shitiping (石梯坪)</li>
+      <li><span class="tm">14:15</span>Tropic of Cancer (北回歸線)</li>
+      <li class="me"><span class="tm">14:55</span>Jingang Avenue (金剛大道), closest to us</li>
+      <li><span class="tm">15:30</span>Jingang Haoshi Guan (金剛好事館)</li>
+      <li><span class="tm">16:05</span>Changbin Township Office (長濱鄉公所)</li>
+      <li><span class="tm">16:15</span>Ningpu Recreation Area (寧埔休憩區)</li>
+      <li><span class="tm">16:35</span>Antong Hot Springs (安通溫泉)</li>
+      <li><span class="tm">16:50</span>Yuli Station (arrive)</li>
+    </ul>
+    <div class="tipbox">💡 <b>How to use it when you stay with us</b>
+      <ul class="how">
+        <li>➡️ <b>Coming</b>: take the 10:50 bus at Yuli Station, enjoy the loop, and <b>get off at Jingang Avenue (金剛大道) at 14:55</b>. It is the closest stop to us, just in time for 3:00 p.m. check-in.</li>
+        <li>⬅️ <b>Leaving</b>: choose a stop from the timetable above and ride back to Yuli. Please note that <b>check-out is by 11:00 a.m.</b></li>
+      </ul>
+      <div style="font-size:14px;margin-top:6px">🚶 <b>From the bus stop</b>: the stop is next to the pavilion on Jingang Avenue. Follow the small path (pink dots) to our house, <b>about 5 minutes</b>.</div>
+      <img class="pic map" src="../img/arrive.jpg" alt="Path from the Jingang Avenue stop to our house" loading="lazy" style="margin-top:8px">
+      <div style="font-size:13px;color:var(--soft);margin-top:4px">⚠️ You can pull a suitcase on the path, but it is <b>a bit steep and uneven</b>, so take it slowly. Tap the picture to enlarge. See the full route in <a href="#walk" style="color:#205E47">Walks and sea views</a>.</div></div>
+    <a class="linkbtn" href="https://tts.sdbus.tw/bus" target="_blank" rel="noopener">🎫 Book on the official site</a>
+    <div class="cap" style="text-align:left">Convenience stores no longer sell tickets; buy tickets and choose seats on the official site only. Please check the official site for current times and fares.</div>
+  </section>
+
+  <section class="box"><h3>🚐 6. Changbin community bus (幸福巴士)</h3>
+    <p style="margin:4px 0 8px;font-size:15px;line-height:1.75">A minibus run by the township office, mainly to take residents to Yuli for doctors and shopping. It stops at Yuli Station. It runs <b>by reservation</b>, and visitors can only join <b>if a resident has already booked that day and the time suits you</b>.</p>
+    <div class="tipbox">💡 <b>How to ask</b><br>
+      <b>Call the Changbin Township Office</b> a few days before. Tell them the date, time and where you want to get on and off, and ask whether there is a bus you can join.</div>
+    <div class="biz"><div class="nm">Changbin Township Office (長濱鄉公所)</div><div class="row2"><a class="tel" href="tel:+88689832139">📞 089-832139</a><button type="button" class="cp" data-n="089-832139">Copy</button></div></div>
+    <div class="cap" style="text-align:left">There is not always a bus, so please have another plan ready.</div>
+  </section>
+
+<div class="warn" style="text-align:left">📌 <b style="color:var(--ink)">Please note</b><br>
+    This list is for your own reference. Please check vehicle types, pick-up and return times, fares and service areas directly with each company, and <b>book in advance</b>.<br>
+    <span style="font-size:13px;color:var(--soft)">Tap a green phone button to call, or tap “Copy” and dial it yourself.</span></div>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+
+<div class="view" id="v-walk">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <div class="mini-logo"><svg viewBox="0 0 240 130" style="--hf:#fff;--df:var(--red);--mf:#86a27b;--tf:#5f7f57"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">Walks and sea views</h2>
+  <div class="doc-ver">Go for a walk, or follow Highway 11 along the sea 🌊</div>
+
+  <section class="box"><h3>🌾 Route 1 | Sea-view pavilion and rice fields loop</h3>
+    <div class="walkmeta"><span class="chip">About 4 km</span><span class="chip">About 1 hour, slowly</span><span class="chip">Clockwise</span></div>
+    <img class="pic map" src="../img/walk1.jpg" alt="Walking map, route 1" loading="lazy">
+    <div class="cap">Tap to enlarge, then slide left and right</div><div class="lgd"><b>On the map</b>: 山腳下的金剛芭比 = our house · 望海亭 = sea-view pavilion · 稻田 = rice fields · 工寮 = farm hut · 住家 = a home · 台11線 = Highway 11 · 太平洋 = Pacific Ocean. North is on the right.</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🐕 Route 2 | Small path and Jingang Avenue loop</h3>
+    <div class="walkmeta"><span class="chip">About 3 km</span><span class="chip">About 45 minutes, slowly</span><span class="chip">Clockwise</span></div>
+    <img class="pic map" src="../img/walk2.jpg" alt="Walking map, route 2" loading="lazy">
+    <div class="cap">Past the terraced rice fields on both sides of Jingang Avenue. Tap to enlarge</div><div class="lgd"><b>On the map</b>: 起點・終點 = start and finish (our house) · 小徑 = small path (pink dots) · 涼亭 = pavilion · 金剛大道 = Jingang Avenue · 綠色屋頂的白房子 = white building with a green roof · 台11線 = Highway 11. North is on the right.</div><div style="height:10px"></div>
+  </section>
+
+  <section class="box"><h3>🌊 Sea-view map | Along Highway 11</h3>
+    <div class="walkmeta"><span class="chip">By car or scooter</span><span class="chip">Tap a place to navigate</span></div>
+    <div class="hsw"><img class="pic" src="../img/sea.jpg?v=2" alt="Sea-view map of Changbin" loading="lazy"><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%98%9F%E9%BE%8D%E8%8A%B1%E5%9C%92%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:5.9%;top:14.7%;width:31.2%;height:11.4%" aria-label="Directions to Xinglong Garden"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%B1%E6%96%B9%E8%97%8D%E7%81%A3%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:66.4%;top:27.4%;width:32.2%;height:7.2%" aria-label="Directions to Dongfang Blue Bay"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%A7%E5%9F%94%E4%BC%91%E6%86%A9%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:45.9%;top:38.8%;width:51.8%;height:10.7%" aria-label="Directions to Ningpu Recreation Area"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A0%BA%E6%A9%8B%E4%BC%91%E6%81%AF%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:70.3%;top:51.1%;width:26.9%;height:7.8%" aria-label="Directions to Jieqiao Rest Area"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%83%8F%E7%9F%B3%E9%BC%BB%E6%BC%81%E6%B8%AF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving" style="left:44.9%;top:62.5%;width:48.8%;height:12.4%" aria-label="Directions to Wushibi Pavilion"></a><a class="hs" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AF%94%E8%A5%BF%E9%87%8C%E5%B2%B8%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%88%90%E5%8A%9F%E9%8E%AE&travelmode=driving" style="left:43.0%;top:76.5%;width:50.8%;height:13.4%" aria-label="Directions to Pisirian"></a></div>
+    <div class="cap">👆 Tap a <b>place name</b> on the map to open Google Maps. Tap anywhere else to enlarge. English names are in the list below, from north to south</div>
+    <div class="navlist"><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%98%9F%E9%BE%8D%E8%8A%B1%E5%9C%92%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>Xinglong Garden (星龍花園)</b><small>Coffee on the hill with a sea view</small><span>Go ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%B1%E6%96%B9%E8%97%8D%E7%81%A3%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>Dongfang Blue Bay (東方藍灣)</b><small>Highway 11, km 84.1 | Hidden beach, you can go in the water. <b style="font-size:inherit;display:inline">Stay out when the waves are big.</b></small><span>Go ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%A7%E5%9F%94%E4%BC%91%E6%86%A9%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>Ningpu Recreation Area (寧埔休憩區)</b><small>Gentle sandy shore, good for wading</small><span>Go ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A0%BA%E6%A9%8B%E4%BC%91%E6%81%AF%E5%8D%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>Jieqiao Rest Area (堺橋休憩區)</b><small>Bay and rocky reef views</small><span>Go ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%83%8F%E7%9F%B3%E9%BC%BB%E6%BC%81%E6%B8%AF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89&travelmode=driving"><b>Wushibi Pavilion (烏石鼻涼亭)</b><small>Views of the sea and the fishing harbor</small><span>Go ➜</span></a><a class="navbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%AF%94%E8%A5%BF%E9%87%8C%E5%B2%B8%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%88%90%E5%8A%9F%E9%8E%AE&travelmode=driving"><b>Pisirian (比西里岸)</b><small>Shore of smooth pebbles, you can walk down to the waves</small><span>Go ➜</span></a></div>
+    <div class="ltip" style="margin-top:10px">⚠️ Watch the waves and tides. <b>Do not go into the water without checking that it is safe.</b></div>
+  </section>
+
+  <div class="warn" style="text-align:left">📌 <b style="color:var(--ink)">Before you walk</b><br>
+    Bring water, use sunscreen and wear a hat.<br>There are no street lights here, so please walk in the daytime.</div>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+<div class="view" id="v-picks">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <h2 class="doc-title" style="position:absolute;left:-9999px">King Kong Barbie | Our favorites</h2>
+  <div class="pk-hero"><span class="tape pk" style="left:18%"></span><span class="tape bl" style="right:16%;transform:rotate(4deg)"></span>
+    <img src="../img/pick0.jpg" alt="Our favorites: good food on the east coast"></div>
+  <p class="pk-intro"><b>Our favorites</b><br>We only recommend what we have eaten and liked ourselves. This is not a ranking, just the places we love and keep going back to.</p>
+
+  <div class="pk-cat">🛍️ Take a bit of Changbin home</div>
+
+  <div class="pk l" data-k="rice">
+    <div class="pk-pic"><span class="tape ye"></span><img src="../img/pick1.jpg" alt="Drawing: a bowl of steaming rice" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>Suiji Rice Mill (穗記碾米廠) | 194 fragrant rice</h3>
+      <div class="q">For me, the best rice in Taiwan is here in Changbin.</div>
+      <p>Changbin grows one rice crop a year and then lets the fields rest for a long time. We especially like the 194 fragrant rice: it smells lovely and has a nice chewy bite. Buy it straight from the mill, where the price is fair. Besides the views, you can take home a bag of good rice.</p>
+      <span class="sticker">Take home a bag of good rice ♡</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk wide" data-k="shrimp">
+    <div class="pk-pic"><span class="tape bl"></span><img src="../img/pick2.jpg" alt="Drawing: cooked shrimp and a drink under the moon by the sea" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>Cangbin Seafood (藏濱水產) × 新東洋養殖場 | Cooked white shrimp</h3>
+      <div class="q">Sweet, fresh shrimp that need no sauce.</div>
+      <p>Their white shrimp are raised in seawater, and we love the fresh, sweet taste. Buy the cooked ones: just thaw, peel and eat. No cooking or sauce needed.</p>
+      <p>Some guests once bought cooked shrimp and a few bottles they liked, and sat outside our house peeling shrimp, drinking and watching the moonlight on the sea. We think that is a great Changbin dinner too. ♡</p>
+      <span class="sticker" style="transform:rotate(1.5deg)">Moonlit sea × shrimp × a drink you like</span>
+      <div style="font-size:14px;color:var(--soft);margin:2px 0 6px">ℹ️ This is a frozen seafood shop, not a restaurant. They do not cook for you and do not sell live shrimp.</div>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk-cat" style="transform:rotate(1deg)">💛 What we love lately</div>
+
+  <div class="pk r" data-k="kavalan">
+    <div class="pk-pic"><span class="tape pk"></span><img src="../img/pick3.jpg" alt="Drawing: seafood on a table, with the Pacific outside big windows" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>Fengbin | Laiqu Kavalan (來去噶瑪蘭餐廳)</h3>
+      <div class="q">Sea views, good food and happy prices.</div>
+      <p>This seafood restaurant was already well known more than ten years ago. It closed during the pandemic and has since reopened. The dining room is upstairs, with big windows on three sides and a beautiful view of the Pacific. We like the food, and the prices are friendly. Eating seafood while looking at the sea is a real treat.</p>
+      <span class="sticker">Seafood with a view of the Pacific</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk l" data-k="kcg">
+    <div class="pk-pic"><span class="tape gr"></span><img src="../img/pick5.jpg" alt="Drawing: nine small dishes in a wooden box, with a cup of tea" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>Changbin | Changguang Shizuo (長光食作)</h3>
+      <div class="q">Want something different? Try a Chinese-Japanese set menu.</div>
+      <p>Dinner at our Liberation is a Western-style set menu. For a different taste, we recommend 長光食作, run by our cousin and his partner. Both chefs have decades of experience and serve a Chinese-Japanese set menu, starting with a generous box of nine appetizers. It suits older guests and anyone who likes Chinese flavors. About 2 km from us.</p>
+      <span class="hot" style="background:#5f7f57">📞 Reservation only · NT$900 per person</span><br>
+      <span class="sticker">Nine good tastes at once ♡</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <div class="pk r" data-k="bbq">
+    <div class="pk-pic"><span class="tape gr"></span><img src="../img/pick4.jpg" alt="Drawing: skewers over charcoal and red chilies" loading="lazy"></div>
+    <div class="pk-note">
+      <h3>Chenggong | Hangba BBQ (夯霸燒烤)</h3>
+      <div class="q">Sometimes you just need a guilty pleasure!</div>
+      <p>When we want a treat, we think of this grill in Chenggong. The owner’s way of grilling with his own special sauce smells wonderful, and it is hard to stop eating. It is a small place we go back to regularly.</p>
+      <span class="hot">🌶️ Their chili is really hot!</span><br>
+      <span class="sticker" style="transform:rotate(1.5deg)">Our go-to for a treat!</span>
+      <div class="pk-links"></div>
+    </div>
+  </div>
+
+  <p class="pk-end">Taste is personal, but these five are all places we love and want to share with you.</p>
+  <div class="cap">Opening hours, products and prices may change. Please check with the shop before you go.<br>If you drink, do not drive.</div>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+<div class="view" id="v-life">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <h2 class="doc-title">Useful places and emergencies</h2>
+  <div class="doc-ver">Good to have when staying at the foot of the mountain 🏔</div>
+
+  <section class="box"><h3>🚨 In an emergency, call</h3>
+    <div class="big2">
+      <a href="tel:110"><b>110</b><span>Police</span></a>
+      <a href="tel:119"><b>119</b><span>Fire · Ambulance</span></a>
+    </div>
+    <div class="note" style="text-align:center">You can dial 110 or 119 directly from a mobile phone</div>
+    <div class="biz"><div class="nm">Your host, Sidney Chen (陳欣妮)</div><div class="note" style="margin:0 0 4px">Call me directly if you need anything</div><div class="row2"><a class="tel" href="tel:+886972638548">📞 0972-638-548</a><button type="button" class="cp" data-n="0972-638-548">Copy</button></div></div>
+    <div class="biz"><div class="nm">Changbin Police Station (長濱分駐所)</div><div class="row2"><a class="tel" href="tel:+88689831034">📞 089-831034</a><button type="button" class="cp" data-n="089-831034">Copy</button></div></div>
+    <div class="biz"><div class="nm">Changbin Fire Station (長濱消防分隊)</div><div class="row2"><a class="tel" href="tel:+88689831084">📞 089-831084</a><button type="button" class="cp" data-n="089-831084">Copy</button></div></div>
+  </section>
+
+  <section class="box"><h3>🏥 Medical care</h3>
+    <div class="biz"><div class="nm">Changbin Clinic (長濱診所)</div><div class="note" style="margin:0 0 4px">Open Monday to Friday, 7:00 to 11:30 a.m.</div><div class="row2"><a class="tel" href="tel:+88689830009">📞 089-830009</a><button type="button" class="cp" data-n="089-830009">Copy</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E9%95%B7%E6%BF%B1%E8%A8%BA%E6%89%80%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89">📍 Directions</a></div></div>
+    <div class="biz"><div class="nm">Yuli Tzu Chi Hospital (玉里慈濟醫院), 24-hour emergency room</div><div class="note" style="margin:0 0 4px">About 40 minutes by car over the Coastal Range on the Yuchang Highway. It is the closest emergency room to Changbin.<br>The emergency room has no public phone number. <b>If you need it, call 119 for an ambulance.</b></div><div class="row2"><a class="tel" href="tel:119">📞 Call 119</a><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%8E%89%E9%87%8C%E6%85%88%E6%BF%9F%E9%86%AB%E9%99%A2">📍 Directions</a></div></div>
+    <div class="ltip">⚠️ At night, on holidays or in an emergency, <b>call 119 directly</b>. Do not drive there yourself in the dark.</div>
+    <div class="biz"><div class="nm">Zhe’an Pharmacy (哲安西藥房)</div><div class="row2"><a class="tel" href="tel:+88689831019">📞 089-831019</a><button type="button" class="cp" data-n="089-831019">Copy</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%93%B2%E5%AE%89%E8%A5%BF%E8%97%A5%E6%88%BF%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89">📍 Directions</a></div></div>
+  </section>
+
+  <section class="box"><h3>🏪 Convenience stores</h3>
+    <div class="biz"><div class="nm">7-Eleven Changbin (長濱門市)</div><div class="note" style="margin:0 0 4px">Open 24 hours | No. 2-5, Changbin Road</div><div class="row2"><a class="tel" href="tel:+88689832918">📞 089-832918</a><button type="button" class="cp" data-n="089-832918">Copy</button><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%95%B7%E6%BF%B1%E9%96%80%E5%B8%82">📍 Directions</a></div></div>
+    <div class="biz"><div class="nm">7-Eleven Jingang (金剛門市)</div><div class="note" style="margin:0 0 4px">Closest to us</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=7-ELEVEN%20%E9%87%91%E5%89%9B%E9%96%80%E5%B8%82%20%E9%95%B7%E6%BF%B1">📍 Directions</a></div></div>
+    <div class="biz"><div class="nm">FamilyMart (長濱金剛店)</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%85%A8%E5%AE%B6%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97%20%E9%95%B7%E6%BF%B1%E9%87%91%E5%89%9B%E5%BA%97">📍 Directions</a></div></div>
+  </section>
+
+  <section class="box"><h3>⛽ Gas and cash</h3>
+    <div class="biz"><div class="nm">CPC gas station (長馨加油站)</div><div class="note" style="margin:0 0 4px">Open 6:00 a.m. to 9:00 p.m.</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%E6%B2%B9%20%E9%95%B7%E9%A6%A8%E5%8A%A0%E6%B2%B9%E7%AB%99">📍 Directions</a></div></div>
+    <div class="biz"><div class="nm">Changbin Post Office (長濱郵局)</div><div class="note" style="margin:0 0 4px">Monday to Friday, 8:00 a.m. to 4:30 p.m. | ATM</div><div class="row2"><a class="nav2" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E9%95%B7%E6%BF%B1%E9%83%B5%E5%B1%80">📍 Directions</a></div></div>
+    <div class="ltip">💡 Shops in Changbin close early. <b>Please get gas and cash during the day.</b></div>
+  </section>
+
+  <div class="cap">Tap a green phone button to call.</div>
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+<div class="view" id="v-season">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <h2 class="doc-title">What to see each season</h2>
+  <div class="doc-ver">What Changbin is like through the year 🌾</div>
+
+  <div class="now" id="now"></div>
+
+  <section class="box"><h3>🌾 A year in the rice fields</h3>
+    <div class="season" data-m="2"><div class="m"><b>Feb</b>Planting</div><h4>Fields are flooded and planted</h4><p>Changbin grows rice only once a year. The flooded fields are like mirrors reflecting King Kong Mountain.</p></div>
+    <div class="season" data-m="3,4,5"><div class="m"><b>Mar–May</b>Green</div><h4>Waves of green rice</h4><p>The rice grows taller day by day and both sides of Jingang Avenue turn bright green. It is the nicest season for walking.</p></div>
+    <div class="season" data-m="6"><div class="m"><b>June</b>Golden</div><h4>Golden rice and harvest</h4><p>The heavy ears bend and the fields turn gold, and then comes the harvest. If you want to see golden fields, this is the short time to come.</p></div>
+    <div class="season" data-m="7,8,9,10,11,12,1"><div class="m"><b>Jul–Jan</b>Resting</div><h4>The fields rest</h4><p>After the harvest the fields rest to recover. The smell of straw and egrets walking in the fields make a different, quiet scene.</p></div>
+  </section>
+
+  <section class="box"><h3>🌕 The sea in summer</h3>
+    <div class="season" data-m="6,7,8,9"><div class="m"><b>Jun–Sep</b>Moonlight</div><h4>Moonlight on the sea</h4><p>In summer the full moon rises from the Pacific after dark, and its light on the water looks like a path to the moon. It is best <b>on the night of the full moon and a night or two before and after</b>. Find a higher spot facing the sea and wait for it.</p><div class="astro" id="moonList"></div></div>
+    <div class="season" data-m="6,7,8,9"><div class="m"><b>From June</b>Concerts</div><h4>East Coast Land Arts Festival: Moonlight Sea Concerts</h4><p>It opens at the summer solstice every year, with outdoor concerts at the Duli Visitor Center (都歷遊客中心) in Chenggong. Most are free, and most are around the full moon.</p><div class="astro" id="concertList"></div><a class="slink" target="_blank" rel="noopener" href="https://www.eastcoast-nsa.gov.tw/teclandart/">🔗 See this year’s dates</a></div>
+    <div class="season" data-m="7,8"><div class="m"><b>Jul–Aug</b>Harvest festival</div><h4>Amis Harvest Festival</h4><p>The most important festival of the year for the Amis people. Each village has its own dates. Please respect the ceremony and ask before taking photos.</p></div>
+    <div class="season" data-m="7,8,9,10"><div class="m"><b>Jul–Oct</b>Typhoons</div><h4>Typhoon season</h4><p>Before and after a typhoon there are long, strong swells. Please stay away from the shore, sea walls and breakwater blocks. Check the Central Weather Administration’s warnings before you leave.</p></div>
+  </section>
+
+  <section class="box"><h3>🍵 Autumn and winter</h3>
+    <div class="season" data-m="11,12,1,2"><div class="m"><b>Nov–Feb</b>Windy</div><h4>The northeast monsoon</h4><p>It is often cloudy and windy, with some rain. Please bring a windproof jacket. Surfers love the waves at this time.</p></div>
+    <div class="season" data-m="11,12,1,2"><div class="m"><b>Winter</b>Billfish</div><h4>Billfish at its best</h4><p>Winter is the season for harpoon fishing of billfish on the east coast. Try a plate of fresh billfish sashimi.</p></div>
+    <div class="season" data-m="11,12,1,2,3"><div class="m"><b>Cold days</b>Hot drinks</div><h4>Hot drinks in the tea room</h4><p>On cold days we put out hot drinks in the tea room. Come and warm your hands after a walk.</p></div>
+  </section>
+
+  <section class="box"><h3>✨ All year round</h3>
+    <div class="season"><div class="m"><b>Dawn</b>Sunrise</div><h4>Sunrise over the Pacific</h4><p>If you get up early, you can watch the sun rise from the sea: a little after 5:00 a.m. in summer and after 6:00 a.m. in winter.</p></div>
+    <div class="season"><div class="m"><b>Meteors</b>Peak</div><h4>Three big meteor showers a year</h4><p>You see the most meteors within a night or two of the peak, and a dark moon helps. After midnight, away from lights, is best.</p><div class="astro" id="meteorList"></div></div>
+    <div class="season"><div class="m"><b>Night</b>Stars</div><h4>Stars at the foot of the mountain</h4><p>We turn off the hallway lights after 9:00 p.m. so everyone can see the stars. The smaller and darker the moon, the more stars you see.</p></div>
+  </section>
+
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+<div class="view" id="v-booking">
+<div class="wrap">
+  <a class="back" href="#">← Guest guide home</a>
+  <div class="mini-logo"><svg class="lg-3" viewBox="0 0 240 130"><use href="#scene"/></svg></div>
+  <h2 class="doc-title">House rules</h2>
+  <div class="doc-ver">Please read before you book 🙏</div>
+  <div class="agree">
+    <p>The full rules are on your booking page, where you agree to them. The main rules are also on our website.</p>
+    <a class="lineBtn ready" target="_blank" rel="noopener" href="https://kingkongbarbie-downthehill.github.io/en.html">House rules on our website</a>
+  </div>
+  <footer><a class="sitelink" href="https://kingkongbarbie-downthehill.github.io/en.html">King Kong Barbie Down the Hill B&amp;B</a><br>Changbin, Taitung</footer>
+</div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="zoom" id="zoom"><img alt=""></div><button type="button" class="zoomclose" id="zoomclose">✕ Close</button>
+<div class="modal" id="modal">
+  <div class="sheet">
+    <h3 id="mt"></h3>
+    <p>This part is not ready yet ✍️</p>
+    <button id="close">Close</button>
+  </div>
+</div>
+
+<script>
+const tiles=[
+ {t:'House rules',s:'Read before booking',i:'📋',go:'booking'},
+ {t:'Arrival guide',s:'Route, parking, meals',i:'🏡',go:'checkin'},{t:'Tea room',s:'Free drinks and snacks',i:'☕',go:'tea'},
+ {t:'By train',s:'Taxi, bus, rentals',i:'🚆',go:'transport'},{t:'Walks and sea',s:'Walking routes, sea views',i:'🚶',go:'walk'},{t:'Our favorites',s:'Good food nearby',i:'🍤',go:'picks'},
+ {t:'Useful places',s:'Clinic, shops, emergency',i:'🧭',go:'life'},{t:'Seasons',s:'What to see and when',i:'🌾',go:'season'}];
+const g=document.getElementById('grid');
+const m=document.getElementById('modal');
+tiles.forEach(x=>{
+  const b=document.createElement('button');b.className='tile';
+  b.innerHTML=`<div class="ic">${x.i}</div><b>${x.t}</b><small>${x.s}</small>`;
+  b.onclick=()=>{if(x.go){location.hash=x.go}else{document.getElementById('mt').textContent=x.t;m.classList.add('show')}};
+  g.appendChild(b);
+});
+document.getElementById('close').onclick=()=>m.classList.remove('show');
+m.onclick=e=>{if(e.target===m)m.classList.remove('show')};
+
+const zm=document.getElementById('zoom');
+document.addEventListener('click',e=>{const p=e.target.closest('.pic');if(p){zm.querySelector('img').src=p.src;zm.classList.toggle('pan',p.classList.contains('map'));zm.classList.add('show');zm.scrollTo(0,0);}});
+zm.onclick=()=>{if(!zm.classList.contains('pan'))zm.classList.remove('show');};
+document.getElementById('zoomclose').onclick=()=>zm.classList.remove('show','pan');
+
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.cp');if(!b)return;
+  const n=b.dataset.n,t=document.getElementById('toast');
+  const show=m=>{t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',2200);};
+  try{navigator.clipboard.writeText(n).then(()=>show('Copied '+n),()=>show('Press and hold the number to copy: '+n));}catch(x){show('Press and hold the number to copy: '+n);}
+});
+
+const PICK_LINKS={
+ rice:{map:'https://maps.app.goo.gl/J2hm4TpMgxGXJGeDA',web:''},
+ shrimp:{map:'https://maps.app.goo.gl/WqkNdw9rtdKm8Wpk9',web:''},
+ kavalan:{map:'https://maps.app.goo.gl/tBUqKXWCJu1jk5Jq6',web:''},
+ kcg:{map:'https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E5%85%89%E9%A3%9F%E4%BD%9C%20%E5%8F%B0%E6%9D%B1%E7%B8%A3%E9%95%B7%E6%BF%B1%E9%84%89',web:''},
+ bbq:{map:'https://maps.app.goo.gl/MBqwwaEPkpyw6Q447',web:''}
+};
+document.querySelectorAll('.pk[data-k]').forEach(el=>{const L=PICK_LINKS[el.dataset.k]||{};const box=el.querySelector('.pk-links');
+ if(L.map)box.insertAdjacentHTML('beforeend',`<a target="_blank" rel="noopener" href="${L.map}">📍 See on Google Maps</a>`);
+ if(L.web)box.insertAdjacentHTML('beforeend',`<a class="o" target="_blank" rel="noopener" href="${L.web}">Website</a>`);});
+(function(){const mo=new Date().getMonth()+1;const hi=[];
+document.querySelectorAll('.season[data-m]').forEach(x=>{if((','+x.dataset.m+',').includes(','+mo+',')){x.classList.add('hi');hi.push(x.querySelector('h4').textContent)}});
+document.getElementById('now').innerHTML='<small>'+new Date().toLocaleString('en-US',{month:'long'})+' in Changbin</small><b>'+(hi.slice(0,3).join(' · ')||'A quiet, lovely season')+'</b><p>Look for “← now” below to see this month</p>';})();
+const CONCERTS=[];
+const METEORS=[['Quadrantids',1,3],['Perseids',8,12],['Geminids',12,14]];
+function moonPhaseJD(k){ 
+ const T=k/1236.85,r=Math.PI/180;
+ let jde=2451550.09766+29.530588861*k+0.00015437*T*T-0.00000015*T*T*T+0.00000000073*T*T*T*T;
+ const E=1-0.002516*T-0.0000074*T*T,M=(2.5534+29.1053567*k-0.0000014*T*T)*r,Mp=(201.5643+385.81693528*k+0.0107582*T*T+0.00001238*T*T*T)*r,
+ F=(160.7108+390.67050284*k-0.0016118*T*T)*r,Om=(124.7746-1.56375588*k+0.0020672*T*T)*r;
+ const full=Math.abs(k%1)>0.25;
+ const c=full?[-0.40614*Math.sin(Mp),0.17302*E*Math.sin(M),0.01614*Math.sin(2*Mp),0.01043*Math.sin(2*F),0.00734*E*Math.sin(Mp-M),-0.00515*E*Math.sin(Mp+M),0.00209*E*E*Math.sin(2*M),-0.00111*Math.sin(Mp-2*F),-0.00057*Math.sin(Mp+2*F),0.00056*E*Math.sin(2*Mp+M),-0.00042*Math.sin(3*Mp),0.00042*E*Math.sin(M+2*F),0.00038*E*Math.sin(M-2*F),-0.00024*E*Math.sin(2*Mp-M),-0.00017*Math.sin(Om)]
+ :[-0.40720*Math.sin(Mp),0.17241*E*Math.sin(M),0.01608*Math.sin(2*Mp),0.01039*Math.sin(2*F),0.00739*E*Math.sin(Mp-M),-0.00514*E*Math.sin(Mp+M),0.00208*E*E*Math.sin(2*M),-0.00111*Math.sin(Mp-2*F),-0.00057*Math.sin(Mp+2*F),0.00056*E*Math.sin(2*Mp+M),-0.00042*Math.sin(3*Mp),0.00042*E*Math.sin(M+2*F),0.00038*E*Math.sin(M-2*F),-0.00024*E*Math.sin(2*Mp-M),-0.00017*Math.sin(Om)];
+ return jde+c.reduce((a,b)=>a+b,0);
+}
+function jdToTW(jd){const d=new Date((jd-2440587.5)*86400000-69000+8*3600000);return {y:d.getUTCFullYear(),m:d.getUTCMonth()+1,d:d.getUTCDate()};} 
+function twDate(o){return new Date(o.y,o.m-1,o.d);}
+function fmt(o){return twDate(o).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});}
+function phases(from,months,half){const out=[];let k=Math.floor((from.getFullYear()+(from.getMonth())/12-2000)*12.3685)-1+(half?0.5:0);
+ for(let i=0;i<months+3;i++,k++){const o=jdToTW(moonPhaseJD(k));if(twDate(o)>=from)out.push(o);}return out;}
+function moonLit(date){const p=phases(new Date(date.getTime()-40*86400000),3,false);let best=1e9;
+ p.forEach(o=>{const dd=Math.abs((twDate(o)-date)/86400000);if(dd<best)best=dd;});return best;} 
+(function(){
+ const today=new Date();today.setHours(0,0,0,0);const dayMs=86400000;
+ const fulls=phases(today,14,true),news=phases(today,3,false);
+ 
+ let y=today.getFullYear();if(today.getMonth()>8)y++;
+ const summer=phases(new Date(y,4,20),6,true).filter(o=>o.y===y&&o.m>=6&&o.m<=9);
+ document.getElementById('moonList').innerHTML='<b>Full moons in summer '+y+':</b>'+summer.map(o=>'<div><span>🌕 '+fmt(o)+'</span><span>± 1–2 nights</span></div>').join('');
+ 
+ const cs=CONCERTS.filter(c=>new Date(c[0])>=today);
+ document.getElementById('concertList').innerHTML=cs.length?cs.map(c=>{const p=c[0].split('-').map(Number);return '<div><span>🎶 '+fmt({y:p[0],m:p[1],d:p[2]})+'</span><span>'+(c[1]||'')+'</span></div>'}).join('')
+   :'<div><span>🎶 '+y+' dates not announced yet</span><span>usually announced around May</span></div>';
+ 
+ const ms=[];for(let yy=today.getFullYear();yy<=today.getFullYear()+1;yy++)METEORS.forEach(m=>{const d=new Date(yy,m[1]-1,m[2]);if(d>=today)ms.push({n:m[0],d:d,o:{y:yy,m:m[1],d:m[2]}})});
+ ms.sort((a,b)=>a.d-b.d);const next3=ms.slice(0,3);
+ const q=x=>{const nm=moonLit(x.d);return nm<=6?['good','little moonlight']:nm>=11?['bad','near full moon']:['bad','some moonlight']};
+ document.getElementById('meteorList').innerHTML=next3.map(x=>{const t=q(x),left=Math.round((x.d-today)/dayMs);return '<div><span'+(left<=30?' class="soon"':'')+'>🌠 '+x.n+' '+'around '+fmt(x.o)+'</span><span class="tag '+t[0]+'">'+t[1]+'</span></div>'}).join('');
+ 
+ const nf=fulls[0],nn=news[0],nm=next3[0];
+ const dleft=o=>Math.round((twDate(o)-today)/dayMs);
+ const say=n=>n===0?'today':n===1?'tomorrow':'in '+n+' days';
+ document.getElementById('now').insertAdjacentHTML('beforeend','<div class="nx">🌕 Next full moon: <strong>'+fmt(nf)+'</strong> ('+say(dleft(nf))+')<br>✨ Most stars: the nights around the new moon, <strong>'+fmt(nn)+'</strong><br>🌠 Next meteor shower: <strong>'+nm.n+', '+fmt(nm.o)+'</strong> ('+say(Math.round((nm.d-today)/dayMs))+')</div>');
+})();
+const ROOMS={
+ guanxingge:{name:'Star Room (觀星閣)',where:'<b>upstairs</b>, at the top of the stairs. It is the only room on that floor.',key:'The key is <b>in the door</b>.',door:null},
+ haishe:{name:'Sea Room (海舍)',where:'<b>on the ground floor</b>.',key:'The key is <b>in the door</b>.',door:'../img/door-haishe.jpg'},
+ daoxiangju:{name:'Rice Room (稻香居)',where:'<b>on the ground floor</b>.',key:'The key is <b>on the cabinet under the TV</b>.',door:'../img/door-daoxiangju.jpg'}
+};
+const ph=t=>`<div class="photo-ph">📷 Coming: ${t}</div>`;
+function renderSelf(id){
+  const box=document.getElementById('selfBody');
+  const r=ROOMS[id];
+  if(!r){
+    box.innerHTML='<div class="doc-ver">Please choose your room</div>'+Object.entries(ROOMS).map(([k,v])=>`<button class="roomBtn" onclick="location.hash='self-${k}'">🔑 ${v.name}<small>${v.where.replace(/<[^>]+>/g,'')}</small></button>`).join('');
+    return;
+  }
+  box.innerHTML=`
+  <div class="doc-ver">We are out for a while, so please check yourself in 🙏</div>
+  <div class="mustbox">
+    <h3>📌 Your room: ${r.name}</h3>
+    <div class="row"><span class="e">🚪</span><span>Your room is ${r.where}${r.door?`<img class="pic" src="${r.door}" alt="Door of the ${r.name}"><div class="cap">The red circle is the door of the ${r.name} (tap to enlarge)</div>`:''}</span></div>
+    <div class="row"><span class="e">🔑</span><span>${r.key}</span></div>
+    <div class="row"><span class="e">🥿</span><span>Please <b>take off your shoes</b> in the room. Clean indoor slippers are inside (<span class="hl">please do not wear them outside</span>).</span></div>
+  </div>
+  <p class="hint">Open the parts you need 👇</p>
+  <details class="acc"><summary><span class="e">☕</span>Tea room and water dispenser</summary><div class="body">
+    <p>On the ground floor, take the <b>passage beside the stairs</b> to the end. The tea room is <b>on your left</b>. Help yourself to hot and cold water there.</p>
+    <img class="pic" src="../img/walkway.jpg" alt="Passage beside the stairs"><div class="cap">The passage beside the stairs. Walk to the end</div><img class="pic" src="../img/teahouse.jpg" alt="Tea room and water dispenser"><div class="cap">Red circle: hot and cold water dispenser (tap to enlarge)</div></div></details>
+  <details class="acc"><summary><span class="e">🍳</span>Dining area (breakfast and dinner)</summary><div class="body">
+    <p>The dining area is on the ground floor, inside the <b>glass door next to the black shutters</b>.</p><img class="pic" src="../img/dining.jpg" alt="Dining area"><p>Breakfast is served from 8:30 to 9:30 a.m.</p></div></details>
+  <details class="acc"><summary><span class="e">🧽</span>In your room</summary><div class="body">
+    <p>There is a <b>yellow cloth</b> in the room for wiping things.</p>
+    <p>If you eat in the room, please <b>put leftover food waste in the fridge</b>, so that ants and cockroaches do not join you.</p></div></details>
+  <a class="linkcard" href="#checkin">🚗 For the route, parking and breakfast drinks, see the <b>Arrival guide</b> →</a>`;
+}
+function route(){
+  let h=location.hash.replace('#','');
+  document.body.classList.toggle('meal',h==='checkin-meal');
+  if(h==='self'||h.startsWith('self-')){renderSelf(h.slice(5));h='self';}
+  if(h==='checkin-meal')h='checkin';
+  const v=document.getElementById('v-'+h)?h:'home';
+  document.querySelectorAll('details.acc').forEach(d=>d.open=false);
+  document.querySelectorAll('.view').forEach(el=>el.classList.toggle('on',el.id==='v-'+v));
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
